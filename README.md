@@ -2,7 +2,7 @@
 
 A research project investigating whether a quantum-tunnelling-inspired neural model, extended with leakage, adaptation, and recurrent excitation/inhibition, can describe bistable perceptual switching and support useful Koopman analysis.
 
-**Status: Phase 0 — literature, architecture, and feasibility investigation.** This repository currently contains research documentation and a curated bibliography. A runnable neural engine has not been implemented yet.
+**Status: Phase 0 : literature, architecture, and feasibility investigation.** This repository currently contains research documentation and a curated bibliography. A runnable neural engine has not been implemented yet.
 
 ## Research scope
 
