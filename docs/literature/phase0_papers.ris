@@ -1,0 +1,1120 @@
+TY  - JOUR
+TI  - Quantum-tunneling deep neural network for optical illusion recognition
+PY  - 2024
+JO  - APL Machine Learning
+UR  - https://doi.org/10.1063/5.0225771
+AU  - Maksymov, Ivan S.
+DO  - 10.1063/5.0225771
+VL  - 2
+IS  - 3
+SP  - 036107
+N1  - Phase 0 | P01 | Core | QT | Relevance to proposal: Original QT activation and optical-illusion baseline; reproduce before extending. | Limit/caution: Computational quantum inspiration does not establish quantum processing in biological neurons. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1063/5.0225771 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - QT
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Quantum-Tunnelling Oscillators for Cognitive Modelling and Neural Computation: Foundations, Machine-Vision Realisation and Applications
+PY  - 2026
+JO  - Entropy
+UR  - https://doi.org/10.3390/e28060697
+AU  - Maksymov, Ivan S.
+DO  - 10.3390/e28060697
+VL  - 28
+IS  - 6
+SP  - 697
+N1  - Phase 0 | P02 | Core | QT | Relevance to proposal: Closest dynamical QT prior art; compare switching mechanism and state variables. | Limit/caution: Check what recurrence and switching already exist before claiming novelty. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.3390/e28060697 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - QT
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Quantum-Cognitive Neural Networks: Assessing Confidence and Uncertainty with Human Decision-Making Simulations
+PY  - 2025
+JO  - Big Data and Cognitive Computing
+UR  - https://doi.org/10.3390/bdcc9010012
+AU  - Maksimovic, Milan
+AU  - Maksymov, Ivan S.
+DO  - 10.3390/bdcc9010012
+VL  - 9
+IS  - 1
+SP  - 12
+N1  - Phase 0 | P03 | Extension | QT | Relevance to proposal: Related QT readouts for uncertainty and human-like judgments. | Limit/caution: Confidence classification is not perceptual switching. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.3390/bdcc9010012 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - QT
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - A Spiking Neuron Model for Binocular Rivalry
+PY  - 2002
+JO  - Journal of Computational Neuroscience
+UR  - https://doi.org/10.1023/a:1014942129705
+AU  - Laing, Carlo R.
+AU  - Chow, Carson C.
+DO  - 10.1023/a:1014942129705
+VL  - 12
+IS  - 1
+SP  - 39-53
+N1  - Phase 0 | P04 | Core | Bistability | Relevance to proposal: Biologically grounded competing-population baseline and dominance-duration targets. | Limit/caution: Binocular rivalry is a comparator; validate transfer to Necker/Rubin stimuli. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1023/a:1014942129705 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Balance between noise and adaptation in competition models of perceptual bistability
+PY  - 2009
+JO  - Journal of Computational Neuroscience
+UR  - https://doi.org/10.1007/s10827-008-0125-3
+AU  - Shpiro, Asya
+AU  - Moreno-Bote, Ruben
+AU  - Rubin, Nava
+AU  - Rinzel, John
+DO  - 10.1007/s10827-008-0125-3
+VL  - 27
+IS  - 1
+SP  - 37-54
+N1  - Phase 0 | P05 | Core | Bistability | Relevance to proposal: Choose adaptation/noise regimes using dwell-time variability and correlations. | Limit/caution: Deterministic oscillations alone need not reproduce irregular switching. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s10827-008-0125-3 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Noise-Induced Alternations in an Attractor Network Model of Perceptual Bistability
+PY  - 2007
+JO  - Journal of Neurophysiology
+UR  - https://doi.org/10.1152/jn.00116.2007
+AU  - Moreno-Bote, Rubén
+AU  - Rinzel, John
+AU  - Rubin, Nava
+DO  - 10.1152/jn.00116.2007
+VL  - 98
+IS  - 3
+SP  - 1125-1139
+N1  - Phase 0 | P06 | Core | Bistability | Relevance to proposal: Noise-driven attractor alternative to adaptation-driven oscillation. | Limit/caution: Use as a competing mechanism, not proof that all reversals are noise-driven. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1152/jn.00116.2007 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - The ‘laws’ of binocular rivalry: 50 years of Levelt’s propositions
+PY  - 2015
+JO  - Vision Research
+UR  - https://doi.org/10.1016/j.visres.2015.02.019
+AU  - Brascamp, J.W.
+AU  - Klink, P.C.
+AU  - Levelt, W.J.M.
+DO  - 10.1016/j.visres.2015.02.019
+VL  - 109
+SP  - 20-37
+N1  - Phase 0 | P07 | Core | Bistability | Relevance to proposal: Behavioral benchmark for input-strength and alternation-rate experiments. | Limit/caution: Review; use modified propositions and stimulus-specific qualifications. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1016/j.visres.2015.02.019 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Bistable Perception Modeled as Competing Stochastic Integrations at Two Levels
+PY  - 2009
+JO  - PLoS Computational Biology
+UR  - https://doi.org/10.1371/journal.pcbi.1000430
+AU  - Gigante, Guido
+AU  - Mattia, Maurizio
+AU  - Braun, Jochen
+AU  - Del Giudice, Paolo
+DO  - 10.1371/journal.pcbi.1000430
+VL  - 5
+IS  - 7
+SP  - e1000430
+N1  - Phase 0 | P08 | Methods | Bistability | Relevance to proposal: Alternative temporal-integration architecture and perceptual-history effects. | Limit/caution: Different mechanism from the proposed leaky QT architecture. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1371/journal.pcbi.1000430 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Multi-stable perception balances stability and sensitivity
+PY  - 2013
+JO  - Frontiers in Computational Neuroscience
+UR  - https://doi.org/10.3389/fncom.2013.00017
+AU  - Pastukhov, Alexander
+AU  - García-Rodríguez, Pedro E.
+AU  - Haenicke, Joachim
+AU  - Guillamon, Antoni
+AU  - Deco, Gustavo
+AU  - Braun, Jochen
+DO  - 10.3389/fncom.2013.00017
+VL  - 7
+N1  - Phase 0 | P09 | Methods | Bistability | Relevance to proposal: Operating regimes near stability/oscillation boundaries and perturbation sensitivity. | Limit/caution: Model-dependent stability/sensitivity tradeoff. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.3389/fncom.2013.00017 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Role of mutual inhibition in binocular rivalry
+PY  - 2011
+JO  - Journal of Neurophysiology
+UR  - https://doi.org/10.1152/jn.00228.2011
+AU  - Seely, Jeffrey
+AU  - Chow, Carson C.
+DO  - 10.1152/jn.00228.2011
+VL  - 106
+IS  - 5
+SP  - 2136-2150
+N1  - Phase 0 | P10 | Methods | Bistability | Relevance to proposal: Analyze whether inhibition alone predicts the desired switching statistics. | Limit/caution: Rivalry model; stimulus mapping remains necessary. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1152/jn.00228.2011 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Cortical Microcircuit Dynamics Mediating Binocular Rivalry: The Role of Adaptation in Inhibition
+PY  - 2011
+JO  - Frontiers in Human Neuroscience
+UR  - https://doi.org/10.3389/fnhum.2011.00145
+AU  - Theodoni, Panagiota
+AU  - Panagiotaropoulos, Theofanis I.
+AU  - Kapoor, Vishal
+AU  - Logothetis, Nikos K.
+AU  - Deco, Gustavo
+DO  - 10.3389/fnhum.2011.00145
+VL  - 5
+N1  - Phase 0 | P11 | Methods | Bistability | Relevance to proposal: Reduced spiking-network baseline with inhibitory adaptation. | Limit/caution: More biological complexity than needed for initial implementation. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.3389/fnhum.2011.00145 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Long-term priors influence visual perception through recruitment of long-range feedback
+PY  - 2021
+JO  - Nature Communications
+UR  - https://doi.org/10.1038/s41467-021-26544-w
+AU  - Hardstone, Richard
+AU  - Zhu, Michael
+AU  - Flinker, Adeen
+AU  - Melloni, Lucia
+AU  - Devore, Sasha
+AU  - Friedman, Daniel
+AU  - Dugan, Patricia
+AU  - Doyle, Werner K.
+AU  - Devinsky, Orrin
+AU  - He, Biyu J.
+DO  - 10.1038/s41467-021-26544-w
+VL  - 12
+IS  - 1
+SP  - 6288
+N1  - Phase 0 | P12 | Core | Bistability | Relevance to proposal: Direct ambiguous-perception evidence for priors and feedback; design history-dependent tests. | Limit/caution: Empirical feedback evidence does not validate QT activation. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41467-021-26544-w | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Layered structure of cortex explains reversal dynamics in bistable perception
+PY  - 2025
+JO  - Scientific Reports
+UR  - https://doi.org/10.1038/s41598-025-20811-2
+AU  - Evers, Kris Stefan
+AU  - Peters, Judith Carolien
+AU  - Goebel, Rainer
+AU  - Senden, Mario
+DO  - 10.1038/s41598-025-20811-2
+VL  - 15
+IS  - 1
+SP  - 36878
+N1  - Phase 0 | P13 | Core | Bistability | Relevance to proposal: Recent competing cortical model and Levelt-law comparisons. | Limit/caution: Laminar mean-field architecture differs from generic signed recurrence. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41598-025-20811-2 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - A functional theory of bistable perception based on dynamical circular inference
+PY  - 2020
+JO  - PLOS Computational Biology
+UR  - https://doi.org/10.1371/journal.pcbi.1008480
+AU  - Leptourgos, Pantelis
+AU  - Bouttier, Vincent
+AU  - Jardri, Renaud
+AU  - Denève, Sophie
+DO  - 10.1371/journal.pcbi.1008480
+VL  - 16
+IS  - 12
+SP  - e1008480
+N1  - Phase 0 | P14 | Extension | Bistability | Relevance to proposal: Alternative inference-based mechanism for reversals. | Limit/caution: Use for model comparison rather than adding another component immediately. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1371/journal.pcbi.1008480 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - Multistable Perception and the Role of the Frontoparietal Cortex in Perceptual Inference
+PY  - 2018
+JO  - Annual Review of Psychology
+UR  - https://doi.org/10.1146/annurev-psych-010417-085944
+AU  - Brascamp, Jan
+AU  - Sterzer, Philipp
+AU  - Blake, Randolph
+AU  - Knapen, Tomas
+DO  - 10.1146/annurev-psych-010417-085944
+VL  - 69
+IS  - 1
+SP  - 77-103
+N1  - Phase 0 | P15 | Extension | Bistability | Relevance to proposal: Overview of perceptual inference and distributed switching mechanisms. | Limit/caution: Review; frontoparietal involvement is not sufficient for a local circuit claim. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1146/annurev-psych-010417-085944 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - Perceptual Rivalry: Reflexes Reveal the Gradual Nature of Visual Awareness
+PY  - 2011
+JO  - PLoS ONE
+UR  - https://doi.org/10.1371/journal.pone.0020910
+AU  - Naber, Marnix
+AU  - Frässle, Stefan
+AU  - Einhäuser, Wolfgang
+DO  - 10.1371/journal.pone.0020910
+VL  - 6
+IS  - 6
+SP  - e20910
+N1  - Phase 0 | P16 | Methods | Bistability | Relevance to proposal: Readout/transition-time benchmark beyond binary labels. | Limit/caution: Experimental measurement does not directly specify network equations. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1371/journal.pone.0020910 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Excitatory and Inhibitory Interactions in Localized Populations of Model Neurons
+PY  - 1972
+JO  - Biophysical Journal
+UR  - https://doi.org/10.1016/s0006-3495(72)86068-5
+AU  - Wilson, Hugh R.
+AU  - Cowan, Jack D.
+DO  - 10.1016/s0006-3495(72)86068-5
+VL  - 12
+IS  - 1
+SP  - 1-24
+N1  - Phase 0 | P17 | Core | Biological dynamics | Relevance to proposal: Foundation for leaky excitatory/inhibitory population dynamics and baseline A. | Limit/caution: Population rates are abstractions rather than individual biophysical neurons. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1016/s0006-3495(72)86068-5 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Biological dynamics
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Dynamics of pattern formation in lateral-inhibition type neural fields
+PY  - 1977
+JO  - Biological Cybernetics
+UR  - https://doi.org/10.1007/bf00337259
+AU  - Amari, Shun-ichi
+DO  - 10.1007/bf00337259
+VL  - 27
+IS  - 2
+SP  - 77-87
+N1  - Phase 0 | P18 | Core | Biological dynamics | Relevance to proposal: Mathematical basis for spatial excitation/inhibition kernels and persistent states. | Limit/caution: Neural-field assumptions differ from a finite trained network. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/bf00337259 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Biological dynamics
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Lateral inhibition in V1 controls neural and perceptual contrast sensitivity
+PY  - 2025
+JO  - Nature Neuroscience
+UR  - https://doi.org/10.1038/s41593-025-01888-4
+AU  - Del Rosario, Joseph
+AU  - Coletta, Stefano
+AU  - Kim, Soon Ho
+AU  - Mobille, Zach
+AU  - Peelman, Kayla
+AU  - Williams, Brice
+AU  - Otsuki, Alan J.
+AU  - Del Castillo Valerio, Alejandra
+AU  - Worden, Kendell
+AU  - Blanpain, Lou T.
+AU  - Lovell, Lyndah
+AU  - Choi, Hannah
+AU  - Haider, Bilal
+DO  - 10.1038/s41593-025-01888-4
+VL  - 28
+IS  - 4
+SP  - 836-847
+N1  - Phase 0 | P19 | Methods | Biological dynamics | Relevance to proposal: Empirical support for structured lateral inhibition and contrast perturbations. | Limit/caution: Mouse V1 contrast sensitivity is not evidence of human bistable switching. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41593-025-01888-4 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Biological dynamics
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - A Recurrent Network Mechanism of Time Integration in Perceptual Decisions
+PY  - 2006
+JO  - The Journal of Neuroscience
+UR  - https://doi.org/10.1523/jneurosci.3733-05.2006
+AU  - Wong, Kong-Fatt
+AU  - Wang, Xiao-Jing
+DO  - 10.1523/jneurosci.3733-05.2006
+VL  - 26
+IS  - 4
+SP  - 1314-1328
+N1  - Phase 0 | P20 | Methods | Biological dynamics | Relevance to proposal: Low-dimensional recurrent baseline with persistent activity and competitive decisions. | Limit/caution: Decision integration is adjacent to bistable perception, not identical. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1523/jneurosci.3733-05.2006 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Biological dynamics
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Generating Coherent Patterns of Activity from Chaotic Neural Networks
+PY  - 2009
+JO  - Neuron
+UR  - https://doi.org/10.1016/j.neuron.2009.07.018
+AU  - Sussillo, David
+AU  - Abbott, L.F.
+DO  - 10.1016/j.neuron.2009.07.018
+VL  - 63
+IS  - 4
+SP  - 544-557
+N1  - Phase 0 | P21 | Extension | Biological dynamics | Relevance to proposal: Conventional recurrent network training comparator. | Limit/caution: Task-generated dynamics are not automatically biologically faithful. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1016/j.neuron.2009.07.018 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Biological dynamics
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - Data-driven Koopman operator approach for computational neuroscience
+PY  - 2019
+JO  - Annals of Mathematics and Artificial Intelligence
+UR  - https://doi.org/10.1007/s10472-019-09666-2
+AU  - Marrouch, Natasza
+AU  - Slawinska, Joanna
+AU  - Giannakis, Dimitrios
+AU  - Read, Heather L.
+DO  - 10.1007/s10472-019-09666-2
+VL  - 88
+IS  - 11-12
+SP  - 1155-1173
+N1  - Phase 0 | P22 | Core | Koopman | Relevance to proposal: Direct precedent for extracting interpretable spatiotemporal neural modes. | Limit/caution: Neural recordings differ from simulated perceptual trajectories. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s10472-019-09666-2 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - A Data–Driven Approximation of the Koopman Operator: Extending Dynamic Mode Decomposition
+PY  - 2015
+JO  - Journal of Nonlinear Science
+UR  - https://doi.org/10.1007/s00332-015-9258-5
+AU  - Williams, Matthew O.
+AU  - Kevrekidis, Ioannis G.
+AU  - Rowley, Clarence W.
+DO  - 10.1007/s00332-015-9258-5
+VL  - 25
+IS  - 6
+SP  - 1307-1346
+N1  - Phase 0 | P23 | Core | Koopman | Relevance to proposal: Implement dictionary-based EDMD for the proposed structured observables. | Limit/caution: Dictionary choice and state-space coverage limit approximation quality. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s00332-015-9258-5 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Koopman Invariant Subspaces and Finite Linear Representations of Nonlinear Dynamical Systems for Control
+PY  - 2016
+JO  - PLOS ONE
+UR  - https://doi.org/10.1371/journal.pone.0150171
+AU  - Brunton, Steven L.
+AU  - Brunton, Bingni W.
+AU  - Proctor, Joshua L.
+AU  - Kutz, J. Nathan
+DO  - 10.1371/journal.pone.0150171
+VL  - 11
+IS  - 2
+SP  - e0150171
+N1  - Phase 0 | P24 | Core | Koopman | Relevance to proposal: Understand finite-dimensional closure limits for multiple attractors. | Limit/caution: Do not assume an exact global finite linear representation containing the original state. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1371/journal.pone.0150171 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Chaos as an intermittently forced linear system
+PY  - 2017
+JO  - Nature Communications
+UR  - https://doi.org/10.1038/s41467-017-00030-8
+AU  - Brunton, Steven L.
+AU  - Brunton, Bingni W.
+AU  - Proctor, Joshua L.
+AU  - Kaiser, Eurika
+AU  - Kutz, J. Nathan
+DO  - 10.1038/s41467-017-00030-8
+VL  - 8
+IS  - 1
+SP  - 19
+N1  - Phase 0 | P25 | Core | Koopman | Relevance to proposal: Delay-coordinate/HAVOK comparator for transition-associated forcing. | Limit/caution: Chaotic switching is not the same as stochastic perceptual switching. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41467-017-00030-8 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Ergodic Theory, Dynamic Mode Decomposition, and Computation of Spectral Properties of the Koopman Operator
+PY  - 2017
+JO  - SIAM Journal on Applied Dynamical Systems
+UR  - https://doi.org/10.1137/17m1125236
+AU  - Arbabi, Hassan
+AU  - Mezić, Igor
+DO  - 10.1137/17m1125236
+VL  - 16
+IS  - 4
+SP  - 2096-2126
+N1  - Phase 0 | P26 | Methods | Koopman | Relevance to proposal: Hankel-DMD implementation and assumptions for delay embeddings. | Limit/caution: Ergodicity and long-data convergence conditions may not hold for short trials. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1137/17m1125236 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Deep learning for universal linear embeddings of nonlinear dynamics
+PY  - 2018
+JO  - Nature Communications
+UR  - https://doi.org/10.1038/s41467-018-07210-0
+AU  - Lusch, Bethany
+AU  - Kutz, J. Nathan
+AU  - Brunton, Steven L.
+DO  - 10.1038/s41467-018-07210-0
+VL  - 9
+IS  - 1
+SP  - 4950
+N1  - Phase 0 | P27 | Methods | Koopman | Relevance to proposal: Learn observable maps instead of hand-selecting all features. | Limit/caution: Compare learned and hand-crafted observables with matched budgets. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41467-018-07210-0 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Dynamic Mode Decomposition with Control
+PY  - 2016
+JO  - SIAM Journal on Applied Dynamical Systems
+UR  - https://doi.org/10.1137/15m1013857
+AU  - Proctor, Joshua L.
+AU  - Brunton, Steven L.
+AU  - Kutz, J. Nathan
+DO  - 10.1137/15m1013857
+VL  - 15
+IS  - 1
+SP  - 142-161
+N1  - Phase 0 | P28 | Methods | Koopman | Relevance to proposal: Explicitly account for changing sensory input in prediction experiments. | Limit/caution: An autonomous K model is insufficient when unmodeled input varies. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1137/15m1013857 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - On dynamic mode decomposition:  Theory and applications
+PY  - 2014
+JO  - Journal of Computational Dynamics
+UR  - https://doi.org/10.3934/jcd.2014.1.391
+AU  - Tu, Jonathan H.
+AU  - Rowley, Clarence W.
+AU  - Luchtenburg, Dirk M.
+AU  - Brunton, Steven L.
+AU  - Kutz, J. Nathan
+DO  - 10.3934/jcd.2014.1.391
+VL  - 1
+IS  - 2
+SP  - 391-421
+N1  - Phase 0 | P29 | Methods | Koopman | Relevance to proposal: DMD algorithm definitions, rank truncation and interpretation. | Limit/caution: DMD modes do not automatically equal true Koopman eigenfunctions. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.3934/jcd.2014.1.391 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Dynamic mode decomposition of numerical and experimental data
+PY  - 2010
+JO  - Journal of Fluid Mechanics
+UR  - https://doi.org/10.1017/s0022112010001217
+AU  - SCHMID, PETER J.
+DO  - 10.1017/s0022112010001217
+VL  - 656
+SP  - 5-28
+N1  - Phase 0 | P30 | Extension | Koopman | Relevance to proposal: Original DMD reference and straightforward linear comparator. | Limit/caution: Fluid-mechanics origin; included as a method, not neural evidence. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1017/s0022112010001217 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - Modern Koopman Theory for Dynamical Systems
+PY  - 2022
+JO  - SIAM Review
+UR  - https://doi.org/10.1137/21m1401243
+AU  - Brunton, Steven L.
+AU  - Budišić, Marko
+AU  - Kaiser, Eurika
+AU  - Kutz, J. Nathan
+DO  - 10.1137/21m1401243
+VL  - 64
+IS  - 2
+SP  - 229-340
+N1  - Phase 0 | P31 | Methods | Koopman | Relevance to proposal: Comprehensive theory/method review for colleagues entering the field. | Limit/caution: Review; finite noisy-data claims need separate validation. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1137/21m1401243 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Extended dynamic mode decomposition with dictionary learning: A data-driven adaptive spectral decomposition of the Koopman operator
+PY  - 2017
+JO  - Chaos: An Interdisciplinary Journal of Nonlinear Science
+UR  - https://doi.org/10.1063/1.4993854
+AU  - Li, Qianxiao
+AU  - Dietrich, Felix
+AU  - Bollt, Erik M.
+AU  - Kevrekidis, Ioannis G.
+DO  - 10.1063/1.4993854
+VL  - 27
+IS  - 10
+SP  - 103111
+N1  - Phase 0 | P32 | Methods | Koopman | Relevance to proposal: Adaptive dictionary alternative for compact observable spaces. | Limit/caution: Learn feature maps only on training data to avoid leakage. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1063/1.4993854 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Methods
+ER  -
+
+TY  - CONF
+TI  - DeepGraphDMD: Interpretable Spatio-Temporal Decomposition of Non-linear Functional Brain Network Dynamics
+PY  - 2023
+JO  - Lecture Notes in Computer Science; Medical Image Computing and Computer Assisted Intervention – MICCAI 2023
+UR  - https://doi.org/10.1007/978-3-031-43993-3_35
+AU  - Turja, Md Asadullah
+AU  - Styner, Martin
+AU  - Wu, Guorong
+DO  - 10.1007/978-3-031-43993-3_35
+SP  - 358-368
+N1  - Phase 0 | P33 | Core | Koopman | Relevance to proposal: Closest graph/Koopman bridge for functional neural dynamics. | Limit/caution: Published MICCAI 2023 method; functional fMRI networks differ from perceptual simulation. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/978-3-031-43993-3_35 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Understanding Brain Functional Dynamics Through Neural Koopman Operator With Control Mechanism
+PY  - 2025
+JO  - IEEE Transactions on Medical Imaging
+UR  - https://doi.org/10.1109/tmi.2025.3580611
+AU  - Zhou, Zhixuan
+AU  - Dan, Tingting
+AU  - Wu, Guorong
+DO  - 10.1109/tmi.2025.3580611
+VL  - 44
+IS  - 11
+SP  - 4627-4638
+N1  - Phase 0 | P34 | Methods | Koopman | Relevance to proposal: Neural Koopman/control precedent for functional brain trajectories. | Limit/caution: Large-scale BOLD observations differ from membrane-like model states. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1109/tmi.2025.3580611 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Methods
+ER  -
+
+TY  - CONF
+TI  - Understanding Brain Dynamics Through Neural Koopman Operator with Structure-Function Coupling
+PY  - 2024
+JO  - Lecture Notes in Computer Science; Medical Image Computing and Computer Assisted Intervention – MICCAI 2024
+UR  - https://doi.org/10.1007/978-3-031-72069-7_48
+AU  - Chow, Chiyuen
+AU  - Dan, Tingting
+AU  - Styner, Martin
+AU  - Wu, Guorong
+DO  - 10.1007/978-3-031-72069-7_48
+SP  - 509-518
+N1  - Phase 0 | P35 | Extension | Koopman | Relevance to proposal: Structure-aware measurements connected to Koopman prediction. | Limit/caution: Do not conflate fixed wiring constraints with changing activity graphs. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/978-3-031-72069-7_48 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Extension
+ER  -
+
+TY  - CONF
+TI  - Optimizing Neural Networks via Koopman Operator Theory
+PY  - 2020
+JO  - Advances in Neural Information Processing Systems
+UR  - https://papers.nips.cc/paper/2020/hash/169806bb68ccbf5e6f96ddc60c40a044-Abstract.html
+AU  - Dogra, Akshunna S.
+AU  - Redman, William T.
+VL  - 33
+N1  - Phase 0 | P36 | Extension | Koopman | Relevance to proposal: Audit proposal reference about dynamics of neural-network training. | Limit/caution: Weight-training dynamics are distinct from within-trial perceptual state dynamics. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://papers.nips.cc/paper/2020/hash/169806bb68ccbf5e6f96ddc60c40a044-Abstract.html | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Koopman
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - Sliding Windows and Persistence: An Application of Topological Methods to Signal Analysis
+PY  - 2014
+JO  - Foundations of Computational Mathematics
+UR  - https://doi.org/10.1007/s10208-014-9206-z
+AU  - Perea, Jose A.
+AU  - Harer, John
+DO  - 10.1007/s10208-014-9206-z
+VL  - 15
+IS  - 3
+SP  - 799-838
+N1  - Phase 0 | P37 | Core | Topology | Relevance to proposal: Direct methodological foundation for moving-window trajectory homology. | Limit/caution: Window length and embedding dimension can change observed loops. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s10208-014-9206-z | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Topological signatures of brain dynamics: persistent homology reveals individuality and brain–behavior links
+PY  - 2025
+JO  - Frontiers in Human Neuroscience
+UR  - https://doi.org/10.3389/fnhum.2025.1607941
+AU  - Wang, Yue
+AU  - Xian, Junxing
+AU  - Chen, Yuanyuan
+AU  - Yan, Yan
+DO  - 10.3389/fnhum.2025.1607941
+VL  - 19
+SP  - 1607941
+N1  - Phase 0 | P38 | Core | Topology | Relevance to proposal: Direct delay-embedding/PH precedent for neural time series. | Limit/caution: Resting-state fingerprinting does not establish perceptual-state topology. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.3389/fnhum.2025.1607941 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Clique topology reveals intrinsic geometric structure in neural correlations
+PY  - 2015
+JO  - Proceedings of the National Academy of Sciences
+UR  - https://doi.org/10.1073/pnas.1506407112
+AU  - Giusti, Chad
+AU  - Pastalkova, Eva
+AU  - Curto, Carina
+AU  - Itskov, Vladimir
+DO  - 10.1073/pnas.1506407112
+VL  - 112
+IS  - 44
+SP  - 13455-13460
+N1  - Phase 0 | P39 | Methods | Topology | Relevance to proposal: Activity-derived graph topology comparator. | Limit/caution: Correlation clique topology differs from trajectory point-cloud homology. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1073/pnas.1506407112 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Toroidal topology of population activity in grid cells
+PY  - 2022
+JO  - Nature
+UR  - https://doi.org/10.1038/s41586-021-04268-7
+AU  - Gardner, Richard J.
+AU  - Hermansen, Erik
+AU  - Pachitariu, Marius
+AU  - Burak, Yoram
+AU  - Baas, Nils A.
+AU  - Dunn, Benjamin A.
+AU  - Moser, May-Britt
+AU  - Moser, Edvard I.
+DO  - 10.1038/s41586-021-04268-7
+VL  - 602
+IS  - 7895
+SP  - 123-128
+N1  - Phase 0 | P40 | Methods | Topology | Relevance to proposal: Strong empirical example of topology identifying a neural attractor manifold. | Limit/caution: Grid-cell torus does not imply bistable percepts form loops or a torus. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41586-021-04268-7 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Cliques of Neurons Bound into Cavities Provide a Missing Link between Structure and Function
+PY  - 2017
+JO  - Frontiers in Computational Neuroscience
+UR  - https://doi.org/10.3389/fncom.2017.00048
+AU  - Reimann, Michael W.
+AU  - Nolte, Max
+AU  - Scolamiero, Martina
+AU  - Turner, Katharine
+AU  - Perin, Rodrigo
+AU  - Chindemi, Giuseppe
+AU  - Dłotko, Paweł
+AU  - Levi, Ran
+AU  - Hess, Kathryn
+AU  - Markram, Henry
+DO  - 10.3389/fncom.2017.00048
+VL  - 11
+SP  - 48
+N1  - Phase 0 | P41 | Methods | Topology | Relevance to proposal: Directed connectivity/activity complexes as alternative structural observables. | Limit/caution: Directed simplicial connectivity is different from a general hypergraph. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.3389/fncom.2017.00048 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Stability of Persistence Diagrams
+PY  - 2006
+JO  - Discrete &amp; Computational Geometry
+UR  - https://doi.org/10.1007/s00454-006-1276-5
+AU  - Cohen-Steiner, David
+AU  - Edelsbrunner, Herbert
+AU  - Harer, John
+DO  - 10.1007/s00454-006-1276-5
+VL  - 37
+IS  - 1
+SP  - 103-120
+N1  - Phase 0 | P42 | Methods | Topology | Relevance to proposal: Theoretical support for robustness under perturbations. | Limit/caution: Stability does not imply universal immunity to noise or sampling bias. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s00454-006-1276-5 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Statistical Topological Data Analysis using Persistence Landscapes
+PY  - 2015
+JO  - Journal of Machine Learning Research
+UR  - https://jmlr.org/papers/v16/bubenik15a.html
+AU  - Bubenik, Peter
+VL  - 16
+IS  - 3
+SP  - 77-102
+N1  - Phase 0 | P43 | Methods | Topology | Relevance to proposal: Convert persistence diagrams into features suitable for statistical comparisons. | Limit/caution: Feature dimension must be controlled in ablation E. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://jmlr.org/papers/v16/bubenik15a.html | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Persistence Images: A Stable Vector Representation of Persistent Homology
+PY  - 2017
+JO  - Journal of Machine Learning Research
+UR  - https://jmlr.org/papers/v18/16-337.html
+AU  - Adams, Henry
+AU  - Emerson, Tegan
+AU  - Kirby, Michael
+AU  - Neville, Rachel
+AU  - Peterson, Chris
+AU  - Shipman, Patrick
+AU  - Chepushtanova, Sofya
+AU  - Hanson, Eric
+AU  - Motta, Francis
+AU  - Ziegelmeier, Lori
+VL  - 18
+IS  - 8
+SP  - 1-35
+N1  - Phase 0 | P44 | Methods | Topology | Relevance to proposal: Vectorize PH for finite Koopman regression. | Limit/caution: Fit image ranges/resolution on training data and control feature count. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://jmlr.org/papers/v18/16-337.html | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Ripser: efficient computation of Vietoris–Rips persistence barcodes
+PY  - 2021
+JO  - Journal of Applied and Computational Topology
+UR  - https://doi.org/10.1007/s41468-021-00071-5
+AU  - Bauer, Ulrich
+DO  - 10.1007/s41468-021-00071-5
+VL  - 5
+IS  - 3
+SP  - 391-423
+N1  - Phase 0 | P45 | Methods | Topology | Relevance to proposal: Practical computation reference for rolling-window PH. | Limit/caution: Cost grows with point count and homology degree. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s41468-021-00071-5 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - A roadmap for the computation of persistent homology
+PY  - 2017
+JO  - EPJ Data Science
+UR  - https://doi.org/10.1140/epjds/s13688-017-0109-5
+AU  - Otter, Nina
+AU  - Porter, Mason A
+AU  - Tillmann, Ulrike
+AU  - Grindrod, Peter
+AU  - Harrington, Heather A
+DO  - 10.1140/epjds/s13688-017-0109-5
+VL  - 6
+IS  - 1
+SP  - 17
+N1  - Phase 0 | P46 | Extension | Topology | Relevance to proposal: Compare algorithms/complexes and choose tractable PH settings. | Limit/caution: Methods review; prioritize H0/H1 for initial experiments. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1140/epjds/s13688-017-0109-5 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - Hypergraph reconstruction from dynamics
+PY  - 2025
+JO  - Nature Communications
+UR  - https://doi.org/10.1038/s41467-025-57664-2
+AU  - Delabays, Robin
+AU  - De Pasquale, Giulia
+AU  - Dörfler, Florian
+AU  - Zhang, Yuanzhao
+DO  - 10.1038/s41467-025-57664-2
+VL  - 16
+IS  - 1
+SP  - 2691
+N1  - Phase 0 | P47 | Background (deferred) | Higher-order | Relevance to proposal: Closest dynamics-to-hypergraph inference precedent with EEG application. | Limit/caution: Thresholded coactivity hyperedges do not prove irreducible causal interactions. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41467-025-57664-2 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Higher-order
+KW  - Background (deferred)
+ER  -
+
+TY  - JOUR
+TI  - Networks beyond pairwise interactions: Structure and dynamics
+PY  - 2020
+JO  - Physics Reports
+UR  - https://doi.org/10.1016/j.physrep.2020.05.004
+AU  - Battiston, Federico
+AU  - Cencetti, Giulia
+AU  - Iacopini, Iacopo
+AU  - Latora, Vito
+AU  - Lucas, Maxime
+AU  - Patania, Alice
+AU  - Young, Jean-Gabriel
+AU  - Petri, Giovanni
+DO  - 10.1016/j.physrep.2020.05.004
+VL  - 874
+SP  - 1-92
+N1  - Phase 0 | P48 | Background (deferred) | Higher-order | Relevance to proposal: Definitions and measures for graphs, hypergraphs and simplicial complexes. | Limit/caution: Review; choose one reproducible construction before feature expansion. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1016/j.physrep.2020.05.004 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Higher-order
+KW  - Background (deferred)
+ER  -
+
+TY  - JOUR
+TI  - The physics of higher-order interactions in complex systems
+PY  - 2021
+JO  - Nature Physics
+UR  - https://doi.org/10.1038/s41567-021-01371-4
+AU  - Battiston, Federico
+AU  - Amico, Enrico
+AU  - Barrat, Alain
+AU  - Bianconi, Ginestra
+AU  - Ferraz de Arruda, Guilherme
+AU  - Franceschiello, Benedetta
+AU  - Iacopini, Iacopo
+AU  - Kéfi, Sonia
+AU  - Latora, Vito
+AU  - Moreno, Yamir
+AU  - Murray, Micah M.
+AU  - Peixoto, Tiago P.
+AU  - Vaccarino, Francesco
+AU  - Petri, Giovanni
+DO  - 10.1038/s41567-021-01371-4
+VL  - 17
+IS  - 10
+SP  - 1093-1098
+N1  - Phase 0 | P49 | Background (deferred) | Higher-order | Relevance to proposal: Clarifies collective effects of genuine group interactions. | Limit/caution: Higher-order representation alone does not establish higher-order mechanism. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41567-021-01371-4 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Higher-order
+KW  - Background (deferred)
+ER  -
+
+TY  - JOUR
+TI  - Disentangling high-order mechanisms and high-order behaviours in complex systems
+PY  - 2022
+JO  - Nature Physics
+UR  - https://doi.org/10.1038/s41567-022-01548-5
+AU  - Rosas, Fernando E.
+AU  - Mediano, Pedro A. M.
+AU  - Luppi, Andrea I.
+AU  - Varley, Thomas F.
+AU  - Lizier, Joseph T.
+AU  - Stramaglia, Sebastiano
+AU  - Jensen, Henrik J.
+AU  - Marinazzo, Daniele
+DO  - 10.1038/s41567-022-01548-5
+VL  - 18
+IS  - 5
+SP  - 476-477
+N1  - Phase 0 | P50 | Background (deferred) | Higher-order | Relevance to proposal: Essential guard against overinterpreting coactivation groups. | Limit/caution: Separate measured dependence from interaction terms in the model. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41567-022-01548-5 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Higher-order
+KW  - Background (deferred)
+ER  -
+
+TY  - JOUR
+TI  - Charting higher-order models of brain function beyond pairwise interactions
+PY  - 2026
+JO  - Nature Communications
+UR  - https://doi.org/10.1038/s41467-026-75959-w
+AU  - Santoro, Andrea
+AU  - Neri, Matteo
+AU  - Poetto, Simone
+AU  - Orsenigo, Davide
+AU  - Diano, Matteo
+AU  - Gatica, Marilyn
+AU  - Petri, Giovanni
+DO  - 10.1038/s41467-026-75959-w
+VL  - 17
+IS  - 1
+SP  - 9207
+N1  - Phase 0 | P51 | Background (deferred) | Higher-order | Relevance to proposal: Recent comparison of topological and information-theoretic HOI observables. | Limit/caution: Pairwise models can remain competitive; more structure need not improve task prediction. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1038/s41467-026-75959-w | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Higher-order
+KW  - Background (deferred)
+ER  -
+
+TY  - JOUR
+TI  - Discovering governing equations from data by sparse identification of nonlinear dynamical systems
+PY  - 2016
+JO  - Proceedings of the National Academy of Sciences
+UR  - https://doi.org/10.1073/pnas.1517384113
+AU  - Brunton, Steven L.
+AU  - Proctor, Joshua L.
+AU  - Kutz, J. Nathan
+DO  - 10.1073/pnas.1517384113
+VL  - 113
+IS  - 15
+SP  - 3932-3937
+N1  - Phase 0 | P52 | Methods | System identification | Relevance to proposal: SINDy baseline and foundation for sparse hypergraph reconstruction. | Limit/caution: Derivative estimation can be fragile with noisy discrete trajectories. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1073/pnas.1517384113 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - System identification
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Data-driven discovery of coordinates and governing equations
+PY  - 2019
+JO  - Proceedings of the National Academy of Sciences
+UR  - https://doi.org/10.1073/pnas.1906995116
+AU  - Champion, Kathleen
+AU  - Lusch, Bethany
+AU  - Kutz, J. Nathan
+AU  - Brunton, Steven L.
+DO  - 10.1073/pnas.1906995116
+VL  - 116
+IS  - 45
+SP  - 22445-22451
+N1  - Phase 0 | P53 | Methods | System identification | Relevance to proposal: Joint representation/dynamics alternative to Koopman feature engineering. | Limit/caution: Include only if learned coordinates are needed after simpler baselines. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1073/pnas.1906995116 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - System identification
+KW  - Methods
+ER  -
+
+TY  - CONF
+TI  - Detecting strange attractors in turbulence
+PY  - 1981
+JO  - Lecture Notes in Mathematics; Dynamical Systems and Turbulence, Warwick 1980
+UR  - https://doi.org/10.1007/bfb0091924
+AU  - Takens, Floris
+DO  - 10.1007/bfb0091924
+SP  - 366-381
+N1  - Phase 0 | P54 | Extension | System identification | Relevance to proposal: Original delay-embedding foundation for temporal observables. | Limit/caution: Embedding assumptions need care with noise, forcing and nonstationarity. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/bfb0091924 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - System identification
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - A neural network model for exogenous perceptual alternations of the Necker cube
+PY  - 2019
+JO  - Cognitive Neurodynamics
+UR  - https://doi.org/10.1007/s11571-019-09565-6
+AU  - Araki, Osamu
+AU  - Tsuruoka, Yuki
+AU  - Urakawa, Tomokazu
+DO  - 10.1007/s11571-019-09565-6
+VL  - 14
+IS  - 2
+SP  - 229-237
+N1  - Phase 0 | P55 | Core | Bistability | Relevance to proposal: Stimulus-specific network comparator using adaptation, competition and external perturbations. | Limit/caution: Externally promoted alternation differs from spontaneous switching. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s11571-019-09565-6 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Core
+ER  -
+
+TY  - JOUR
+TI  - Brain mechanisms for simple perception and bistable perception
+PY  - 2013
+JO  - Proceedings of the National Academy of Sciences
+UR  - https://doi.org/10.1073/pnas.1221945110
+AU  - Wang, Megan
+AU  - Arteaga, Daniel
+AU  - He, Biyu J.
+DO  - 10.1073/pnas.1221945110
+VL  - 110
+IS  - 35
+N1  - Phase 0 | P56 | Methods | Bistability | Relevance to proposal: Direct Necker-cube and Rubin-vase experiments to define perceptual readouts and controls. | Limit/caution: Neural correlates alone do not identify the switching mechanism. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1073/pnas.1221945110 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Early visual brain areas reflect the percept of an ambiguous scene
+PY  - 2008
+JO  - Proceedings of the National Academy of Sciences
+UR  - https://doi.org/10.1073/pnas.0810966105
+AU  - Parkkonen, Lauri
+AU  - Andersson, Jesper
+AU  - Hämäläinen, Matti
+AU  - Hari, Riitta
+DO  - 10.1073/pnas.0810966105
+VL  - 105
+IS  - 51
+SP  - 20500-20504
+N1  - Phase 0 | P57 | Methods | Bistability | Relevance to proposal: Rubin-vase neural-state measurement precedent with spontaneous switching. | Limit/caution: Frequency-tagging and noise manipulations need separate stimulus controls. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1073/pnas.0810966105 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Methods
+ER  -
+
+TY  - JOUR
+TI  - Prestimulus feedback connectivity biases the content of visual experiences
+PY  - 2019
+JO  - Proceedings of the National Academy of Sciences
+UR  - https://doi.org/10.1073/pnas.1817317116
+AU  - Rassi, Elie
+AU  - Wutz, Andreas
+AU  - Müller-Voggel, Nadia
+AU  - Weisz, Nathan
+DO  - 10.1073/pnas.1817317116
+VL  - 116
+IS  - 32
+SP  - 16056-16061
+N1  - Phase 0 | P58 | Extension | Bistability | Relevance to proposal: Rubin-vase feedback and initial-state dependence for trial initialization tests. | Limit/caution: Brief presentations test percept choice rather than continuous dwell times. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1073/pnas.1817317116 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Bistability
+KW  - Extension
+ER  -
+
+TY  - JOUR
+TI  - A hands-on tutorial on network and topological neuroscience
+PY  - 2022
+JO  - Brain Structure and Function
+UR  - https://doi.org/10.1007/s00429-021-02435-0
+AU  - Centeno, Eduarda Gervini Zampieri
+AU  - Moreni, Giulia
+AU  - Vriend, Chris
+AU  - Douw, Linda
+AU  - Santos, Fernando Antônio Nóbrega
+DO  - 10.1007/s00429-021-02435-0
+VL  - 227
+IS  - 3
+SP  - 741-762
+N1  - Phase 0 | P59 | Methods | Topology | Relevance to proposal: Accessible entry point with practical network/topology workflow for colleagues. | Limit/caution: Tutorial; distinguish illustrative analyses from hypothesis tests. | Screening: Publisher abstract screened. Not a full-text critical appraisal. | Source: https://doi.org/10.1007/s00429-021-02435-0 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - Topology
+KW  - Methods
+ER  -
+
+TY  - UNPB
+TI  - Quantum-Inspired Neural Network Model of Optical Illusions
+PY  - 2023
+JO  - arXiv
+UR  - https://arxiv.org/abs/2312.03447
+AU  - Maksymov, Ivan S.
+DO  - 10.48550/arXiv.2312.03447
+N1  - Phase 0 | P60 | Methods | QT | Relevance to proposal: Earlier Necker-cube quantum-inspired architecture for closest-prior-art comparison. | Limit/caution: Random-weight construction and QT transmission activation are different mechanisms. | Screening: Title/method scope screened; full-text review pending. Not a full-text critical appraisal. | Source: https://arxiv.org/abs/2312.03447 | Collected 2026-10-04.
+KW  - Phase 0
+KW  - QT
+KW  - Methods
+ER  -

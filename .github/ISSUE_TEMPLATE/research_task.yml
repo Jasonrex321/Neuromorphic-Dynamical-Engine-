@@ -1,0 +1,36 @@
+name: Research task
+description: A focused research question with evidence and a concrete deliverable.
+title: "[Research] "
+labels: [research]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      description: What uncertainty should this task resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and exclusions
+      description: Keep the task small; hypergraphs remain deferred from the active experiment.
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable and completion evidence
+      description: Name the document or reproducible experiment and what a reviewer should verify.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Starting sources
+      description: Add DOI/publisher/code links and Zotero references.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies or blockers
+      description: Link upstream issues and describe any blocking condition.
