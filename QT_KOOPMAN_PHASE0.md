@@ -124,7 +124,7 @@ $$
 with center `x_0`, packet width `sigma_x`, and wave number `k_0`. Normalization gives `integral |Psi|^2 dx=1`. Region probabilities are
 
 $$
-P_L(t)=\int_{x<x_c}|\Psi(x,t)|^2dx,\qquad P_R(t)=1-P_L(t),
+P_L(t)=\int_{x < x_c}|\Psi(x,t)|^2dx,\qquad P_R(t)=1-P_L(t),
 $$
 
 where `x_c` is the dividing barrier coordinate. R02 Appendix A specifies FDTD and `Delta t=m(Delta x)^2/(4 hbar)`, mesh size 4001, and 3 million time steps. The available book FDTD script instead defaults to 100,000 steps and plots the final wave amplitude. It is an implementation starting point, not a one-command reproduction of every published probability plot. Its actual update uses sequential real/imaginary assignments, so record the numerical scheme's time staggering rather than assuming every stored array has the same physical time. [R02, Eqs. (9)–(17); R12]
@@ -174,7 +174,7 @@ $$
 $$
 $$
 \frac{dc}{du}=-2\pi s,\qquad \frac{ds}{du}=2\pi c,
-\qquad W_{ij}=M_{ij}\,\epsilon_j\,\operatorname{softplus}(\Theta_{ij}).
+\qquad W_{ij}=M_{ij}\,\epsilon_j\,\mathrm{softplus}(\Theta_{ij}).
 $$
 
 `v_i` is neural drive; `a_i` is slow adaptation; `g_i>0` gives adaptation feedback; `kappa_i>=0` gives accumulation; `tau_v,tau_a>0` are time constants in forcing-period units; `B_i` couples known forcing; `M_ij` is a fixed sparse mask; `epsilon_j=+1` or `-1` fixes the outgoing sign of source neuron j; `Theta` is learned. This source-neuron sign convention is more specific than arbitrary signed recurrence. The proposed 24 excitatory and 8 inhibitory neurons give 32 drives and 32 adaptation variables. [A02, pp. 4–6]
@@ -298,7 +298,10 @@ Fixed sparsity, spectral radius, and mean weight magnitude are model descriptors
 
 $$
 z=\psi_\eta(q)=[\phi_\eta(q),c,s]\in\mathbb R^{16},\qquad
-K=\begin{pmatrix}A_{14\times14}&B_{14\times2}\\0&R_\vartheta\end{pmatrix},
+K=\begin{pmatrix}
+A_{14\times14} & B_{14\times2}\\
+0_{2\times14} & R_\vartheta
+\end{pmatrix},
 $$
 $$
 R_\vartheta=\begin{pmatrix}\cos\vartheta&-\sin\vartheta\\\sin\vartheta&\cos\vartheta\end{pmatrix},\qquad
