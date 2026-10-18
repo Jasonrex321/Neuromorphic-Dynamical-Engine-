@@ -1,0 +1,94 @@
+{
+  "checked_at_utc": "2026-10-18T12:43:09.813856+00:00",
+  "scope": "Relocation, beginner workflows and Docker packaging; separate from the original scientific dataset acceptance.",
+  "original_files": {
+    "status": "PASS",
+    "count": 120,
+    "accepted_manifest_sha256": "3eae4bc4ba0b4b74098a80e657a041c813a20c63ef8e6135c5677607cb1adb3e"
+  },
+  "native_workflow_tests": {
+    "status": "PASS",
+    "passed": 11
+  },
+  "linux_workflow_tests": {
+    "status": "PASS",
+    "passed": 11,
+    "coverage": "All four task/method exports, every partition/window, exact source equality, failure paths, HTTP boundaries and low-memory guard."
+  },
+  "native_engine_regression": {
+    "status": "PASS",
+    "passed": 274,
+    "log": "outputs/verification/native-engine-tests.log"
+  },
+  "linux_engine_regression": {
+    "status": "PASS",
+    "passed": 274,
+    "log": "outputs/verification/linux-engine-tests.log"
+  },
+  "native_packaging_smoke": {
+    "status": "PASS",
+    "log": "outputs/verification/native-engine-smoke-v2.log"
+  },
+  "linux_packaging_smoke": {
+    "limitation": "This packaging smoke check does not certify a new full 32-case dataset.",
+    "julia": "1.12.6",
+    "status": "PASS",
+    "scope": "Unchanged numerical-source hashes, preserved baseline identity, standalone source archive round-trip, two short driven-analytic solves",
+    "platform": "x86_64-linux-gnu",
+    "source_files_checked": 13,
+    "archive_files_checked": 38,
+    "rows": [
+      {
+        "maximum_normalized_analytic_error": 3.726203210842449e-14,
+        "method": "dp8",
+        "status": "PASS"
+      },
+      {
+        "maximum_normalized_analytic_error": 3.277240997729268e-14,
+        "method": "irkgl16",
+        "status": "PASS"
+      }
+    ]
+  },
+  "browser": {
+    "status": "PASS",
+    "checks": [
+      "Preview plotted",
+      "Training export completed and verified",
+      "Download links present"
+    ],
+    "screenshots": [
+      "docs/APP PREVIEW.png",
+      "docs/EXPORT COMPLETE.png"
+    ]
+  },
+  "docker": {
+    "images": [
+      {
+        "tags": [
+          "duffing-data:1.0.0"
+        ],
+        "id": "sha256:6ffca9e14fd02a62d6d782e3725c813667b1f1bb023c7011344a300fd4456c77",
+        "platform": "linux/amd64"
+      },
+      {
+        "tags": [
+          "duffing-solver:1.0.0"
+        ],
+        "id": "sha256:daf64667861c75918d6de6c730022b5c660ec1d299e92f35de56f34218e70ef9",
+        "platform": "linux/amd64"
+      }
+    ],
+    "frozen_manifest_build_check": "PASS",
+    "source_data_mount": "read-only",
+    "published_ports": "host localhost only",
+    "registry_publication": "NOT PERFORMED"
+  },
+  "limits": [
+    "No new full Linux 32-case dataset was generated or accepted.",
+    "Current Docker memory is 4107522048 bytes; full generation is blocked below 6 GiB; allocate 8 GB or more.",
+    "Human beginner testing and accessibility certification were not performed.",
+    "The initial native packaging helper syntax failure was corrected; its failed log is retained.",
+    "Acceptance of the original data does not certify arbitrary hardware or future runs."
+  ]
+}

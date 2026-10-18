@@ -1,0 +1,60 @@
+name: duffing-numerical-solver
+services:
+  app:
+    image: duffing-data:1.0.0
+    build:
+      context: .
+      target: app
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - type: bind
+        source: ./data
+        target: /app/data
+        read_only: true
+      - type: bind
+        source: ./outputs
+        target: /app/outputs
+    init: true
+    stop_grace_period: 30s
+  solver:
+    profiles: [solver]
+    image: duffing-solver:1.0.0
+    build:
+      context: .
+      target: solver
+    ports:
+      - "127.0.0.1:8766:8765"
+    volumes:
+      - type: bind
+        source: ./data
+        target: /app/data
+        read_only: true
+      - type: bind
+        source: ./outputs
+        target: /app/outputs
+      - type: volume
+        source: linux-references
+        target: /app/cache/references
+    init: true
+    stop_grace_period: 30s
+  test:
+    profiles: [test]
+    image: duffing-data:1.0.0
+    command: ["python", "-m", "unittest", "discover", "-s", "tests", "-v"]
+    healthcheck:
+      disable: true
+    volumes:
+      - type: bind
+        source: ./data
+        target: /app/data
+        read_only: true
+      - type: bind
+        source: ./outputs
+        target: /app/outputs
+      - type: bind
+        source: ./tests
+        target: /app/tests
+        read_only: true
+volumes:
+  linux-references:

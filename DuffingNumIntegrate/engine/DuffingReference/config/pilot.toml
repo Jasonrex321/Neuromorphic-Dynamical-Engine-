@@ -1,0 +1,46 @@
+schema_version = 1
+
+[pilot]
+periods = 10
+samples_per_period = 256
+reference_samples_per_period = 2048
+alpha = "1"
+beta = "1"
+delta = "0.2"
+omega = "1.2"
+amplitudes = ["0.2", "0.3"]
+x0 = ["-1.5", "-0.5", "0.5", "1.5"]
+v0 = ["-0.5", "0.5"]
+phases = ["0", "pi/2"]
+
+[solver]
+reltol = "1e-13"
+abstol = "1e-15"
+dp8_maxiters = 10000000
+irk_maxiters = 100
+irk_maxtrials = 5
+
+[validation]
+state_scale = "1e-12"
+candidate_margin = "0.99"
+reference_scale = "1e-15"
+sampling_scale = "1e-6"
+spectral_fraction = "1e-6"
+spectral_change = "1e-7"
+variance_floor = "1e-24"
+repeat_fraction = "0.01"
+
+[windows]
+history = 256
+forecast = 256
+stride = 32
+split_seed = 20261016
+
+[benchmark]
+reltols = ["1e-8", "1e-10", "1e-12", "1e-13", "5e-14"]
+samples = 5
+
+[release]
+minimum_cases = 32
+minimum_windows_per_case = 1
+output = "artifacts"

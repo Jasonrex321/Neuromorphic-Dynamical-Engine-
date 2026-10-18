@@ -1,0 +1,8 @@
+# Preserve the exact validated engine bytes, including frozen config/environment.
+engine/** -text whitespace=cr-at-eol
+# Use portable text for the launcher package.
+Dockerfile text eol=lf
+*.yaml text eol=lf
+*.html text eol=lf
+*.ps1 text eol=lf
+*.cmd text eol=crlf

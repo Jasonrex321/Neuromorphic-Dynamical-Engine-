@@ -1,0 +1,12 @@
+data
+outputs
+cache
+archive
+.git
+settings.local.json
+INSTALLATION.json
+MIGRATION_IN_PROGRESS.json
+**/__pycache__
+**/*.partial*
+engine/DuffingReference/artifacts/*
+!engine/DuffingReference/artifacts/BASELINE.json

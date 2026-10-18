@@ -1,0 +1,12 @@
+# Machine-specific settings, generated data, caches and outputs
+settings.local.json
+INSTALLATION.json
+/cache/
+/outputs/
+/archive/
+/data/*
+!/data/README.md
+__pycache__/
+*.py[cod]
+/engine/DuffingReference/artifacts/*
+!/engine/DuffingReference/artifacts/BASELINE.json

@@ -64,3 +64,11 @@ Keep structural observables separate from claims about biological mechanisms. Fi
 ## Contributing and license
 
 Use evidence-linked changes and small pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for the research workflow and [LICENSE](LICENSE) for the existing MIT license. Third-party papers and datasets retain their own licenses.
+
+## Duffing numerical solver
+
+The package is in [DuffingNumIntegrate](DuffingNumIntegrate/README.md), including
+the Julia engine, frozen dependencies, Docker application, beginner guide and
+tests. Generated data are distributed separately; follow its data setup before
+using the accepted-pilot export workflow. Container packaging does not establish
+a QTDNN/Koopman forecasting benefit or qualify untested numerical runs.

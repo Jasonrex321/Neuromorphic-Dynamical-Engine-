@@ -1,0 +1,13 @@
+{
+    "accepted_run": "C:\\Users\\Amruth\\Documents\\ChatGPT\\Eye of Horus\\Neuromorphic-Dynamical-Engine\\DuffingReference\\artifacts\\acceptance-job-v1\\run-20261018T041735-6f521a69",
+    "policy": "Changes require explicit approval and revalidation",
+    "identity": {
+        "contract_sha256": "8ee44902df5e772ad009a9164a11c36aec65c3d09f1f3c20879a211b10729e4d",
+        "project_sha256": "f4f4d7f98103bfea1f7e03b116179d6b78539efdf8648ef84126b01c04902744",
+        "production_bits": 53,
+        "julia_version": "1.12.6",
+        "threads": 1,
+        "math_mode": "ieee",
+        "manifest_sha256": "c3d9f3e84f649ec9e53bca93fcaf5c8b563b23b4ca58a002be3a9580649caa23"
+    }
+}
