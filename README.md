@@ -1,5 +1,13 @@
 # Neuromorphic Dynamical Engine
 
+## Current work: Duffing switch forecasting
+
+I put the Julia solver, accepted training data, raw reference archive, and clean switch benchmark in the [Duffing team handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1). Start with `duffing-handoff-source-v1.zip` and its `docs/DUFFING_HANDOFF.md`. I explain how I checked the numerical reference, why we split by trajectory, and how to reproduce the scores.
+
+We completed the clean benchmark at drive amplitude 0.30. The tanh reservoir had 1.85% balanced switch error and the tunnelling-inspired reservoir had 8.88%. I included the proposed follow-up on actionable warnings from imperfect position readings in the handoff.
+
+## Phase 0 background
+
 A research project investigating whether a quantum-tunnelling-inspired neural model, extended with leakage, adaptation, and recurrent excitation/inhibition, can describe bistable perceptual switching and support useful Koopman analysis.
 
 **Status: Phase 0 : literature, architecture, and feasibility investigation.** This repository currently contains research documentation and a curated bibliography. A runnable neural engine has not been implemented yet.
