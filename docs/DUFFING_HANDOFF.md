@@ -22,7 +22,7 @@ I used a double-well system because it gives us a transition we can label direct
 
 ## Get the data and run the checks
 
-1. Clone the repository and open the [Duffing handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1). Use the release's tagged source when checking the original source hashes.
+1. Open the [Duffing handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1). Extract `duffing-handoff-source-v1.zip` into a new folder. Use this copy of the source when checking the original source hashes.
 2. Extract `duffing-pilot-training-v1.zip` at the repository root. The expected result is `DuffingNumIntegrate/data/accepted-pilot/ACCEPTED.json` alongside the original manifest and all four training files. The release also supplies `SHA256SUMS.txt`.
 3. On Windows, open `DuffingNumIntegrate/START HERE.cmd` with Docker Desktop running. In **Use the data**, select a drive amplitude and solver. Create a training export. Or use Python 3.11+ from the repository root:
 
