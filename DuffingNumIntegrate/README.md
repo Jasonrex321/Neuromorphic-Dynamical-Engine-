@@ -1,18 +1,3 @@
-# Using this Git checkout
-
-This repository stores the application, frozen Julia engine, Docker definitions,
-documentation and tests. Generated datasets, local settings, package caches and
-outputs are deliberately excluded. **Before using the included accepted-data
-workflow, restore the separate data folder as described in [Data setup](data/README.md).**
-The screenshots and packaging verification report describe the original tested
-distribution; they do not imply that data or verification logs are inside Git.
-
-Windows users can then double-click `START HERE.cmd` with Docker Desktop running.
-Linux users can run `mkdir -p data outputs` and `docker compose up -d --build app`,
-then visit http://localhost:8765. Linux/amd64 images were tested; other platforms
-require their own checks. A first build requires network access to official
-container images and package registries.
-
 # Duffing Solver
 
 **Start by double-clicking `START HERE.cmd`.** With Docker Desktop running, it
@@ -21,8 +6,9 @@ builds a small image and downloads its Python dependencies; later starts reuse i
 If you only want to read about the project, open **READ ME FIRST.html** instead;
 the illustrated guide works without Python or Julia.
 
-The first dataset is already accepted and ready to use. You do not need to run
-the numerical solver again to prepare training examples.
+I qualified the first dataset so the team can prepare training examples
+without rerunning the solver. Follow the [data download instructions](data/README.md)
+before opening the app from a fresh checkout.
 
 1. Open **Use the data** in the browser application.
 2. Keep **Task 1 — A=0.2** and **DP8 — start here** for your first attempt.

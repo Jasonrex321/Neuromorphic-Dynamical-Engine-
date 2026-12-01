@@ -32,3 +32,6 @@ data/processed/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Local release asset staging
+/release-assets/

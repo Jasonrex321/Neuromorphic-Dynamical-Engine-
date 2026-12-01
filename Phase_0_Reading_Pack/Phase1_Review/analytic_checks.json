@@ -1,0 +1,39 @@
+{
+	"kernel":"15.0.1 for Microsoft Windows (64-bit) (July 2, 2026)",
+	"testCount":27,
+	"succeeded":27,
+	"failed":0,
+	"samePositionDifferentFuture":[
+		-0.191504196326,
+		1.54132388887
+	],
+	"sameBinaryHistoryDifferentFuture":{
+		"initialConditions":[
+			[
+				-1.2248,
+				-0.108664
+			],
+			[
+				-0.921585,
+				0.374632
+			]
+		],
+		"commonLabel":-1,
+		"historySamples":256,
+		"switches":[
+			false,
+			true
+		]
+	},
+	"maxQTGradientError":7.731997264670554e-10,
+	"instantaneousTiltLimit":0.3849001794597505,
+	"energyDerivative":"-(delta*v^2) + amplitude*v*Cos[theta]",
+	"cubicClosureCounterexample":"2*v^2*x - delta*v*x^2 + alpha*x^3 - beta*x^5 + amplitude*x^2*Cos[theta]",
+	"empiricalClaimsNotProved":[
+		"QT predictive superiority",
+		"finite delay sufficiency",
+		"optical illusion biological validity",
+		"large-data statistical power",
+		"true chaos in both pilot regimes"
+	]
+}

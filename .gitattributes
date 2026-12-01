@@ -5,3 +5,6 @@
 *.bib text eol=lf
 *.ris text eol=lf
 *.csv text eol=lf
+# Preserve source bytes used by the frozen benchmark hashes.
+Phase_0_Reading_Pack/Phase1_Review/phase2_reservoir/** -text whitespace=cr-at-eol,-blank-at-eof
+Phase_0_Reading_Pack/Phase1_Review/*.wl -text whitespace=cr-at-eol,-blank-at-eof

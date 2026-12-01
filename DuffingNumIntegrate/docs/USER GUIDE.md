@@ -1,10 +1,3 @@
-# Git checkout setup
-
-Generated data are not included in Git. First restore the original accepted pilot
-using [Data setup](../data/README.md). Existing distribution instructions below
-apply after that step. Full numerical regeneration does not require old data but
-needs the larger solver edition, adequate RAM and fresh acceptance checks.
-
 # User guide
 
 ## What this project does

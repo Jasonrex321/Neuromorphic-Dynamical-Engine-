@@ -1,74 +1,24 @@
 # Neuromorphic Dynamical Engine
 
-A research project investigating whether a quantum-tunnelling-inspired neural model, extended with leakage, adaptation, and recurrent excitation/inhibition, can describe bistable perceptual switching and support useful Koopman analysis.
+I put the Duffing work in one place so everyone on the team can inspect the same data, run the same code, and tell which results we have already checked. I started with the numerical reference because a forecast comparison is only as good as the trajectory and event labels it is scored against.
 
-**Status: Phase 0 : literature, architecture, and feasibility investigation.** This repository currently contains research documentation and a curated bibliography. A runnable neural engine has not been implemented yet.
-
-## Research scope
-
-The first goal is a small, defensible experiment: reproduce an existing QT baseline, define its evolving state, and compare a minimal dynamical extension against a conventional recurrent model using the same ambiguous stimuli.
-
-- **QT baseline:** audit the published QT-DNN and QT-oscillator equations, state variables, and available implementations.
-- **Biological-style dynamics:** examine leakage, adaptation, recurrent excitation, mutual/lateral inhibition, and noise as mechanisms for competing perceptual states.
-- **Koopman analysis:** start with state and delay observables; compare DMD/EDMD predictions and identify where finite-dimensional approximations fail.
-- **TDA:** consider a small, separate observable ablation only if it earns its place through predictive or interpretive value.
-- **Hypergraphs:** deferred; retained as optional background reading. They are outside the active experiment and are not a prerequisite for Phase 1.
-
-QT is a computational inspiration. The project does not assume quantum tunnelling is the biological mechanism of human perception. Component precedents exist; novelty must be established through the prior-art audit.
+**Current result.** We completed the clean well-switch benchmark at drive amplitude `A = 0.30`. A tanh reservoir got **1.85%** balanced switch error, the known Duffing equation with estimated velocity got **1.50%**, and the tunnelling-inspired reservoir got **8.88%**. The next experiment measures whether a model can give enough warning to start diagnostic capture when position readings are imperfect.
 
 ## Start here
 
-1. Read the [Phase 0 reading guide](docs/literature/PHASE0_READING_GUIDE.md) and its 12-paper starting sequence.
-2. Use the shared [Zotero collection](https://www.zotero.org/groups/6702333/collections/37TUR7NF), **QBKT-DNN Research Team → Papers to Review**, filtered by **Phase 0**.
-3. Choose a task from the [roadmap](ROADMAP.md) and the [existing issues](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/issues).
-4. Record evidence, assumptions, and unresolved questions in the relevant deliverable below. The starter documents are investigation outlines, not completed audits.
+| If you want to… | Open… |
+| --- | --- |
+| Understand what I built, why, and how to check it | [Duffing team handoff](docs/DUFFING_HANDOFF.md) |
+| Open the dataset viewer or export training windows | [Duffing application guide](DuffingNumIntegrate/README.md) |
+| Inspect the Julia package, validation, or HDF5 schema | [Julia reference solver](DuffingNumIntegrate/engine/DuffingReference/README.md) |
+| Check the clean model comparison and reproduce it | [Phase 2 switch benchmark](Phase_0_Reading_Pack/Phase1_Review/phase2_reservoir/README.md) |
+| Review the next experiment before we fit models | [Imperfect-measurement warning protocol](docs/WARNING_EXPERIMENT.md) |
+| Download the pilot, benchmark evidence, or large raw data | [Duffing handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) |
 
-## Phase 0 deliverables
+## Research background
 
-| Workstream | Document | Existing task |
-| --- | --- | --- |
-| QT architecture and Koopman feasibility | [QT_KOOPMAN_PHASE0.md](QT_KOOPMAN_PHASE0.md) | [Issue #1](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/issues/1) |
-| Minimal biological dynamics | [BIOLOGICAL_DYNAMICS_PHASE0.md](BIOLOGICAL_DYNAMICS_PHASE0.md) | [Issue #2](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/issues/2) |
-| Prior art and novelty | [PRIOR_ART_PHASE0.md](PRIOR_ART_PHASE0.md) | [Issue #3](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/issues/3) |
-| Integration and Phase 1 scope | [PHASE1_SPECIFICATION.md](PHASE1_SPECIFICATION.md) | [Issue #4](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/issues/4) |
+I kept the [Phase 0 reading guide](docs/literature/PHASE0_READING_GUIDE.md), [reference catalog](docs/literature/phase0_papers.csv), [BibTeX](docs/literature/phase0_references.bib), and [RIS](docs/literature/phase0_papers.ris) available for the team. The [shared Zotero collection](https://www.zotero.org/groups/6702333/collections/37TUR7NF) already contains the references. Use [existing issues](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/issues) and [contributing instructions](CONTRIBUTING.md) when adding work. The Phase 0 files on [QT and Koopman](QT_KOOPMAN_PHASE0.md), [biological dynamics](BIOLOGICAL_DYNAMICS_PHASE0.md), [prior art](PRIOR_ART_PHASE0.md), and [integration](PHASE1_SPECIFICATION.md) record the earlier project scope.
 
-## Literature resources
+I treat the Duffing result as evidence about classical well crossings under a specified drive. The result gives us an observable transition to study before making claims about perceptual switching or adding more architectural components.
 
-The bibliography contains **60 distinct references** with relevance notes, limitations, and screening depth. The active reading guide treats hypergraph papers as background.
-
-- [Annotated reading guide](docs/literature/PHASE0_READING_GUIDE.md)
-- [Reference catalog (CSV)](docs/literature/phase0_papers.csv)
-- [BibTeX](docs/literature/phase0_references.bib)
-- [RIS for Zotero import](docs/literature/phase0_papers.ris)
-
-The shared Zotero collection already contains these references; importing RIS into it again can create duplicates. PDFs are not included. Abstract or title/method screening is a starting point, not full-text critical appraisal.
-
-## Working locally
-
-For documentation work, clone the repository and follow [CONTRIBUTING.md](CONTRIBUTING.md):
-
-```sh
-git clone https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-.git
-cd Neuromorphic-Dynamical-Engine-
-python scripts/check_docs.py
-```
-
-The documentation check uses Python 3.11 or newer and only the standard library. Simulation dependencies and execution instructions will be added when the Phase 1 model is agreed and implemented.
-
-## Evaluation direction
-
-Candidate measurements include switching rate, dwell-time distributions and serial correlations, transition duration, response to input/noise perturbations, and held-out prediction error. Exact metrics, splits, baselines, and success criteria remain decisions for Phase 0 integration.
-
-Keep structural observables separate from claims about biological mechanisms. Fixed connectivity summaries cannot explain changes within a trial unless an activity-dependent graph is explicitly defined. A fitted Koopman matrix does not by itself establish exact global linearization of a multistable system.
-
-## Contributing and license
-
-Use evidence-linked changes and small pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for the research workflow and [LICENSE](LICENSE) for the existing MIT license. Third-party papers and datasets retain their own licenses.
-
-## Duffing numerical solver
-
-The package is in [DuffingNumIntegrate](DuffingNumIntegrate/README.md), including
-the Julia engine, frozen dependencies, Docker application, beginner guide and
-tests. Generated data are distributed separately; follow its data setup before
-using the accepted-pilot export workflow. Container packaging does not establish
-a QTDNN/Koopman forecasting benefit or qualify untested numerical runs.
+Project code uses the existing [MIT license](LICENSE). Third-party papers, code, and datasets retain their original terms.
