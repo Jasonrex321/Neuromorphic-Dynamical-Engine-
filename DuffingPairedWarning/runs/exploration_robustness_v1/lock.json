@@ -1,0 +1,116 @@
+{
+  "protocol_sha256": "44863871e500053bc78650163187a3bde0abec25720484adbae513246775b2d2",
+  "weights_sha256": "c8f1e35288c1b092d00cffba71c54ac230681b756eba45e2866055910ce39458",
+  "development_sha256": "a0c687f490017b2bdde365b3522fc50f398fbc1b14a43fb5ec4b9400ec5cd8fe",
+  "selected_gap_hold": 3,
+  "thresholds": {
+    "ordinary": {
+      "fixed_policy": {
+        "model": "frozen",
+        "threshold": 0.9197361135482789,
+        "missing_limit": 0
+      },
+      "frozen_recalibrated": {
+        "model": "frozen",
+        "threshold": 0.9275662356615066,
+        "missing_limit": 0
+      },
+      "single_recalibrated": {
+        "model": "one_fit",
+        "threshold": 0.940742472410202,
+        "missing_limit": 0
+      },
+      "mixed_recalibrated": {
+        "model": "mixed",
+        "threshold": 0.9115081882476805,
+        "missing_limit": 0
+      },
+      "physics_recalibrated": {
+        "model": "adaptive",
+        "threshold": 1.0,
+        "missing_limit": 0
+      }
+    },
+    "noise20": {
+      "fixed_policy": {
+        "model": "frozen",
+        "threshold": 0.9197361135482789,
+        "missing_limit": 0
+      },
+      "frozen_recalibrated": {
+        "model": "frozen",
+        "threshold": 0.9460952949523926,
+        "missing_limit": 0
+      },
+      "single_recalibrated": {
+        "model": "one_fit",
+        "threshold": 0.96746040225029,
+        "missing_limit": 0
+      },
+      "mixed_recalibrated": {
+        "model": "mixed",
+        "threshold": 0.9585533142089844,
+        "missing_limit": 0
+      },
+      "physics_recalibrated": {
+        "model": "adaptive",
+        "threshold": 0.890625,
+        "missing_limit": 0
+      }
+    },
+    "gap": {
+      "fixed_policy": {
+        "model": "frozen",
+        "threshold": 0.9197361135482789,
+        "missing_limit": 3
+      },
+      "frozen_recalibrated": {
+        "model": "frozen",
+        "threshold": 0.9265091761946679,
+        "missing_limit": 3
+      },
+      "single_recalibrated": {
+        "model": "one_fit",
+        "threshold": 0.9408897483348847,
+        "missing_limit": 3
+      },
+      "mixed_recalibrated": {
+        "model": "mixed",
+        "threshold": 0.9106484109163285,
+        "missing_limit": 3
+      },
+      "physics_recalibrated": {
+        "model": "adaptive",
+        "threshold": 0.953125,
+        "missing_limit": 3
+      }
+    },
+    "irregular": {
+      "fixed_policy": {
+        "model": "frozen",
+        "threshold": 0.9197361135482789,
+        "missing_limit": 0
+      },
+      "frozen_recalibrated": {
+        "model": "frozen",
+        "threshold": 0.9328772246837616,
+        "missing_limit": 0
+      },
+      "single_recalibrated": {
+        "model": "one_fit",
+        "threshold": 0.9448774456977844,
+        "missing_limit": 0
+      },
+      "mixed_recalibrated": {
+        "model": "mixed",
+        "threshold": 0.936582008600235,
+        "missing_limit": 0
+      },
+      "physics_recalibrated": {
+        "model": "adaptive",
+        "threshold": 1.0,
+        "missing_limit": 0
+      }
+    }
+  }
+}

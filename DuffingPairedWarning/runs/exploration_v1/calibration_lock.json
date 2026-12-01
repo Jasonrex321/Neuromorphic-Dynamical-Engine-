@@ -1,0 +1,177 @@
+{
+  "protocol_sha256": "12686ae0b13a9c7eafe2eaa8160432174c63fdbdb36486b0e1733917e1c16466",
+  "thresholds": {
+    "adaptive": 0.953125,
+    "fixed": "inf",
+    "current_damping_oracle": 0.921875,
+    "bank": 0.921875,
+    "physics_features": 0.9197361135482789,
+    "feedforward16": 0.885350131392479,
+    "gru_obs16": 0.5413797035813331,
+    "gru16": 0.7493993699550631,
+    "gru32": 0.7496291184425354,
+    "gru64": 0.7497483158111573,
+    "gru16_single": 0.7674062466621399,
+    "feedforward16_single": 0.8894869762659073
+  },
+  "calibration": {
+    "adaptive": {
+      "hits": 217,
+      "events": 325,
+      "alerts": 298,
+      "uncredited": 45,
+      "exposure_periods": 1152.0,
+      "recall": 0.6676923076923077,
+      "uncredited_per_100_periods": 3.90625,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "fixed": {
+      "hits": 0,
+      "events": 325,
+      "alerts": 0,
+      "uncredited": 0,
+      "exposure_periods": 1152.0,
+      "recall": 0.0,
+      "uncredited_per_100_periods": 0.0,
+      "availability": 1.0,
+      "median_lead": null
+    },
+    "current_damping_oracle": {
+      "hits": 279,
+      "events": 325,
+      "alerts": 377,
+      "uncredited": 38,
+      "exposure_periods": 1152.0,
+      "recall": 0.8584615384615385,
+      "uncredited_per_100_periods": 3.298611111111111,
+      "availability": 1.0,
+      "median_lead": 15.0
+    },
+    "bank": {
+      "hits": 235,
+      "events": 325,
+      "alerts": 320,
+      "uncredited": 40,
+      "exposure_periods": 1152.0,
+      "recall": 0.7230769230769231,
+      "uncredited_per_100_periods": 3.4722222222222223,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "physics_features": {
+      "hits": 293,
+      "events": 325,
+      "alerts": 385,
+      "uncredited": 43,
+      "exposure_periods": 1152.0,
+      "recall": 0.9015384615384615,
+      "uncredited_per_100_periods": 3.732638888888889,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "feedforward16": {
+      "hits": 288,
+      "events": 325,
+      "alerts": 380,
+      "uncredited": 44,
+      "exposure_periods": 1152.0,
+      "recall": 0.8861538461538462,
+      "uncredited_per_100_periods": 3.8194444444444446,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "gru_obs16": {
+      "hits": 118,
+      "events": 325,
+      "alerts": 176,
+      "uncredited": 41,
+      "exposure_periods": 1152.0,
+      "recall": 0.3630769230769231,
+      "uncredited_per_100_periods": 3.5590277777777777,
+      "availability": 1.0,
+      "median_lead": 10.0
+    },
+    "gru16": {
+      "hits": 293,
+      "events": 325,
+      "alerts": 373,
+      "uncredited": 30,
+      "exposure_periods": 1152.0,
+      "recall": 0.9015384615384615,
+      "uncredited_per_100_periods": 2.6041666666666665,
+      "availability": 1.0,
+      "median_lead": 12.0
+    },
+    "gru32": {
+      "hits": 291,
+      "events": 325,
+      "alerts": 378,
+      "uncredited": 38,
+      "exposure_periods": 1152.0,
+      "recall": 0.8953846153846153,
+      "uncredited_per_100_periods": 3.298611111111111,
+      "availability": 1.0,
+      "median_lead": 12.0
+    },
+    "gru64": {
+      "hits": 290,
+      "events": 325,
+      "alerts": 378,
+      "uncredited": 38,
+      "exposure_periods": 1152.0,
+      "recall": 0.8923076923076924,
+      "uncredited_per_100_periods": 3.298611111111111,
+      "availability": 1.0,
+      "median_lead": 12.0
+    },
+    "gru16_single": {
+      "hits": 284,
+      "events": 325,
+      "alerts": 365,
+      "uncredited": 32,
+      "exposure_periods": 1152.0,
+      "recall": 0.8738461538461538,
+      "uncredited_per_100_periods": 2.7777777777777777,
+      "availability": 1.0,
+      "median_lead": 12.0
+    },
+    "feedforward16_single": {
+      "hits": 289,
+      "events": 325,
+      "alerts": 381,
+      "uncredited": 43,
+      "exposure_periods": 1152.0,
+      "recall": 0.8892307692307693,
+      "uncredited_per_100_periods": 3.732638888888889,
+      "availability": 1.0,
+      "median_lead": 13.0
+    }
+  },
+  "weights": {
+    "physics_features": {
+      "physics_features_647901.pt": "08439089144c857e90ddbf76e8368343881c99213666ca95d3d65e6534169d36",
+      "physics_features_647902.pt": "66fd35b15c60cd8e90e3424080b1ea8a90400a3134a14fd0431d2efef76ebd48"
+    },
+    "feedforward16": {
+      "feedforward16_647901.pt": "b58cd8df40b939b32c3915be1babbaf908293105726c36e4ab385111e658368f",
+      "feedforward16_647902.pt": "bc665da46e03a5ff4dfc015ef637ddd979f07dda09ac145f7d8349a67c9d4f98"
+    },
+    "gru_obs16": {
+      "gru_obs16_647901.pt": "1e0fb58e7c452cb0225e6f429c9d96300e905c09898d3c503180818075d37a3f",
+      "gru_obs16_647902.pt": "79a86a95046c001894e1db5c433decdec01f3d10590bb1d0b2b052d2694cbd76"
+    },
+    "gru16": {
+      "gru16_647901.pt": "292832825e23a537a659098990bc8c994361be7333af1451ee1ddb951579bfe1",
+      "gru16_647902.pt": "e55623eb9cdcbd108c6aeed83a7158ec9a0b6b1b45038871e31a6be5ff457051"
+    },
+    "gru32": {
+      "gru32_647901.pt": "903abde7a7cb0bc493ab9f8d3d2939815c668fcbd5c72d7b36e366d2df431b83",
+      "gru32_647902.pt": "d5aa7eb81c8fea181a1afc8902022d2ccf737e2fa23b321436b6c03894ab75d9"
+    },
+    "gru64": {
+      "gru64_647901.pt": "f5057a8451d5e5336c3f11017870f795969b3ec0566434aba15611483dbcb8b4",
+      "gru64_647902.pt": "bceca9a0e5dbbff991ad2541c00b273ebe2a97f1479015cf550af4049d33d288"
+    }
+  }
+}

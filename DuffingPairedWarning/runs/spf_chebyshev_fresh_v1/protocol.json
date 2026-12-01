@@ -1,0 +1,184 @@
+{
+  "arms": {
+    "central_gru": "GRU + single physics forecast",
+    "cheb_stt_gru": "GRU + Chebyshev STT"
+  },
+  "test_settings": [
+    {
+      "id": "fresh_0",
+      "normalized": [
+        -0.85,
+        -0.7,
+        0.3
+      ],
+      "config": [
+        0.17450000000000002,
+        0.265,
+        1.236
+      ],
+      "count": 80,
+      "seed": 624060,
+      "within_training_bounds": true
+    },
+    {
+      "id": "fresh_1",
+      "normalized": [
+        0.8,
+        0.8,
+        -0.65
+      ],
+      "config": [
+        0.224,
+        0.33999999999999997,
+        1.1219999999999999
+      ],
+      "count": 80,
+      "seed": 624061,
+      "within_training_bounds": true
+    },
+    {
+      "id": "fresh_2",
+      "normalized": [
+        -0.4,
+        0.55,
+        0.75
+      ],
+      "config": [
+        0.188,
+        0.3275,
+        1.29
+      ],
+      "count": 80,
+      "seed": 624062,
+      "within_training_bounds": true
+    },
+    {
+      "id": "fresh_3",
+      "normalized": [
+        0.45,
+        -0.65,
+        -0.8
+      ],
+      "config": [
+        0.21350000000000002,
+        0.26749999999999996,
+        1.1039999999999999
+      ],
+      "count": 80,
+      "seed": 624063,
+      "within_training_bounds": true
+    },
+    {
+      "id": "fresh_4",
+      "normalized": [
+        0.15,
+        -0.15,
+        0.2
+      ],
+      "config": [
+        0.20450000000000002,
+        0.2925,
+        1.224
+      ],
+      "count": 80,
+      "seed": 624064,
+      "within_training_bounds": true
+    },
+    {
+      "id": "fresh_5",
+      "normalized": [
+        1.35,
+        0.35,
+        -0.4
+      ],
+      "config": [
+        0.24050000000000002,
+        0.3175,
+        1.152
+      ],
+      "count": 80,
+      "seed": 624065,
+      "within_training_bounds": false
+    },
+    {
+      "id": "fresh_6",
+      "normalized": [
+        -0.35,
+        -1.35,
+        0.45
+      ],
+      "config": [
+        0.1895,
+        0.23249999999999998,
+        1.254
+      ],
+      "count": 80,
+      "seed": 624066,
+      "within_training_bounds": false
+    },
+    {
+      "id": "fresh_7",
+      "normalized": [
+        0.4,
+        -0.3,
+        1.35
+      ],
+      "config": [
+        0.21200000000000002,
+        0.285,
+        1.3619999999999999
+      ],
+      "count": 80,
+      "seed": 624067,
+      "within_training_bounds": false
+    }
+  ],
+  "test_alert_cap": 5.0,
+  "archived_lock_sha256": "8829f9ffb927f47c585fb0d96c075cb59ce5dd9af125ceea6c461a10606d2e1e",
+  "thresholds": {
+    "central_gru": 0.931525319814682,
+    "cheb_stt_gru": 0.9568353295326233
+  },
+  "checkpoint_sha256": {
+    "central_gru": {
+      "central_gru_623101.pt": "5d49702726ba3640e0be1649355dc9782c17ebb3758dcc081a00cd18d90d7a51",
+      "central_gru_623102.pt": "d8d2fba56d3a8a94ff6aa1f2973a4b72c7e615b7edc4accfb01b43e5a1339b8d"
+    },
+    "cheb_stt_gru": {
+      "cheb_stt_gru_623101.pt": "889fc646bd593ccb94c45112331cc76633f0215e0f5d64d5879dcda75e07154b",
+      "cheb_stt_gru_623102.pt": "b3332f004ecb83e8e17fd9d8733c8fb6376f0a1a2afdff98eea526a7e7b2339b"
+    }
+  },
+  "source_sha256": {
+    "transition_study.py": "69e8ebac1a7bf97616fe2c9138e3cb7a2f33bc095f3dd374d1576becf70875ff",
+    "transition_features.py": "b41c19c2a7f6cbfb7088ec7934a32e9c53dded2d90358aef5ced9248b4768842",
+    "rnn_warning.py": "794e0040ef767a598ce8e330cde0f8aabeff9efb76c5b7ad127d40c061cd0e7e",
+    "experiment.py": "5689babbbc61bc4a7f7b2c088b883243682cbc5fdd2922015872ea52eefb7417",
+    "physics_timing_warning.py": "719febc83098360491f5df59a41fe748085d0aceb9760d1e063bbc074f1c9037",
+    "timing_warning.py": "d1a43d8b35abecaf5b64526e169a167622930319a1ee33387ad9815f844b8a7f",
+    "compare_spf_chebyshev.py": "a73fefa2df19b25d7977970aae75019585b535d45f18f41eed4cabb160dda376",
+    "transition_holdout.py": "c05056e71825d7a0f30dd73ee4a9012c9f70918afc8977ba00017fab260b33fe"
+  },
+  "truth": {
+    "integrator": "DOP853",
+    "cross_check_tolerances": [
+      [
+        2e-12,
+        2e-14
+      ],
+      [
+        2e-13,
+        2e-15
+      ]
+    ],
+    "accepted_tolerance": [
+      2e-13,
+      2e-15
+    ]
+  },
+  "bootstrap": {
+    "seed": 624120,
+    "draws": 4000,
+    "unit": "trajectory within setting"
+  }
+}

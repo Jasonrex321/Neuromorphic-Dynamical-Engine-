@@ -1,6 +1,8 @@
 # Warning from imperfect measurements
 
-**Status: proposed protocol.** I want to know whether a model can give us enough warning to start high-rate diagnostic capture when the position sensor is imperfect. I will evaluate the warning against a logistic model and a causal state estimator that uses the known Duffing equation. All three models get the same sensor history and drive phase.
+**Status.** I kept this as the original proposal. The [completed transition study](DUFFING_TRANSITION_RESULTS.md) reports the first-entry protocol and the held-out results.
+
+I want to know whether a model can give us enough warning to start high-rate diagnostic capture when the position sensor is imperfect. I will evaluate the warning against a logistic model and a causal state estimator that uses the known Duffing equation. All three models get the same sensor history and drive phase.
 
 ## Proposed operating point
 

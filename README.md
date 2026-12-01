@@ -2,7 +2,7 @@
 
 I put the Duffing work in one place so everyone on the team can inspect the same data, run the same code, and tell which results we have already checked. I started with the numerical reference because a forecast comparison is only as good as the trajectory and event labels it is scored against.
 
-**Current result.** We completed the clean well-switch benchmark at drive amplitude `A = 0.30`. A tanh reservoir got **1.85%** balanced switch error, the known Duffing equation with estimated velocity got **1.50%**, and the tunnelling-inspired reservoir got **8.88%**. The next experiment measures whether a model can give enough warning to start diagnostic capture when position readings are imperfect.
+**Current result.** I tested whether noisy displacement and the observed drive were enough to warn before the Duffing oscillator switched wells. In fresh simulations, the feed-forward model with physics features warned on **432 of 482 transitions** between a quarter and one drive period ahead. It issued **4.57 uncredited warnings per 100 periods** and passed the operating limit in **7 of 12 settings**. The coupled-oscillator comparison tests what carries to a system with an unobserved degree of freedom.
 
 ## Start here
 
@@ -12,7 +12,9 @@ I put the Duffing work in one place so everyone on the team can inspect the same
 | Open the dataset viewer or export training windows | [Duffing application guide](DuffingNumIntegrate/README.md) |
 | Inspect the Julia package, validation, or HDF5 schema | [Julia reference solver](DuffingNumIntegrate/engine/DuffingReference/README.md) |
 | Check the clean model comparison and reproduce it | [Phase 2 switch benchmark](Phase_0_Reading_Pack/Phase1_Review/phase2_reservoir/README.md) |
-| Review the next experiment before we fit models | [Imperfect-measurement warning protocol](docs/WARNING_EXPERIMENT.md) |
+| Inspect the presentation figures and headline results | [Duffing transition study](docs/DUFFING_TRANSITION_RESULTS.md) |
+| Replay scores from the locked experiment data | [Transition study code and evidence](DuffingPairedWarning/exploration_study/README.md) |
+| Read the original plan for warning from imperfect measurements | [Original warning proposal](docs/WARNING_EXPERIMENT.md) |
 | Download the pilot, benchmark evidence, or large raw data | [Duffing handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) |
 
 ## Research background

@@ -1,0 +1,22 @@
+{
+  "condition": {
+    "drive": 0.249,
+    "frequency": 1.162,
+    "family": "constant",
+    "count": 18,
+    "seed": 647100,
+    "group": 0,
+    "gamma_start": 0.17400000000000002,
+    "gamma_end": 0.17400000000000002,
+    "jump_tick": 71
+  },
+  "origins": 2304,
+  "max_probability_difference": {
+    "adaptive": 0.0,
+    "physics_features": 5.960464477539063e-08
+  },
+  "alarm_states_equal": true,
+  "warning_episodes_equal": true,
+  "ordinary_archive_sha256": "f7e227180293ab40e433476764a2a5177e6b004c93227deb51cec659a85e980a",
+  "replay_source_sha256": "414bd14998c802db1c8b37bed2be717f2d40f8fcd3809ae80b52c8dc0d67c9ae"
+}

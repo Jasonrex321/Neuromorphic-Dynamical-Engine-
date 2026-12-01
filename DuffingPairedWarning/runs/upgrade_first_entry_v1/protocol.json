@@ -1,0 +1,516 @@
+{
+  "rows": {
+    "train": [
+      {
+        "id": "train_0",
+        "config": [
+          0.17300000000000001,
+          0.255,
+          1.0919999999999999
+        ],
+        "n": 16,
+        "seed": 626000
+      },
+      {
+        "id": "train_1",
+        "config": [
+          0.17300000000000001,
+          0.255,
+          1.308
+        ],
+        "n": 16,
+        "seed": 626001
+      },
+      {
+        "id": "train_2",
+        "config": [
+          0.17300000000000001,
+          0.345,
+          1.0919999999999999
+        ],
+        "n": 16,
+        "seed": 626002
+      },
+      {
+        "id": "train_3",
+        "config": [
+          0.17300000000000001,
+          0.345,
+          1.308
+        ],
+        "n": 16,
+        "seed": 626003
+      },
+      {
+        "id": "train_4",
+        "config": [
+          0.227,
+          0.255,
+          1.0919999999999999
+        ],
+        "n": 16,
+        "seed": 626004
+      },
+      {
+        "id": "train_5",
+        "config": [
+          0.227,
+          0.255,
+          1.308
+        ],
+        "n": 16,
+        "seed": 626005
+      },
+      {
+        "id": "train_6",
+        "config": [
+          0.227,
+          0.345,
+          1.0919999999999999
+        ],
+        "n": 16,
+        "seed": 626006
+      },
+      {
+        "id": "train_7",
+        "config": [
+          0.227,
+          0.345,
+          1.308
+        ],
+        "n": 16,
+        "seed": 626007
+      },
+      {
+        "id": "train_8",
+        "config": [
+          0.203,
+          0.295,
+          1.218
+        ],
+        "n": 16,
+        "seed": 626008
+      },
+      {
+        "id": "train_9",
+        "config": [
+          0.18050000000000002,
+          0.31,
+          1.14
+        ],
+        "n": 16,
+        "seed": 626009
+      },
+      {
+        "id": "train_10",
+        "config": [
+          0.21500000000000002,
+          0.27999999999999997,
+          1.254
+        ],
+        "n": 16,
+        "seed": 626010
+      }
+    ],
+    "select": [
+      {
+        "id": "select_0",
+        "config": [
+          0.18050000000000002,
+          0.2825,
+          1.236
+        ],
+        "n": 24,
+        "seed": 626100
+      },
+      {
+        "id": "select_1",
+        "config": [
+          0.21650000000000003,
+          0.32,
+          1.14
+        ],
+        "n": 24,
+        "seed": 626101
+      },
+      {
+        "id": "select_2",
+        "config": [
+          0.2015,
+          0.3275,
+          1.212
+        ],
+        "n": 24,
+        "seed": 626102
+      }
+    ],
+    "calibrate": [
+      {
+        "id": "calibrate_0",
+        "config": [
+          0.18200000000000002,
+          0.3125,
+          1.266
+        ],
+        "n": 36,
+        "seed": 626200
+      },
+      {
+        "id": "calibrate_1",
+        "config": [
+          0.218,
+          0.2875,
+          1.134
+        ],
+        "n": 36,
+        "seed": 626201
+      },
+      {
+        "id": "calibrate_2",
+        "config": [
+          0.1925,
+          0.26749999999999996,
+          1.158
+        ],
+        "n": 36,
+        "seed": 626202
+      },
+      {
+        "id": "calibrate_3",
+        "config": [
+          0.21050000000000002,
+          0.3375,
+          1.224
+        ],
+        "n": 36,
+        "seed": 626203
+      }
+    ],
+    "test": [
+      {
+        "id": "test_0",
+        "config": [
+          0.17900000000000002,
+          0.27999999999999997,
+          1.158
+        ],
+        "n": 48,
+        "seed": 626300
+      },
+      {
+        "id": "test_1",
+        "config": [
+          0.221,
+          0.3275,
+          1.248
+        ],
+        "n": 48,
+        "seed": 626301
+      },
+      {
+        "id": "test_2",
+        "config": [
+          0.1865,
+          0.33499999999999996,
+          1.1219999999999999
+        ],
+        "n": 48,
+        "seed": 626302
+      },
+      {
+        "id": "test_3",
+        "config": [
+          0.21650000000000003,
+          0.265,
+          1.284
+        ],
+        "n": 48,
+        "seed": 626303
+      },
+      {
+        "id": "test_4",
+        "config": [
+          0.20600000000000002,
+          0.31,
+          1.188
+        ],
+        "n": 48,
+        "seed": 626304
+      },
+      {
+        "id": "test_5",
+        "config": [
+          0.23900000000000002,
+          0.3075,
+          1.188
+        ],
+        "n": 48,
+        "seed": 626305
+      },
+      {
+        "id": "test_6",
+        "config": [
+          0.194,
+          0.235,
+          1.224
+        ],
+        "n": 48,
+        "seed": 626306
+      },
+      {
+        "id": "test_7",
+        "config": [
+          0.20750000000000002,
+          0.29,
+          1.3559999999999999
+        ],
+        "n": 48,
+        "seed": 626307
+      }
+    ],
+    "fold": [
+      {
+        "id": "fold_-0.0020",
+        "config": [
+          0.2,
+          0.11569690830462985,
+          1.2
+        ],
+        "n": 48,
+        "seed": 626500,
+        "fold_sampling": true
+      },
+      {
+        "id": "fold_-0.0005",
+        "config": [
+          0.2,
+          0.11719690830462985,
+          1.2
+        ],
+        "n": 48,
+        "seed": 626501,
+        "fold_sampling": true
+      },
+      {
+        "id": "fold_+0.0005",
+        "config": [
+          0.2,
+          0.11819690830462985,
+          1.2
+        ],
+        "n": 48,
+        "seed": 626502,
+        "fold_sampling": true
+      },
+      {
+        "id": "fold_+0.0020",
+        "config": [
+          0.2,
+          0.11969690830462985,
+          1.2
+        ],
+        "n": 48,
+        "seed": 626503,
+        "fold_sampling": true
+      }
+    ]
+  },
+  "arms": [
+    "central_gru",
+    "cheb_stt_gru",
+    "direct_gru",
+    "direct_timing_gru",
+    "physics16",
+    "physics64",
+    "physics_adaptive",
+    "physics_stream16",
+    "physics_mixture16"
+  ],
+  "conditions": [
+    "known",
+    "damping_bias",
+    "damping_drift",
+    "fold"
+  ],
+  "seeds": [
+    6261011,
+    6261012
+  ],
+  "epochs": 12,
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "torch": "2.14.0+cpu",
+    "threads": 2
+  },
+  "monitor_ticks": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+  ],
+  "lead_range": [
+    4,
+    16
+  ],
+  "test_cap": 5.0,
+  "calibration_cap": 4.0,
+  "observation_noise_fraction": 0.1,
+  "scoring": "rising edges; earliest true target entry only; one credit per switch; guard events out of recall denominator",
+  "adaptive": "64 points if actionable vote nonunanimous or central distance to either core <0.025; otherwise 16",
+  "streaming_process_std_relative_to_measurement_sd": [
+    0.15,
+    0.4
+  ],
+  "streaming_mixture": "Two pooled training priors split by position sign, updated by measurement likelihood. Eight points per component.",
+  "damping_bias": "reported damping 5 percent above true; paired with known on identical records",
+  "damping_drift": "true damping varies linearly from 90 to 110 percent of reported damping",
+  "fold_initials": "half near symmetry-related fold states, half uniform; targeted out-of-distribution stress",
+  "sources": {
+    "upgrade_study\\run_upgrade.py": "8274982cc26eb83fa13e70f7cf10fe4d5f1f3ed386048a6085dcccc7587e71f7",
+    "upgrade_study\\features.py": "da2554ffbca43808c84e2e25a53ba960b43e65eb32056a322dcef23cbdf08b61"
+  },
+  "historical_sources": {
+    "transition_study.py": "69e8ebac1a7bf97616fe2c9138e3cb7a2f33bc095f3dd374d1576becf70875ff",
+    "transition_features.py": "b41c19c2a7f6cbfb7088ec7934a32e9c53dded2d90358aef5ced9248b4768842",
+    "rnn_warning.py": "794e0040ef767a598ce8e330cde0f8aabeff9efb76c5b7ad127d40c061cd0e7e",
+    "experiment.py": "5689babbbc61bc4a7f7b2c088b883243682cbc5fdd2922015872ea52eefb7417",
+    "physics_timing_warning.py": "719febc83098360491f5df59a41fe748085d0aceb9760d1e063bbc074f1c9037",
+    "timing_warning.py": "d1a43d8b35abecaf5b64526e169a167622930319a1ee33387ad9815f844b8a7f"
+  },
+  "truth_tolerances": [
+    [
+      2e-12,
+      2e-14
+    ],
+    [
+      2e-13,
+      2e-15
+    ]
+  ]
+}

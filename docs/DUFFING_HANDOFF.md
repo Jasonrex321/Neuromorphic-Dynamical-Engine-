@@ -60,4 +60,4 @@ The Julia model fit, source fixture reproduction, and independent Mathematica ch
 
 Balanced switch error averages the miss rate on switch windows and the false alarm rate on stay windows, with trajectory-level averaging. QT increased that error by 7.03 percentage points. The paired 95% interval for the increase was 5.05 to 9.12 points. The prespecified rule closed the QT branch for this benchmark. The conditional `A = 0.35` transfer experiment did not run.
 
-I want the next comparison to answer whether the tanh model can trigger an action in time from imperfect measurements. I propose that we [agree on the warning protocol](WARNING_EXPERIMENT.md) before looking at a new holdout. Owen and Pranav can use the data and label checks. Jack and Bryson can use the common model interface and scoring rules. I will bring the results and independent checks together for the presentation.
+I used the clean benchmark to motivate a [warning protocol for imperfect measurements](WARNING_EXPERIMENT.md). The [completed first-entry study](DUFFING_TRANSITION_RESULTS.md) gives the team the held-out results, presentation figures, and commands to reconstruct how alerts were credited.

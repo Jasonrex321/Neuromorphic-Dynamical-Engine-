@@ -1,0 +1,822 @@
+{
+  "source_sha256": {
+    "exploration_study\\robustness_followup.py": "482e2bc3b15ecc82960cb71713b79a63728b5cd8f69f553607d90ab1488c209a"
+  },
+  "primary_deployment_sha256": "f83c726b8c9721bcb370e56a384eb3d2eda2b39817f3862b860ca24d5c1f540c",
+  "train": [
+    {
+      "family": "constant",
+      "group": 0,
+      "drive": 0.252,
+      "frequency": 1.087,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641000
+    },
+    {
+      "family": "drift",
+      "group": 0,
+      "drive": 0.252,
+      "frequency": 1.087,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641001
+    },
+    {
+      "family": "jump",
+      "group": 0,
+      "drive": 0.252,
+      "frequency": 1.087,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641002
+    },
+    {
+      "family": "constant",
+      "group": 1,
+      "drive": 0.252,
+      "frequency": 1.204,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 70,
+      "count": 10,
+      "seed": 641003
+    },
+    {
+      "family": "drift",
+      "group": 1,
+      "drive": 0.252,
+      "frequency": 1.204,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 70,
+      "count": 10,
+      "seed": 641004
+    },
+    {
+      "family": "jump",
+      "group": 1,
+      "drive": 0.252,
+      "frequency": 1.204,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 70,
+      "count": 10,
+      "seed": 641005
+    },
+    {
+      "family": "constant",
+      "group": 2,
+      "drive": 0.252,
+      "frequency": 1.313,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 74,
+      "count": 10,
+      "seed": 641006
+    },
+    {
+      "family": "drift",
+      "group": 2,
+      "drive": 0.252,
+      "frequency": 1.313,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 74,
+      "count": 10,
+      "seed": 641007
+    },
+    {
+      "family": "jump",
+      "group": 2,
+      "drive": 0.252,
+      "frequency": 1.313,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 74,
+      "count": 10,
+      "seed": 641008
+    },
+    {
+      "family": "constant",
+      "group": 3,
+      "drive": 0.302,
+      "frequency": 1.087,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 78,
+      "count": 10,
+      "seed": 641009
+    },
+    {
+      "family": "drift",
+      "group": 3,
+      "drive": 0.302,
+      "frequency": 1.087,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 78,
+      "count": 10,
+      "seed": 641010
+    },
+    {
+      "family": "jump",
+      "group": 3,
+      "drive": 0.302,
+      "frequency": 1.087,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 78,
+      "count": 10,
+      "seed": 641011
+    },
+    {
+      "family": "constant",
+      "group": 4,
+      "drive": 0.302,
+      "frequency": 1.204,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641012
+    },
+    {
+      "family": "drift",
+      "group": 4,
+      "drive": 0.302,
+      "frequency": 1.204,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641013
+    },
+    {
+      "family": "jump",
+      "group": 4,
+      "drive": 0.302,
+      "frequency": 1.204,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641014
+    },
+    {
+      "family": "constant",
+      "group": 5,
+      "drive": 0.302,
+      "frequency": 1.313,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 70,
+      "count": 10,
+      "seed": 641015
+    },
+    {
+      "family": "drift",
+      "group": 5,
+      "drive": 0.302,
+      "frequency": 1.313,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 70,
+      "count": 10,
+      "seed": 641016
+    },
+    {
+      "family": "jump",
+      "group": 5,
+      "drive": 0.302,
+      "frequency": 1.313,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 70,
+      "count": 10,
+      "seed": 641017
+    },
+    {
+      "family": "constant",
+      "group": 6,
+      "drive": 0.346,
+      "frequency": 1.087,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 74,
+      "count": 10,
+      "seed": 641018
+    },
+    {
+      "family": "drift",
+      "group": 6,
+      "drive": 0.346,
+      "frequency": 1.087,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 74,
+      "count": 10,
+      "seed": 641019
+    },
+    {
+      "family": "jump",
+      "group": 6,
+      "drive": 0.346,
+      "frequency": 1.087,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 74,
+      "count": 10,
+      "seed": 641020
+    },
+    {
+      "family": "constant",
+      "group": 7,
+      "drive": 0.346,
+      "frequency": 1.204,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 78,
+      "count": 10,
+      "seed": 641021
+    },
+    {
+      "family": "drift",
+      "group": 7,
+      "drive": 0.346,
+      "frequency": 1.204,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 78,
+      "count": 10,
+      "seed": 641022
+    },
+    {
+      "family": "jump",
+      "group": 7,
+      "drive": 0.346,
+      "frequency": 1.204,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 78,
+      "count": 10,
+      "seed": 641023
+    },
+    {
+      "family": "constant",
+      "group": 8,
+      "drive": 0.346,
+      "frequency": 1.313,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641024
+    },
+    {
+      "family": "drift",
+      "group": 8,
+      "drive": 0.346,
+      "frequency": 1.313,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641025
+    },
+    {
+      "family": "jump",
+      "group": 8,
+      "drive": 0.346,
+      "frequency": 1.313,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 66,
+      "count": 10,
+      "seed": 641026
+    }
+  ],
+  "select": [
+    {
+      "family": "constant",
+      "group": 0,
+      "drive": 0.268,
+      "frequency": 1.151,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 66,
+      "count": 13,
+      "seed": 641100
+    },
+    {
+      "family": "drift",
+      "group": 0,
+      "drive": 0.268,
+      "frequency": 1.151,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 66,
+      "count": 13,
+      "seed": 641101
+    },
+    {
+      "family": "jump",
+      "group": 0,
+      "drive": 0.268,
+      "frequency": 1.151,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 66,
+      "count": 13,
+      "seed": 641102
+    },
+    {
+      "family": "constant",
+      "group": 1,
+      "drive": 0.325,
+      "frequency": 1.255,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 70,
+      "count": 13,
+      "seed": 641103
+    },
+    {
+      "family": "drift",
+      "group": 1,
+      "drive": 0.325,
+      "frequency": 1.255,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 70,
+      "count": 13,
+      "seed": 641104
+    },
+    {
+      "family": "jump",
+      "group": 1,
+      "drive": 0.325,
+      "frequency": 1.255,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 70,
+      "count": 13,
+      "seed": 641105
+    },
+    {
+      "family": "constant",
+      "group": 2,
+      "drive": 0.288,
+      "frequency": 1.29,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 74,
+      "count": 13,
+      "seed": 641106
+    },
+    {
+      "family": "drift",
+      "group": 2,
+      "drive": 0.288,
+      "frequency": 1.29,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 74,
+      "count": 13,
+      "seed": 641107
+    },
+    {
+      "family": "jump",
+      "group": 2,
+      "drive": 0.288,
+      "frequency": 1.29,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 74,
+      "count": 13,
+      "seed": 641108
+    }
+  ],
+  "calibrate": [
+    {
+      "family": "constant",
+      "group": 0,
+      "drive": 0.273,
+      "frequency": 1.27,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 66,
+      "count": 12,
+      "seed": 650000
+    },
+    {
+      "family": "drift",
+      "group": 0,
+      "drive": 0.273,
+      "frequency": 1.27,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 66,
+      "count": 12,
+      "seed": 650001
+    },
+    {
+      "family": "jump",
+      "group": 0,
+      "drive": 0.273,
+      "frequency": 1.27,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 66,
+      "count": 12,
+      "seed": 650002
+    },
+    {
+      "family": "constant",
+      "group": 1,
+      "drive": 0.323,
+      "frequency": 1.13,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 70,
+      "count": 12,
+      "seed": 650003
+    },
+    {
+      "family": "drift",
+      "group": 1,
+      "drive": 0.323,
+      "frequency": 1.13,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 70,
+      "count": 12,
+      "seed": 650004
+    },
+    {
+      "family": "jump",
+      "group": 1,
+      "drive": 0.323,
+      "frequency": 1.13,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 70,
+      "count": 12,
+      "seed": 650005
+    },
+    {
+      "family": "constant",
+      "group": 2,
+      "drive": 0.31,
+      "frequency": 1.23,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 74,
+      "count": 12,
+      "seed": 650006
+    },
+    {
+      "family": "drift",
+      "group": 2,
+      "drive": 0.31,
+      "frequency": 1.23,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 74,
+      "count": 12,
+      "seed": 650007
+    },
+    {
+      "family": "jump",
+      "group": 2,
+      "drive": 0.31,
+      "frequency": 1.23,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 74,
+      "count": 12,
+      "seed": 650008
+    },
+    {
+      "family": "constant",
+      "group": 3,
+      "drive": 0.282,
+      "frequency": 1.19,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 78,
+      "count": 12,
+      "seed": 650009
+    },
+    {
+      "family": "drift",
+      "group": 3,
+      "drive": 0.282,
+      "frequency": 1.19,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 78,
+      "count": 12,
+      "seed": 650010
+    },
+    {
+      "family": "jump",
+      "group": 3,
+      "drive": 0.282,
+      "frequency": 1.19,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 78,
+      "count": 12,
+      "seed": 650011
+    }
+  ],
+  "development": [
+    {
+      "drive": 0.258,
+      "frequency": 1.132,
+      "family": "constant",
+      "count": 18,
+      "seed": 651000,
+      "group": 0,
+      "gamma_start": 0.226,
+      "gamma_end": 0.226,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.258,
+      "frequency": 1.132,
+      "family": "drift",
+      "count": 18,
+      "seed": 651001,
+      "group": 0,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.258,
+      "frequency": 1.132,
+      "family": "jump",
+      "count": 18,
+      "seed": 651002,
+      "group": 0,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.294,
+      "frequency": 1.238,
+      "family": "constant",
+      "count": 18,
+      "seed": 651003,
+      "group": 1,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.17400000000000002,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.294,
+      "frequency": 1.238,
+      "family": "drift",
+      "count": 18,
+      "seed": 651004,
+      "group": 1,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.294,
+      "frequency": 1.238,
+      "family": "jump",
+      "count": 18,
+      "seed": 651005,
+      "group": 1,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.328,
+      "frequency": 1.285,
+      "family": "constant",
+      "count": 18,
+      "seed": 651006,
+      "group": 2,
+      "gamma_start": 0.226,
+      "gamma_end": 0.226,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.328,
+      "frequency": 1.285,
+      "family": "drift",
+      "count": 18,
+      "seed": 651007,
+      "group": 2,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.328,
+      "frequency": 1.285,
+      "family": "jump",
+      "count": 18,
+      "seed": 651008,
+      "group": 2,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.343,
+      "frequency": 1.116,
+      "family": "constant",
+      "count": 18,
+      "seed": 651009,
+      "group": 3,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.17400000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.343,
+      "frequency": 1.116,
+      "family": "drift",
+      "count": 18,
+      "seed": 651010,
+      "group": 3,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.343,
+      "frequency": 1.116,
+      "family": "jump",
+      "count": 18,
+      "seed": 651011,
+      "group": 3,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 71
+    }
+  ],
+  "confirmation": [
+    {
+      "drive": 0.255,
+      "frequency": 1.15,
+      "family": "constant",
+      "count": 18,
+      "seed": 652000,
+      "group": 0,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.17400000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.255,
+      "frequency": 1.15,
+      "family": "drift",
+      "count": 18,
+      "seed": 652001,
+      "group": 0,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.255,
+      "frequency": 1.15,
+      "family": "jump",
+      "count": 18,
+      "seed": 652002,
+      "group": 0,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.285,
+      "frequency": 1.275,
+      "family": "constant",
+      "count": 18,
+      "seed": 652003,
+      "group": 1,
+      "gamma_start": 0.226,
+      "gamma_end": 0.226,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.285,
+      "frequency": 1.275,
+      "family": "drift",
+      "count": 18,
+      "seed": 652004,
+      "group": 1,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.285,
+      "frequency": 1.275,
+      "family": "jump",
+      "count": 18,
+      "seed": 652005,
+      "group": 1,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.319,
+      "frequency": 1.099,
+      "family": "constant",
+      "count": 18,
+      "seed": 652006,
+      "group": 2,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.17400000000000002,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.319,
+      "frequency": 1.099,
+      "family": "drift",
+      "count": 18,
+      "seed": 652007,
+      "group": 2,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.319,
+      "frequency": 1.099,
+      "family": "jump",
+      "count": 18,
+      "seed": 652008,
+      "group": 2,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.346,
+      "frequency": 1.23,
+      "family": "constant",
+      "count": 18,
+      "seed": 652009,
+      "group": 3,
+      "gamma_start": 0.226,
+      "gamma_end": 0.226,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.346,
+      "frequency": 1.23,
+      "family": "drift",
+      "count": 18,
+      "seed": 652010,
+      "group": 3,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.346,
+      "frequency": 1.23,
+      "family": "jump",
+      "count": 18,
+      "seed": 652011,
+      "group": 3,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 71
+    }
+  ],
+  "scenarios": [
+    "ordinary",
+    "noise20",
+    "gap",
+    "irregular"
+  ],
+  "limits": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "selection": "Among frozen-threshold gap policies with <=5 uncredited on development, select highest hits, then fewer uncredited, then shorter hold. If none passes, select fewest uncredited.",
+  "calibration": "Noise-specific and gap-specific thresholds assume a known sensor mode. Each uses independent calibration trajectories to target <=4 uncredited."
+}
