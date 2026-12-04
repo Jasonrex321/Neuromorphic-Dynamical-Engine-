@@ -1,14 +1,14 @@
-## Change and purpose
+## Purpose
 
-What question or problem does this address? Link the relevant issue.
+Give the research question and the change. Add a link to the issue.
 
-## Evidence and limitations
+## Results
 
-Distinguish published findings, our inference, and remaining uncertainty. For research changes, link sources and note the depth of review.
+Give the test conditions and results. Add links to the saved data. Give the limits of the results.
 
-## Validation
+## Checks
 
-- [ ] `python scripts/check_docs.py` passes.
-- [ ] Relevant additional checks or reproduction steps recorded below.
-- [ ] No claims of completed research from scaffolding alone.
-- [ ] No credentials, generated data, or licensed PDFs included.
+- [ ] Run `python scripts/check_docs.py`.
+- [ ] Run the applicable experiment checks.
+- [ ] Record the commands and results.
+- [ ] Check the documentation against ASD-STE100 Simplified Technical English.

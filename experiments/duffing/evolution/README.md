@@ -1,96 +1,99 @@
 # Evolution and alert rule experiments
 
-These experiments use simulated positions of a Duffing oscillator. The tests measure timely warnings and uncredited alerts. See [Terms and measurements](../TERMS.md) for the definitions that apply to all studies.
+The tests use simulated positions of a Duffing oscillator. See [Terms and measurements](../TERMS.md) for the scoring rules.
 
-## Alert rules
+## What the searches changed
 
-Differential evolution is a search method for numerical settings. It changes groups of candidate settings and compares their performance. A genetic algorithm is a search method that combines and changes candidate settings. These searches tested network design, training settings, and alert rules.
+Differential evolution and the genetic algorithm searched for settings. They tested network size, the number of past readings, the physics inputs, and training settings. Adam updated the network weights in each training run.
 
-The gated recurrent unit (GRU) uses earlier readings to calculate a warning score. Adam updates the network weights during training. The trained network uses fixed weights during warning tests.
+A separate differential evolution search set the parameters of the selective alert rule. This rule uses two previously trained gated recurrent units. One uses a single physics forecast. The other uses Chebyshev forecasts. Their weights stay fixed during the search.
 
-Selective Chebyshev uses a single physics forecast first. It uses a Chebyshev forecast when the score or the distance from the well is in a selected range. The alert rule requires three consecutive scores above the start threshold. A lower stop threshold ends the alert.
+The rule uses the single-forecast score at each available sample. It adds the Chebyshev score when the single-forecast score is in a set range. It also adds the Chebyshev score when the forecast position is close to the opposite-well threshold. In these conditions, the rule uses a weighted mean of the two scores.
 
-### Second nominal test
+The selected rule starts an alert after three consecutive scores reach the start threshold. A lower threshold stops the alert. See the [selected settings](evidence/frozen_selection.json) for the numerical values.
 
-This test used 360 trajectories at nine settings. Each row uses the same eligible switches.
+## Results from the second nominal-noise test
 
-| Method | Timely warnings / entries | Uncredited alerts per 100 periods |
+This test used 360 trajectories at nine oscillator settings. Each method used the same 768 eligible switches.
+
+| Method | Timely warnings | Uncredited alerts per 100 drive periods | Median lead in samples |
+| --- | ---: | ---: | ---: |
+| Original network with Chebyshev forecasts | 702 | 2.99 | 12 |
+| Original network with a single physics forecast | 711 | 2.81 | 12 |
+| Direct Physics 64 | 614 | 2.01 | 15 |
+| Tuned rule with selective Chebyshev forecasts | 746 | 2.57 | 12 |
+| Same rule with a single physics forecast | 744 | 2.78 | 12 |
+
+Selective Chebyshev used the Chebyshev score at 4.25 percent of the available forecast origins. The paired 95 percent interval for the increase in timely warning recall was 0.00 to 0.65 percentage points.
+
+The high-noise test used the same trajectories. Both tuned rules gave 679 timely warnings and 7.29 uncredited alerts per 100 drive periods. See the [test results and paired intervals](evidence/confirmation_results.json).
+
+## Results from the noise follow-up
+
+The follow-up used 288 trajectories at eight oscillator settings. The two noise levels used the same trajectories.
+
+| Sensor noise | Alert rule | Timely warnings out of 571 | Uncredited alerts per 100 drive periods | Median lead in samples |
+| --- | --- | ---: | ---: | ---: |
+| Nominal | Selective Chebyshev | 529 | 2.69 | 12 |
+| Nominal | Chebyshev with a mean score and a noise adjustment | 532 | 1.74 | 11 |
+| High | Selective Chebyshev | 484 | 7.07 | 12 |
+| High | Single physics forecast with a smoothed score | 450 | 2.99 | 10 |
+
+The single-forecast rule met the limit of five uncredited alerts per 100 drive periods at all eight high-noise settings. The selective rule met this limit at one setting. In a separate test, the state estimator used the known sensor noise. The high-noise result was 481 timely warnings and 7.25 uncredited alerts per 100 drive periods.
+
+See the [alert results](evidence/alert_refinement.json) and the [state estimator results](evidence/sensor_covariance.json).
+
+## Network training and physics parameters
+
+The study used 76 network training trials and 288 alert rule trials. It also tested random search, pruning, and eight-bit arithmetic. Pruning removes selected units from a trained network.
+
+On the first nominal-noise test, the differential evolution training finalist gave 552 timely warnings for 591 eligible switches. The genetic algorithm finalist gave 512. The original Chebyshev network gave 556. See the [warning results](evidence/warning_results.json).
+
+Differential evolution decreased the errors in the damping and drive amplitude estimates in the long calibration test. Those estimates gave 411 timely warnings for 523 eligible switches. The local search with several starting points gave 414. See the [parameter results](evidence/parameter_results.json).
+
+A separate test used new trajectories at three difficult settings. The original Chebyshev network gave 84 timely warnings for 127 eligible switches. Direct Physics 64 gave 117. See the [search for difficult settings](evidence/failure_search.json).
+
+## Computation time
+
+The state estimator uses sensor readings and the physics equations to estimate position and velocity. In the test windows, the compiled and reference estimators gave the same forecast counts for Direct Physics 64.
+
+| Method | Median time with the reference estimator, milliseconds | Median time with the compiled estimator, milliseconds |
 | --- | ---: | ---: |
-| Original GRU with Chebyshev | 702 / 768 | 2.99 |
-| Original GRU with a single physics forecast | 711 / 768 | 2.81 |
-| Direct Physics 64 | 614 / 768 | 2.01 |
-| Tuned rule with selective Chebyshev | 746 / 768 | 2.57 |
-| Same rule with a single physics forecast | 744 / 768 | 2.78 |
+| Gated recurrent unit with Chebyshev forecasts | 4.71 | 0.94 |
+| Gated recurrent unit with selective Chebyshev forecasts | 4.53 | 0.74 |
+| Direct Physics 64 | 3.92 | 0.23 |
 
-The selective rule used Chebyshev at 4.25 percent of forecast origins. The difference between 746 and 744 gives the effect of selective Chebyshev at these settings.
+Each run calculates one score from a prepared measurement window. The time includes the state estimate. The test uses one central processing unit. See the [computation time records](evidence/latency_and_parity.json) and the [state estimator check](evidence/compiled_observer.json).
 
-### Noise follow-up
-
-This test used 288 trajectories at eight settings. The high-noise run used the same trajectories with more sensor noise.
-
-| Noise level | Method | Timely warnings / entries | Uncredited alerts per 100 periods |
-| --- | --- | ---: | ---: |
-| Nominal | Existing selective rule | 529 / 571 | 2.69 |
-| Nominal | Chebyshev with a mean score and a noise adjustment | 532 / 571 | 1.74 |
-| High | Existing selective rule | 484 / 571 | 7.07 |
-| High | Single forecast with a smoothed score | 450 / 571 | 2.99 |
-
-The smoothed rule was below five uncredited alerts per 100 periods at all eight high-noise settings. The existing selective rule met this limit at one setting. With nominal noise, the mean-score rule gave a median warning one sample later.
-
-### Search results
-
-The study used 76 GRU training trials and 288 tests of alert rules. It also compared random search, pruning, and eight-bit arithmetic. Pruning removes selected units from a trained network. Eight-bit arithmetic stores some values at lower numerical precision.
-
-On the first nominal test, the differential evolution training finalist gave 552 timely warnings for 591 entries. The original Chebyshev network gave 556 timely warnings and fewer uncredited alerts. The data files include the training, pruning, and fixed-blend comparisons.
-
-## Physics and computation time
-
-The state estimator uses a measurement and the physics equations to estimate position and velocity. The compiled estimator gives the same Direct Physics 64 forecast counts in the tested windows.
-
-| Method | Median time with the reference estimator | Median time with the compiled estimator |
-| --- | ---: | ---: |
-| GRU with Chebyshev | 4.71 milliseconds | 0.94 milliseconds |
-| GRU with selective Chebyshev | 4.53 milliseconds | 0.74 milliseconds |
-| Direct Physics 64 | 3.92 milliseconds | 0.23 milliseconds |
-
-Each timing run uses a prepared measurement window. The time includes the state estimate and score. The tests use one central processing unit.
-
-When damping and drive amplitude were unknown, differential evolution decreased the two parameter errors in the long calibration test. It gave 411 timely warnings for 523 entries. The search with several local starting points gave 414 timely warnings.
-
-A separate search found three difficult settings for the original Chebyshev network. The network gave 84 timely warnings for 127 entries at these settings. Direct Physics 64 gave 117 timely warnings. The test used new trajectories at the selected settings.
-
-## Results and files
+## Files
 
 | Item | Location |
 | --- | --- |
-| Pooled scores for the main warning tests | [Warning summary](warning_summary.csv) |
-| Main study measurements and forecast inputs | [Data directory](data/) |
-| Test scores, protocols, and search records | [Evidence directory](evidence/) |
-| New trained network weights | [Checkpoint directory](evidence/checkpoints/) |
-| Original source and network weights | [Reference directory](release/DuffingPairedWarning/) |
+| Summary of warning scores | [Warning summary](warning_summary.csv) |
+| Simulated measurements and forecast inputs | [Data directory](data/) |
+| Test scores, settings, and search records | [Evidence directory](evidence/) |
+| Trained network weights | [Checkpoint directory](evidence/checkpoints/) |
+| Reference source and network weights | [Reference directory](release/DuffingPairedWarning/) |
 | File checksums | [Checksum list](SHA256SUMS.txt) |
 
-A checkpoint is a saved set of model weights. An array file with an `.npz` extension contains numerical arrays. A checksum helps detect a change in a file.
+## Reproduce a test
 
-## Repeat a test
-
-Use Python 3.13. The measured runs used NumPy 2.3.5, SciPy 1.16.3, PyTorch 2.14.0 for the central processing unit, and Numba 0.62.1.
+Use Python 3.13 and the packages in [requirements.txt](requirements.txt). The test used PyTorch 2.14.0 for the central processing unit.
 
 1. Open a copy of this directory.
-2. Install the packages in [requirements.txt](requirements.txt).
-3. Run the command for the test that you want to repeat.
+2. Run `python -m pip install -r requirements.txt`.
+3. Run the command for the applicable test.
 
 | Task | Command |
 | --- | --- |
-| Check the archived files and replay a warning score | `python -B verify_study.py` |
-| Regenerate simulation data | `python -B build_data.py` |
-| Repeat network and alert rule searches | `python -B search_gru.py --quick` |
-| Repeat searches for physics parameters and difficult cases | `python -B search_physics.py` |
+| Check the files and reproduce the main warning scores | `python -B verify_study.py` |
+| Generate simulation data | `python -B build_data.py` |
+| Repeat the shorter search for network and alert settings | `python -B search_gru.py --quick` |
+| Repeat the search for physics parameters and difficult settings | `python -B search_physics.py` |
 | Compare the compiled and reference state estimators | `python -B observer_study.py` |
-| Repeat the speed tests and pruning tests | `python -B deployment_audit.py` |
-| Repeat the second nominal and high-noise tests | `python -B confirm.py` |
-| Repeat alert calibration with two sensor noise levels | `python -B noise_policy.py` |
-| Replay the later alert and sensor noise tests | `python -B followup.py --observer` |
+| Repeat the computation time and pruning tests | `python -B deployment_audit.py` |
+| Repeat the second nominal-noise test and its high-noise test | `python -B confirm.py` |
+| Repeat calibration at two sensor noise levels | `python -B noise_policy.py` |
+| Repeat the later alert and state estimator tests | `python -B followup.py --observer` |
 
-A repeat run can replace files in the working copy. The saved results give the test conditions and settings. Hardware and computer load can change the timing results.
-
+A repeat run can replace files in the working copy. The computer and its workload can change the measured times.

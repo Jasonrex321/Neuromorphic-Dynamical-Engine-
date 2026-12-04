@@ -2,28 +2,27 @@
 
 ## Current objective
 
-Predict the next entry into the opposite well of a driven Duffing oscillator. Use noisy position readings as input. Measure warning lead and the number of uncredited alerts.
+Predict entry into the opposite well of a driven Duffing oscillator. Use noisy position readings. Measure timely warnings, warning lead, uncredited alerts, and computation time.
 
-## Completed work
+## Completed tests
 
-- Generate and check reference trajectories.
-- Compare physics forecasts with neural network warnings.
+- Check reference trajectories and switch times.
+- Compare direct physics forecasts and neural network warnings.
 - Test changes to the state estimate and the training procedure.
-- Compare direct forecasts with Chebyshev forecasts.
-- Measure the effect of new alert rules and compile the state estimator.
-- Record results for different sensor noise levels and damping changes.
+- Compare direct forecasts and Chebyshev forecasts.
+- Test network settings, alert rules, and physics parameter estimates.
+- Measure the time to make a score with the compiled state estimator.
 
-See the [experiment guide](experiments/duffing/README.md) for the measured results. See the [evolution guide](experiments/duffing/evolution/README.md) for code, data, and test commands.
+See the [experiment guide](experiments/duffing/README.md) for the results and the [evolution study](experiments/duffing/evolution/README.md) for the test files.
 
-## Open research questions
+## Open questions
 
-- Can a warning rule catch more switches under high sensor noise at the same alert limit?
-- When does Direct Physics 64 give better warnings than the neural network?
-- How much do the warning results change when the sensor or the oscillator is different?
+- Can a warning rule give more timely warnings at the same alert rate when sensor noise increases?
+- At which oscillator settings does Direct Physics 64 give more timely warnings?
+- How much do the results change when the oscillator or the sensor changes?
 
-Use separate calibration and test trajectories to answer these questions. Record computation time, alert rate, and warning lead for each method.
+Use separate trajectories for calibration and testing. Calculate the same measures for each method.
 
 ## Earlier research
 
-The earlier plan examined a model of changes in visual perception. It also examined methods to describe nonlinear motion with linear operators. The [earlier specification](PHASE1_SPECIFICATION.md) and the [literature guide](docs/literature/PHASE0_READING_GUIDE.md) record that work.
-
+The earlier plan examined changes in visual perception and methods that describe nonlinear motion with linear operators. See the [earlier research plan](PHASE1_SPECIFICATION.md) and the [literature guide](docs/literature/PHASE0_READING_GUIDE.md).

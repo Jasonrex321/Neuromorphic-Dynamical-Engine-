@@ -2,36 +2,33 @@
 
 ## Research objective
 
-Predict when a driven Duffing oscillator enters the opposite well. Use noisy position measurements to make each prediction.
+Can noisy position readings give an early warning of a switch in a driven, damped Duffing oscillator? We test this question with simulated data.
 
-A Duffing oscillator is a model of a system with nonlinear motion. This experiment uses two stable positions. Each stable position is in a well of potential energy. A periodic force adds energy. Damping removes energy.
+The oscillator has two wells of potential energy. A periodic force drives the motion. Damping removes energy. A switch occurs when the oscillator enters the opposite well.
 
-The research question is simple. Which method gives a timely warning when the measurements or model parameters have errors?
+The predictor uses position readings up to the current sample. It gives a warning score for entry into the opposite well. A warning is timely if it starts 4 to 16 samples before entry.
 
-## How the experiment works
+## Results
 
-1. Generate reference trajectories with a numerical solver.
-2. Add simulated sensor noise to the position measurements.
-3. Estimate position and velocity from the available measurements.
-4. Predict a switch with the physics model or with a neural network.
-5. Count timely warnings and uncredited alerts on separate test trajectories.
+The second nominal-noise test had 768 eligible switches in 360 trajectories. The methods used the same test trajectories.
 
-A warning is timely if it starts 4 to 16 samples before entry into the opposite well. A sample is one sensor reading. The scoring procedure gives at most one credit for each entry. It also counts alerts that do not qualify for credit.
+| Method | Timely warnings | Uncredited alerts per 100 drive periods | Median lead in samples |
+| --- | ---: | ---: | ---: |
+| Direct Physics 64 | 614 | 2.01 | 15 |
+| Original gated recurrent unit with Chebyshev forecasts | 702 | 2.99 | 12 |
+| Tuned alert rule with a single physics forecast | 744 | 2.78 | 12 |
+| Tuned alert rule with selective Chebyshev forecasts | 746 | 2.57 | 12 |
 
-## What we found
+Direct Physics 64 makes forecasts from 64 possible starting states. A gated recurrent unit uses earlier readings to calculate a score. A Chebyshev polynomial estimates how nearby starting states move.
 
-- Direct Physics 64 uses the physics equations to make 64 forecasts. It is the reference method for warning lead and computation time.
-- A gated recurrent unit is a neural network that uses information from earlier measurements. It gave more timely warnings than Direct Physics 64 in the two published damping drift tests.
-- A Chebyshev polynomial gives an approximation of how nearby states move. In one test, selective use of this approximation added two timely warnings to the same alert rule.
-- A rule that uses several consecutive scores can decrease the number of uncredited alerts. High sensor noise still causes a trade-off between timely warnings and uncredited alerts.
+Differential evolution selected the settings for the tuned alert rule. The rule used the Chebyshev score at 4.25 percent of available forecast origins. With the same rule and only one physics forecast, the test gave two fewer timely warnings. With high sensor noise, both versions gave 679 timely warnings in the same 768 switches.
 
-## Start here
+## Experiment files
 
 | Item | Location |
 | --- | --- |
-| Experiment methods, results, and limits | [Duffing transition warnings](experiments/duffing/README.md) |
-| Terms and measurements | [Duffing glossary](experiments/duffing/TERMS.md) |
-| Alert rules, state estimator, and raw results | [Evolution and alert rule experiments](experiments/duffing/evolution/README.md) |
-| Reference solver, data, and clean switch test | [Duffing team handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) |
-| Current research tasks and earlier work | [Research roadmap](ROADMAP.md) |
-
+| Methods, comparisons, and test limits | [Experiment guide](experiments/duffing/README.md) |
+| Code, saved results, and test commands | [Evolution study](experiments/duffing/evolution/README.md) |
+| Technical terms and result fields | [Terms and measurements](experiments/duffing/TERMS.md) |
+| Reference solver, reference data, and clean switch test | [Duffing team handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) |
+| Open questions and earlier research | [Research roadmap](ROADMAP.md) |

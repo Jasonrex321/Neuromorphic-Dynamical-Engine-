@@ -1,39 +1,47 @@
 # Duffing transition warnings
 
-The experiment predicts entry into the opposite well of a driven Duffing oscillator. The input is a sequence of noisy position readings. See [Terms and measurements](TERMS.md) for the warning rule and the meaning of each measure.
+This experiment uses simulated position readings to predict entry into the opposite well. The tests use separate trajectories for calibration and evaluation. See [Terms and measurements](TERMS.md) for the scoring rules.
 
-## Damping drift comparison
+## Model and measurements
 
-Damping controls the loss of energy. Damping drift is a gradual change in its value.
+The reference solver calculates displacement and velocity from these equations.
 
-Direct Physics 64 is the speed and warning lead reference. A gated recurrent unit (GRU) uses earlier readings and physics forecasts to calculate a score. Each method uses a threshold from separate calibration trajectories. The calibration limit was four uncredited alerts per 100 drive periods.
+```text
+dx/dt = v
+dv/dt = x - x^3 - gamma * v + A * cos(omega * t + phi)
+```
 
-| Method | Moderate drift, timely warnings / entries | Stronger drift, timely warnings / entries | Uncredited alerts per 100 periods, moderate / stronger |
-| --- | ---: | ---: | ---: |
-| Direct Physics 64 | 635 / 798 | 585 / 830 | 3.58 / 3.42 |
-| GRU with 16 direct physics forecasts | 716 / 798 | 735 / 830 | 3.61 / 4.49 |
-| GRU with Chebyshev forecasts | 719 / 798 | 724 / 830 | 3.68 / 4.07 |
-| Direct Physics 64 with adaptive damping | 183 / 798 | 188 / 830 | 2.34 / 2.57 |
+Here, `x` is displacement, `v` is velocity, and `t` is time. The damping coefficient is `gamma`. The drive amplitude is `A`. The drive angular frequency is `omega`. The initial drive phase is `phi`.
 
-Direct Physics 64 gave median warning leads of 15 and 14 samples in these tests. The two learned methods changed rank across alert limits. The Chebyshev comparison and the joint refinement study used the same test trajectories.
+The simulations add noise to the reference position samples. The predictor uses the noisy samples. The scoring procedure uses the reference samples to identify switches.
+
+## Damping drift
+
+Damping controls the loss of energy. Damping drift is a gradual change in its value. The limit during calibration was four uncredited alerts per 100 drive periods.
+
+| Method | Timely warnings, moderate drift | Timely warnings, stronger drift | Uncredited alerts per 100 periods, moderate drift | Uncredited alerts per 100 periods, stronger drift |
+| --- | ---: | ---: | ---: | ---: |
+| Direct Physics 64 | 635 / 798 | 585 / 830 | 3.58 | 3.42 |
+| Gated recurrent unit with 16 direct physics forecasts | 716 / 798 | 735 / 830 | 3.61 | 4.49 |
+| Gated recurrent unit with Chebyshev forecasts | 719 / 798 | 724 / 830 | 3.68 | 4.07 |
+| Direct Physics 64 with adaptive damping | 183 / 798 | 188 / 830 | 2.34 | 2.57 |
+
+Direct Physics 64 gave median warning leads of 15 and 14 samples. The [Chebyshev comparison](chebyshev/README.md) uses the same oscillator settings and test trajectories as the [joint refinement study](joint-refinement/README.md).
 
 ## State refinement
 
-- The first pilot used a fixed correction and a learned correction. Both reduced timely warnings from 625 to 614 out of 701. See the [state refinement experiment](state-refinement/README.md).
-- Joint training adjusted the neural network and the state correction. It increased timely warnings from 342 to 423 out of 798 against its matching baseline. Direct Physics 64 gave 635 timely warnings for these entries. See the [joint refinement experiment](joint-refinement/README.md).
-- The [Chebyshev comparison](chebyshev/README.md) used the same network design, training seeds, and test trajectories for the two types of forecast.
+The [state refinement experiment](state-refinement/README.md) tested two corrections to the state estimate. Both corrections decreased timely warnings from 625 to 614 for 701 eligible switches.
+
+The [joint refinement experiment](joint-refinement/README.md) used a correction during training. Timely warnings increased from 342 to 423 for 798 eligible switches. Direct Physics 64 gave 635 timely warnings for the same switches.
 
 ## Alert rules and computation time
 
-The later experiments use separate test settings. See the [evolution guide](evolution/README.md) for the full results.
+The [evolution study](evolution/README.md) uses different test trajectories. It gives the results for the searches, physics parameter estimates, alert rules, and compiled state estimator.
 
-- Differential evolution searched for alert settings. The tuned rule gave 746 timely warnings for 768 entries on the second nominal test.
-- The same rule with one physics forecast gave 744 timely warnings. Selective Chebyshev gave two more timely warnings in this test.
-- The compiled state estimator decreased the median Chebyshev pipeline time from 4.71 to 0.94 milliseconds on the test computer.
-- Under high sensor noise, a smoothed alert rule reduced uncredited alerts. It also reduced the number of timely warnings.
+On the second nominal-noise test, the tuned alert rule gave 746 timely warnings for 768 eligible switches. The same alert rule with a single physics forecast gave 744 timely warnings. Both rules gave 679 timely warnings at the higher noise level on these trajectories.
 
-## Repeat the experiments
+On a subsequent high-noise test, a smoothed score decreased the rate of uncredited alerts from 7.07 to 2.99 per 100 drive periods. Timely warnings decreased from 484 to 450 for 571 eligible switches.
 
-Use the procedure in the directory for each experiment. The [evolution guide](evolution/README.md) includes the source, data, and commands for the later studies.
+## Reproduce a test
 
-Use the [earlier exploration directory](earlier-exploration/) for the shared source and archived exploration results. Use the [team handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) for the earlier solver and the clean switch test.
+Use the procedure for the applicable experiment. The [earlier exploration guide](earlier-exploration/README.md) gives the location of the shared source and earlier results. The [team handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) contains the reference solver and the clean switch test.

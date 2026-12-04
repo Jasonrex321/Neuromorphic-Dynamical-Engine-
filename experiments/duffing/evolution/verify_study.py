@@ -1,6 +1,7 @@
-"""Check file checksums and repeat an archived warning score."""
+"""Check file checksums and reproduce saved warning scores."""
 
 import hashlib
+import json
 from pathlib import Path
 
 import numpy as np
@@ -23,6 +24,33 @@ def check_files(root):
             raise ValueError(f"Checksum differs: {name}")
 
 
+def check_confirmation_scores():
+    selection = json.loads((OUT / "frozen_selection.json").read_text(encoding="utf-8"))
+    report = json.loads((OUT / "confirmation_results.json").read_text(encoding="utf-8"))
+    policy = selection["policies"]["conditional_de"]
+    tuned_rule = (policy["threshold"], policy["values"][4], policy["persistence"])
+    rules = {
+        "physics64": (selection["thresholds"]["physics64"],),
+        "archived_cheb": (selection["thresholds"]["archived_cheb"],),
+        "conditional_de": tuned_rule,
+        "conditional_de_spf_only": tuned_rule,
+    }
+    fields = ("hits", "events", "uncredited", "uncredited_per100", "median_lead")
+    for condition in ("confirm", "noise"):
+        with np.load(OUT / f"confirmation_{condition}.npz") as saved:
+            for name, rule in rules.items():
+                counts, leads = score(saved[f"p_{name}"], saved, *rule)
+                np.testing.assert_array_equal(
+                    counts, saved[f"counts_{name}"], err_msg=f"{condition}: {name}"
+                )
+                actual = metric(counts, leads)
+                expected = report[condition]["metrics"][name]
+                for field in fields:
+                    if actual[field] != expected[field]:
+                        raise ValueError(f"{condition}: {name}: {field} differs from the report")
+        print(f"Confirmation scores match: {condition}.")
+
+
 def main():
     root = Path(__file__).resolve().parent
     check_files(root)
@@ -36,6 +64,7 @@ def main():
         np.testing.assert_array_equal(actual_counts, archived["counts_archived_cheb_locked"])
     totals = metric(actual_counts, leads)
     print(f'File checks passed. Replayed {totals["events"]} eligible transitions.')
+    check_confirmation_scores()
 
 
 if __name__ == "__main__":

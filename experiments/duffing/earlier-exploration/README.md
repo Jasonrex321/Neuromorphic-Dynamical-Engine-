@@ -1,9 +1,16 @@
 # Earlier Duffing exploration
 
-This directory contains the shared source and archived results for the earlier exploration experiments. The state refinement, joint refinement, and Chebyshev comparison also use this source.
+This directory contains shared source code and earlier results. The state refinement, joint refinement, and Chebyshev experiments use this source code.
 
-The results include ordinary sensor readings, higher sensor noise, missing readings, and irregular sample times. They also include tests near a change in the periodic motion and tests with two coupled oscillators.
+The earlier tests used higher sensor noise, missing readings, and irregular sample times. The tests also examined changes in periodic motion and motion in two coupled oscillators.
 
-The `runs` directory contains the saved study settings and results. Each array file contains numerical observations, predictions, or scores. Each model checkpoint contains trained network weights.
+The [runs directory](runs/) contains the test settings and results. The array files contain measurements, predictions, or scores. The checkpoint files contain trained network weights.
+
+## Check the saved results
+
+1. Install the packages in [requirements.txt](../evolution/requirements.txt).
+2. Open a terminal in this directory.
+3. Run `python -B exploration_study/verify_exploration.py runs/exploration_v1`.
+4. Run `python -B exploration_study/verify_followups.py runs`.
 
 See the [experiment guide](../README.md) for the later tests. See [Terms and measurements](../TERMS.md) for the warning rules.

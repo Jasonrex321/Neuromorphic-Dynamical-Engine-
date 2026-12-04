@@ -2,36 +2,30 @@
 
 ## Make a change
 
-1. Select an issue with a specific research question.
+1. Select a research question.
 2. Create a branch for the change.
-3. Record the method and the result.
-4. Run the documentation and experiment checks.
-5. Open a pull request with the results and reproduction steps.
+3. Record the method and the results.
+4. Do the applicable checks.
+5. Open a pull request.
 
-## Record an experiment
+## Record a test
 
-Record the oscillator equations, parameters, time step, and sensor noise. Record the random seeds and alert thresholds. A random seed gives a repeatable sequence of random values.
+Record the oscillator equations, parameter values, time step, and sensor noise. Record the random seeds and alert thresholds. A random seed gives a repeatable sequence of random values.
 
-Use separate trajectories for training, calibration, and testing. Use the same test trajectories for each method in a direct comparison. Record timely warnings, warning lead, uncredited alerts, and computation time. Keep results from tests that give poor performance.
+Use separate trajectories for training, calibration, and testing. Use the same test trajectories for each method in a direct comparison. Record timely warnings, warning lead, uncredited alerts, and computation time. Include results that show a decrease in performance.
 
-Use the [experiment guide](experiments/duffing/README.md) for the current comparisons. Use [Terms and measurements](experiments/duffing/TERMS.md) for the names of the methods and measures.
+Keep the source code, test settings, and data that support the results. Put temporary files and local software environments outside the repository.
 
 ## Write documentation
 
-Use ASD-STE100 Simplified Technical English. Use the same term for the same item. Give the full term before its abbreviation. Use short sentences. Use one instruction per sentence in a procedure.
+Use [ASD-STE100 Simplified Technical English](https://www.asd-ste100.org/). Use the same technical term for the same item. Give the full term before its abbreviation. Write one instruction in each procedural sentence.
 
-Give the source for a published result. Identify each result from this project. Give the assumptions and test conditions for each result.
-
-## Store experiment files
-
-Keep source code, test settings, and the evidence that supports the reported results. Put generated caches and local software environments outside the committed files. Keep credentials and restricted data outside the repository.
-
-Use the [earlier literature guide](docs/literature/PHASE0_READING_GUIDE.md) for the source list from the original research plan.
+Give the test conditions with each result. Add a link to the data or reference. Use [Terms and measurements](experiments/duffing/TERMS.md) for the names of methods and measures.
 
 ## Check a change
 
 1. Run `python scripts/check_docs.py` from the repository root.
 2. Run the check for the changed experiment.
-3. Record the command and the result in the pull request.
+3. Record the commands and results in the pull request.
 
-The documentation check examines links and the earlier literature catalog. The experiment checks examine the saved data and warning results.
+The documentation check examines links and the literature catalog. The experiment checks examine the saved files and warning results.
