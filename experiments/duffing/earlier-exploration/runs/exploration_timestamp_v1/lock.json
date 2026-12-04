@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "bae7f79ba7e2120bb4afbd509b89a76c3ea99fd15eeceb67cd26cc09a5caa32a",
+  "thresholds": {
+    "snapped_adaptive": 1.0,
+    "snapped_physics_features": 0.9261277031898498,
+    "aware_adaptive": 0.9375,
+    "aware_physics_features": 0.9192673170566559
+  }
+}

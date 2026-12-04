@@ -1,0 +1,4294 @@
+{
+  "conditions": {
+    "known": {
+      "models": {
+        "central_gru": {
+          "hits": 710,
+          "events": 798,
+          "alerts": 887,
+          "uncredited": 73,
+          "exposure_periods": 3072.0,
+          "recall": 0.8897243107769424,
+          "uncredited_per_100_periods": 2.3763020833333335,
+          "availability": 0.9997965494791666,
+          "median_lead": 12.0,
+          "brier": 0.04106924945662471,
+          "lead_quartiles": [
+            10.0,
+            12.0,
+            13.0
+          ]
+        },
+        "cheb_stt_gru": {
+          "hits": 708,
+          "events": 798,
+          "alerts": 882,
+          "uncredited": 73,
+          "exposure_periods": 3072.0,
+          "recall": 0.8872180451127819,
+          "uncredited_per_100_periods": 2.3763020833333335,
+          "availability": 0.9997965494791666,
+          "median_lead": 11.0,
+          "brier": 0.0353222325564262,
+          "lead_quartiles": [
+            10.0,
+            11.0,
+            13.0
+          ]
+        },
+        "direct_gru": {
+          "hits": 715,
+          "events": 798,
+          "alerts": 904,
+          "uncredited": 82,
+          "exposure_periods": 3072.0,
+          "recall": 0.8959899749373433,
+          "uncredited_per_100_periods": 2.6692708333333335,
+          "availability": 0.9997965494791666,
+          "median_lead": 12.0,
+          "brier": 0.035141353912278,
+          "lead_quartiles": [
+            10.0,
+            12.0,
+            13.0
+          ]
+        },
+        "direct_timing_gru": {
+          "hits": 727,
+          "events": 798,
+          "alerts": 976,
+          "uncredited": 117,
+          "exposure_periods": 3072.0,
+          "recall": 0.9110275689223057,
+          "uncredited_per_100_periods": 3.80859375,
+          "availability": 0.9997965494791666,
+          "median_lead": 14.0,
+          "brier": 0.035851693671273555,
+          "lead_quartiles": [
+            13.0,
+            14.0,
+            14.0
+          ]
+        },
+        "physics16": {
+          "hits": 715,
+          "events": 798,
+          "alerts": 945,
+          "uncredited": 98,
+          "exposure_periods": 3072.0,
+          "recall": 0.8959899749373433,
+          "uncredited_per_100_periods": 3.1901041666666665,
+          "availability": 0.9997965494791666,
+          "median_lead": 15.0,
+          "brier": 0.02940959044707175,
+          "lead_quartiles": [
+            14.0,
+            15.0,
+            16.0
+          ]
+        },
+        "physics64": {
+          "hits": 739,
+          "events": 798,
+          "alerts": 1008,
+          "uncredited": 136,
+          "exposure_periods": 3072.0,
+          "recall": 0.9260651629072681,
+          "uncredited_per_100_periods": 4.427083333333333,
+          "availability": 0.9997965494791666,
+          "median_lead": 15.0,
+          "brier": 0.029138289413523564,
+          "lead_quartiles": [
+            14.0,
+            15.0,
+            16.0
+          ]
+        },
+        "physics_adaptive": {
+          "hits": 739,
+          "events": 798,
+          "alerts": 1008,
+          "uncredited": 136,
+          "exposure_periods": 3072.0,
+          "recall": 0.9260651629072681,
+          "uncredited_per_100_periods": 4.427083333333333,
+          "availability": 0.9997965494791666,
+          "median_lead": 15.0,
+          "brier": 0.029146759963473202,
+          "lead_quartiles": [
+            14.0,
+            15.0,
+            16.0
+          ]
+        },
+        "physics_stream16": {
+          "hits": 0,
+          "events": 798,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 3072.0,
+          "recall": 0.0,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 0.9997965494791666,
+          "median_lead": null,
+          "brier": 0.04321460957531236,
+          "lead_quartiles": null
+        },
+        "physics_mixture16": {
+          "hits": 0,
+          "events": 798,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 3072.0,
+          "recall": 0.0,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 0.9997965494791666,
+          "median_lead": null,
+          "brier": 0.04908906706729941,
+          "lead_quartiles": null
+        }
+      },
+      "settings": {
+        "test_0": {
+          "models": {
+            "central_gru": {
+              "hits": 112,
+              "events": 118,
+              "alerts": 143,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.9491525423728814,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "cheb_stt_gru": {
+              "hits": 113,
+              "events": 118,
+              "alerts": 144,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.9576271186440678,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_gru": {
+              "hits": 113,
+              "events": 118,
+              "alerts": 146,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.9576271186440678,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_timing_gru": {
+              "hits": 110,
+              "events": 118,
+              "alerts": 146,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.9322033898305084,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 105,
+              "events": 118,
+              "alerts": 142,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.8898305084745762,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 111,
+              "events": 118,
+              "alerts": 149,
+              "uncredited": 20,
+              "exposure_periods": 384.0,
+              "recall": 0.940677966101695,
+              "uncredited_per_100_periods": 5.208333333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 111,
+              "events": 118,
+              "alerts": 149,
+              "uncredited": 20,
+              "exposure_periods": 384.0,
+              "recall": 0.940677966101695,
+              "uncredited_per_100_periods": 5.208333333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 118,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 118,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3045,
+          "timing_seconds": {
+            "window_filter": 0.15015149999817368,
+            "central": 0.05262739998579491,
+            "direct16": 0.42640390001179185,
+            "cheb16": 0.4317165000247769,
+            "direct64": 1.5839912999945227,
+            "adaptive_refine64": 0.7517075000068871,
+            "mixture_direct16": 0.488066500001878,
+            "stream_direct16": 0.42670299999736017
+          }
+        },
+        "test_1": {
+          "models": {
+            "central_gru": {
+              "hits": 107,
+              "events": 113,
+              "alerts": 134,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.9469026548672567,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 0.9991861979166666,
+              "median_lead": 11.0
+            },
+            "cheb_stt_gru": {
+              "hits": 108,
+              "events": 113,
+              "alerts": 137,
+              "uncredited": 13,
+              "exposure_periods": 384.0,
+              "recall": 0.9557522123893806,
+              "uncredited_per_100_periods": 3.3854166666666665,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.5
+            },
+            "direct_gru": {
+              "hits": 108,
+              "events": 113,
+              "alerts": 141,
+              "uncredited": 15,
+              "exposure_periods": 384.0,
+              "recall": 0.9557522123893806,
+              "uncredited_per_100_periods": 3.90625,
+              "availability": 0.9991861979166666,
+              "median_lead": 11.0
+            },
+            "direct_timing_gru": {
+              "hits": 107,
+              "events": 113,
+              "alerts": 145,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.9469026548672567,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 0.9991861979166666,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 103,
+              "events": 113,
+              "alerts": 140,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.911504424778761,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 106,
+              "events": 113,
+              "alerts": 145,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.9380530973451328,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 106,
+              "events": 113,
+              "alerts": 145,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.9380530973451328,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 113,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 113,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            }
+          },
+          "origins": 6139,
+          "escalated": 2763,
+          "timing_seconds": {
+            "window_filter": 0.15357970000331989,
+            "central": 0.054102600006444845,
+            "direct16": 0.42591350001021056,
+            "cheb16": 0.4279077999963192,
+            "direct64": 1.5767507999989903,
+            "adaptive_refine64": 0.6844614000146976,
+            "mixture_direct16": 0.4830055999846081,
+            "stream_direct16": 0.42325359999085777
+          }
+        },
+        "test_2": {
+          "models": {
+            "central_gru": {
+              "hits": 169,
+              "events": 175,
+              "alerts": 228,
+              "uncredited": 23,
+              "exposure_periods": 384.0,
+              "recall": 0.9657142857142857,
+              "uncredited_per_100_periods": 5.989583333333333,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "cheb_stt_gru": {
+              "hits": 168,
+              "events": 175,
+              "alerts": 227,
+              "uncredited": 24,
+              "exposure_periods": 384.0,
+              "recall": 0.96,
+              "uncredited_per_100_periods": 6.25,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "direct_gru": {
+              "hits": 169,
+              "events": 175,
+              "alerts": 227,
+              "uncredited": 22,
+              "exposure_periods": 384.0,
+              "recall": 0.9657142857142857,
+              "uncredited_per_100_periods": 5.729166666666667,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "direct_timing_gru": {
+              "hits": 169,
+              "events": 175,
+              "alerts": 236,
+              "uncredited": 29,
+              "exposure_periods": 384.0,
+              "recall": 0.9657142857142857,
+              "uncredited_per_100_periods": 7.552083333333333,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 159,
+              "events": 175,
+              "alerts": 211,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.9085714285714286,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 162,
+              "events": 175,
+              "alerts": 218,
+              "uncredited": 22,
+              "exposure_periods": 384.0,
+              "recall": 0.9257142857142857,
+              "uncredited_per_100_periods": 5.729166666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 162,
+              "events": 175,
+              "alerts": 218,
+              "uncredited": 22,
+              "exposure_periods": 384.0,
+              "recall": 0.9257142857142857,
+              "uncredited_per_100_periods": 5.729166666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 175,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 175,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3069,
+          "timing_seconds": {
+            "window_filter": 0.15556789999391185,
+            "central": 0.05392099998425692,
+            "direct16": 0.4389521000048262,
+            "cheb16": 0.4444193000017549,
+            "direct64": 1.6431242000107886,
+            "adaptive_refine64": 0.7847017999811214,
+            "mixture_direct16": 0.4966372000053525,
+            "stream_direct16": 0.43737930000497727
+          }
+        },
+        "test_3": {
+          "models": {
+            "central_gru": {
+              "hits": 18,
+              "events": 28,
+              "alerts": 19,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.6428571428571429,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "cheb_stt_gru": {
+              "hits": 16,
+              "events": 28,
+              "alerts": 17,
+              "uncredited": 1,
+              "exposure_periods": 384.0,
+              "recall": 0.5714285714285714,
+              "uncredited_per_100_periods": 0.2604166666666667,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "direct_gru": {
+              "hits": 18,
+              "events": 28,
+              "alerts": 21,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.6428571428571429,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "direct_timing_gru": {
+              "hits": 22,
+              "events": 28,
+              "alerts": 32,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.7857142857142857,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 0.9991861979166666,
+              "median_lead": 12.0
+            },
+            "physics16": {
+              "hits": 25,
+              "events": 28,
+              "alerts": 36,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.8928571428571429,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 25,
+              "events": 28,
+              "alerts": 38,
+              "uncredited": 9,
+              "exposure_periods": 384.0,
+              "recall": 0.8928571428571429,
+              "uncredited_per_100_periods": 2.34375,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 25,
+              "events": 28,
+              "alerts": 38,
+              "uncredited": 9,
+              "exposure_periods": 384.0,
+              "recall": 0.8928571428571429,
+              "uncredited_per_100_periods": 2.34375,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 28,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 28,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            }
+          },
+          "origins": 6139,
+          "escalated": 3287,
+          "timing_seconds": {
+            "window_filter": 0.15589950000867248,
+            "central": 0.053983099991455674,
+            "direct16": 0.43628829999943264,
+            "cheb16": 0.4382795000055921,
+            "direct64": 1.5807720000157133,
+            "adaptive_refine64": 0.8243488000152865,
+            "mixture_direct16": 0.49850020001031226,
+            "stream_direct16": 0.4369438999929116
+          }
+        },
+        "test_4": {
+          "models": {
+            "central_gru": {
+              "hits": 138,
+              "events": 148,
+              "alerts": 156,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.9324324324324325,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "cheb_stt_gru": {
+              "hits": 140,
+              "events": 148,
+              "alerts": 158,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.9459459459459459,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_gru": {
+              "hits": 140,
+              "events": 148,
+              "alerts": 159,
+              "uncredited": 6,
+              "exposure_periods": 384.0,
+              "recall": 0.9459459459459459,
+              "uncredited_per_100_periods": 1.5625,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_timing_gru": {
+              "hits": 136,
+              "events": 148,
+              "alerts": 168,
+              "uncredited": 12,
+              "exposure_periods": 384.0,
+              "recall": 0.918918918918919,
+              "uncredited_per_100_periods": 3.125,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 133,
+              "events": 148,
+              "alerts": 161,
+              "uncredited": 10,
+              "exposure_periods": 384.0,
+              "recall": 0.8986486486486487,
+              "uncredited_per_100_periods": 2.6041666666666665,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 138,
+              "events": 148,
+              "alerts": 172,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.9324324324324325,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 138,
+              "events": 148,
+              "alerts": 172,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.9324324324324325,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 148,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 148,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 2956,
+          "timing_seconds": {
+            "window_filter": 0.15677949999371776,
+            "central": 0.053544000002148096,
+            "direct16": 0.43351710000570165,
+            "cheb16": 0.43944010001723655,
+            "direct64": 1.6234933999949135,
+            "adaptive_refine64": 0.7435392999905162,
+            "mixture_direct16": 0.4888813000070513,
+            "stream_direct16": 0.43596619999880204
+          }
+        },
+        "test_5": {
+          "models": {
+            "central_gru": {
+              "hits": 99,
+              "events": 111,
+              "alerts": 131,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.8918918918918919,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 1.0,
+              "median_lead": 10.0
+            },
+            "cheb_stt_gru": {
+              "hits": 100,
+              "events": 111,
+              "alerts": 127,
+              "uncredited": 12,
+              "exposure_periods": 384.0,
+              "recall": 0.9009009009009009,
+              "uncredited_per_100_periods": 3.125,
+              "availability": 1.0,
+              "median_lead": 10.0
+            },
+            "direct_gru": {
+              "hits": 100,
+              "events": 111,
+              "alerts": 133,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.9009009009009009,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_timing_gru": {
+              "hits": 99,
+              "events": 111,
+              "alerts": 134,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.8918918918918919,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 98,
+              "events": 111,
+              "alerts": 131,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.8828828828828829,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 101,
+              "events": 111,
+              "alerts": 140,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.9099099099099099,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 101,
+              "events": 111,
+              "alerts": 140,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.9099099099099099,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 111,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 111,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 2989,
+          "timing_seconds": {
+            "window_filter": 0.1502570000011474,
+            "central": 0.05263999998715008,
+            "direct16": 0.43172629999753553,
+            "cheb16": 0.4441304000065429,
+            "direct64": 1.6435729000004358,
+            "adaptive_refine64": 0.7621732999759843,
+            "mixture_direct16": 0.49464360001002206,
+            "stream_direct16": 0.43453389999922365
+          }
+        },
+        "test_6": {
+          "models": {
+            "central_gru": {
+              "hits": 43,
+              "events": 63,
+              "alerts": 50,
+              "uncredited": 3,
+              "exposure_periods": 384.0,
+              "recall": 0.6825396825396826,
+              "uncredited_per_100_periods": 0.78125,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "cheb_stt_gru": {
+              "hits": 41,
+              "events": 63,
+              "alerts": 47,
+              "uncredited": 3,
+              "exposure_periods": 384.0,
+              "recall": 0.6507936507936508,
+              "uncredited_per_100_periods": 0.78125,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_gru": {
+              "hits": 42,
+              "events": 63,
+              "alerts": 50,
+              "uncredited": 4,
+              "exposure_periods": 384.0,
+              "recall": 0.6666666666666666,
+              "uncredited_per_100_periods": 1.0416666666666667,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_timing_gru": {
+              "hits": 53,
+              "events": 63,
+              "alerts": 71,
+              "uncredited": 10,
+              "exposure_periods": 384.0,
+              "recall": 0.8412698412698413,
+              "uncredited_per_100_periods": 2.6041666666666665,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics16": {
+              "hits": 54,
+              "events": 63,
+              "alerts": 72,
+              "uncredited": 10,
+              "exposure_periods": 384.0,
+              "recall": 0.8571428571428571,
+              "uncredited_per_100_periods": 2.6041666666666665,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 56,
+              "events": 63,
+              "alerts": 79,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.8888888888888888,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 56,
+              "events": 63,
+              "alerts": 79,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.8888888888888888,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 63,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 63,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3153,
+          "timing_seconds": {
+            "window_filter": 0.15073340000526514,
+            "central": 0.054567300001508556,
+            "direct16": 0.4299224000060349,
+            "cheb16": 0.43838400001550326,
+            "direct64": 1.5856389999898965,
+            "adaptive_refine64": 0.7874470000169822,
+            "mixture_direct16": 0.4875788999852375,
+            "stream_direct16": 0.4322914000003948
+          }
+        },
+        "test_7": {
+          "models": {
+            "central_gru": {
+              "hits": 24,
+              "events": 42,
+              "alerts": 26,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.5714285714285714,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "cheb_stt_gru": {
+              "hits": 22,
+              "events": 42,
+              "alerts": 25,
+              "uncredited": 1,
+              "exposure_periods": 384.0,
+              "recall": 0.5238095238095238,
+              "uncredited_per_100_periods": 0.2604166666666667,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "direct_gru": {
+              "hits": 25,
+              "events": 42,
+              "alerts": 27,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.5952380952380952,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "direct_timing_gru": {
+              "hits": 31,
+              "events": 42,
+              "alerts": 44,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.7380952380952381,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "physics16": {
+              "hits": 38,
+              "events": 42,
+              "alerts": 52,
+              "uncredited": 7,
+              "exposure_periods": 384.0,
+              "recall": 0.9047619047619048,
+              "uncredited_per_100_periods": 1.8229166666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 40,
+              "events": 42,
+              "alerts": 67,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.9523809523809523,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 40,
+              "events": 42,
+              "alerts": 67,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.9523809523809523,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 42,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 42,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3213,
+          "timing_seconds": {
+            "window_filter": 0.14741320002212888,
+            "central": 0.05199949999223463,
+            "direct16": 0.4224836000139476,
+            "cheb16": 0.43264979997911723,
+            "direct64": 1.5586618999877828,
+            "adaptive_refine64": 0.7914767999973265,
+            "mixture_direct16": 0.4774796000128845,
+            "stream_direct16": 0.4288340999846696
+          }
+        }
+      },
+      "paired_intervals": {
+        "direct_gru_minus_cheb_stt_gru": {
+          "recall_points_ci": [
+            0.2438879296370161,
+            1.6425035755787971
+          ],
+          "alerts_per100_ci": [
+            0.0,
+            0.5859375
+          ]
+        },
+        "direct_gru_minus_central_gru": {
+          "recall_points_ci": [
+            -0.2528445006321112,
+            1.4972400459525346
+          ],
+          "alerts_per100_ci": [
+            -0.032552083333333336,
+            0.6184895833333334
+          ]
+        },
+        "direct_timing_gru_minus_direct_gru": {
+          "recall_points_ci": [
+            -0.3649862435491199,
+            3.1351540616246503
+          ],
+          "alerts_per100_ci": [
+            0.5208333333333334,
+            1.7749023437500029
+          ]
+        },
+        "direct_gru_minus_physics16": {
+          "recall_points_ci": [
+            -2.2927065404475044,
+            2.369077306733167
+          ],
+          "alerts_per100_ci": [
+            -1.3997395833333333,
+            0.3255208333333333
+          ]
+        },
+        "physics64_minus_physics16": {
+          "recall_points_ci": [
+            1.612805652404812,
+            4.5146520146520155
+          ],
+          "alerts_per100_ci": [
+            0.5859375,
+            1.8400065104166696
+          ]
+        },
+        "physics_adaptive_minus_physics64": {
+          "recall_points_ci": [
+            0.0,
+            0.0
+          ],
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "physics_stream16_minus_physics16": {
+          "recall_points_ci": [
+            -91.58100481125092,
+            -87.53956432694098
+          ],
+          "alerts_per100_ci": [
+            -3.9713541666666665,
+            -2.5065104166666665
+          ]
+        },
+        "physics_mixture16_minus_physics_stream16": {
+          "recall_points_ci": [
+            0.0,
+            0.0
+          ],
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "origins": 49142,
+      "ensemble_dispatch_fraction": 0.49804647755484105,
+      "mae_against_fixed64": {
+        "fixed16": 0.006826200056821108,
+        "adaptive": 0.0006196965114213526
+      },
+      "batch_component_seconds": {
+        "window_filter": 1.220381700026337,
+        "central": 0.4273848999509937,
+        "direct16": 3.445207200049481,
+        "cheb16": 3.496927400046843,
+        "direct64": 12.796005499993043,
+        "adaptive_refine64": 6.129855899998802,
+        "mixture_direct16": 3.9147929000173463,
+        "stream_direct16": 3.455905399969197
+      },
+      "elapsed_seconds": 37.031562800002575
+    },
+    "damping_bias": {
+      "models": {
+        "central_gru": {
+          "hits": 666,
+          "events": 798,
+          "alerts": 815,
+          "uncredited": 52,
+          "exposure_periods": 3072.0,
+          "recall": 0.8345864661654135,
+          "uncredited_per_100_periods": 1.6927083333333333,
+          "availability": 0.9997965494791666,
+          "median_lead": 11.0,
+          "brier": 0.04391381239166792,
+          "lead_quartiles": [
+            9.0,
+            11.0,
+            12.0
+          ]
+        },
+        "cheb_stt_gru": {
+          "hits": 668,
+          "events": 798,
+          "alerts": 808,
+          "uncredited": 46,
+          "exposure_periods": 3072.0,
+          "recall": 0.8370927318295739,
+          "uncredited_per_100_periods": 1.4973958333333333,
+          "availability": 0.9997965494791666,
+          "median_lead": 11.0,
+          "brier": 0.038522454064103234,
+          "lead_quartiles": [
+            9.0,
+            11.0,
+            12.0
+          ]
+        },
+        "direct_gru": {
+          "hits": 679,
+          "events": 798,
+          "alerts": 838,
+          "uncredited": 63,
+          "exposure_periods": 3072.0,
+          "recall": 0.8508771929824561,
+          "uncredited_per_100_periods": 2.05078125,
+          "availability": 0.9997965494791666,
+          "median_lead": 11.0,
+          "brier": 0.0383772906028497,
+          "lead_quartiles": [
+            9.0,
+            11.0,
+            13.0
+          ]
+        },
+        "direct_timing_gru": {
+          "hits": 701,
+          "events": 798,
+          "alerts": 906,
+          "uncredited": 86,
+          "exposure_periods": 3072.0,
+          "recall": 0.8784461152882206,
+          "uncredited_per_100_periods": 2.7994791666666665,
+          "availability": 0.9997965494791666,
+          "median_lead": 13.0,
+          "brier": 0.0405398218822739,
+          "lead_quartiles": [
+            12.0,
+            13.0,
+            14.0
+          ]
+        },
+        "physics16": {
+          "hits": 687,
+          "events": 798,
+          "alerts": 890,
+          "uncredited": 76,
+          "exposure_periods": 3072.0,
+          "recall": 0.8609022556390977,
+          "uncredited_per_100_periods": 2.4739583333333335,
+          "availability": 0.9997965494791666,
+          "median_lead": 15.0,
+          "brier": 0.031727729081030484,
+          "lead_quartiles": [
+            13.0,
+            15.0,
+            15.0
+          ]
+        },
+        "physics64": {
+          "hits": 716,
+          "events": 798,
+          "alerts": 939,
+          "uncredited": 90,
+          "exposure_periods": 3072.0,
+          "recall": 0.8972431077694235,
+          "uncredited_per_100_periods": 2.9296875,
+          "availability": 0.9997965494791666,
+          "median_lead": 15.0,
+          "brier": 0.03163235217901693,
+          "lead_quartiles": [
+            13.0,
+            15.0,
+            15.0
+          ]
+        },
+        "physics_adaptive": {
+          "hits": 716,
+          "events": 798,
+          "alerts": 939,
+          "uncredited": 90,
+          "exposure_periods": 3072.0,
+          "recall": 0.8972431077694235,
+          "uncredited_per_100_periods": 2.9296875,
+          "availability": 0.9997965494791666,
+          "median_lead": 15.0,
+          "brier": 0.03165853387886126,
+          "lead_quartiles": [
+            13.0,
+            15.0,
+            15.0
+          ]
+        },
+        "physics_stream16": {
+          "hits": 0,
+          "events": 798,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 3072.0,
+          "recall": 0.0,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 0.9997965494791666,
+          "median_lead": null,
+          "brier": 0.04359854159883603,
+          "lead_quartiles": null
+        },
+        "physics_mixture16": {
+          "hits": 0,
+          "events": 798,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 3072.0,
+          "recall": 0.0,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 0.9997965494791666,
+          "median_lead": null,
+          "brier": 0.04883246252611309,
+          "lead_quartiles": null
+        }
+      },
+      "settings": {
+        "test_0": {
+          "models": {
+            "central_gru": {
+              "hits": 110,
+              "events": 118,
+              "alerts": 138,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.9322033898305084,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "cheb_stt_gru": {
+              "hits": 109,
+              "events": 118,
+              "alerts": 133,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.923728813559322,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_gru": {
+              "hits": 109,
+              "events": 118,
+              "alerts": 136,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.923728813559322,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_timing_gru": {
+              "hits": 107,
+              "events": 118,
+              "alerts": 133,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.9067796610169492,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics16": {
+              "hits": 101,
+              "events": 118,
+              "alerts": 128,
+              "uncredited": 9,
+              "exposure_periods": 384.0,
+              "recall": 0.8559322033898306,
+              "uncredited_per_100_periods": 2.34375,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 108,
+              "events": 118,
+              "alerts": 141,
+              "uncredited": 15,
+              "exposure_periods": 384.0,
+              "recall": 0.9152542372881356,
+              "uncredited_per_100_periods": 3.90625,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 108,
+              "events": 118,
+              "alerts": 141,
+              "uncredited": 15,
+              "exposure_periods": 384.0,
+              "recall": 0.9152542372881356,
+              "uncredited_per_100_periods": 3.90625,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 118,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 118,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3008,
+          "timing_seconds": {
+            "window_filter": 0.1486851999798091,
+            "central": 0.052501300000585616,
+            "direct16": 0.4334164000028977,
+            "cheb16": 0.4327439999979106,
+            "direct64": 1.5558099999980186,
+            "adaptive_refine64": 0.7533375999846612,
+            "mixture_direct16": 0.4823813000039081,
+            "stream_direct16": 0.43408330000238493
+          }
+        },
+        "test_1": {
+          "models": {
+            "central_gru": {
+              "hits": 98,
+              "events": 113,
+              "alerts": 119,
+              "uncredited": 6,
+              "exposure_periods": 384.0,
+              "recall": 0.8672566371681416,
+              "uncredited_per_100_periods": 1.5625,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "cheb_stt_gru": {
+              "hits": 101,
+              "events": 113,
+              "alerts": 122,
+              "uncredited": 6,
+              "exposure_periods": 384.0,
+              "recall": 0.8938053097345132,
+              "uncredited_per_100_periods": 1.5625,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "direct_gru": {
+              "hits": 102,
+              "events": 113,
+              "alerts": 127,
+              "uncredited": 10,
+              "exposure_periods": 384.0,
+              "recall": 0.9026548672566371,
+              "uncredited_per_100_periods": 2.6041666666666665,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "direct_timing_gru": {
+              "hits": 104,
+              "events": 113,
+              "alerts": 130,
+              "uncredited": 7,
+              "exposure_periods": 384.0,
+              "recall": 0.9203539823008849,
+              "uncredited_per_100_periods": 1.8229166666666667,
+              "availability": 0.9991861979166666,
+              "median_lead": 13.0
+            },
+            "physics16": {
+              "hits": 100,
+              "events": 113,
+              "alerts": 129,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.8849557522123894,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 102,
+              "events": 113,
+              "alerts": 130,
+              "uncredited": 7,
+              "exposure_periods": 384.0,
+              "recall": 0.9026548672566371,
+              "uncredited_per_100_periods": 1.8229166666666667,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 102,
+              "events": 113,
+              "alerts": 130,
+              "uncredited": 7,
+              "exposure_periods": 384.0,
+              "recall": 0.9026548672566371,
+              "uncredited_per_100_periods": 1.8229166666666667,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 113,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 113,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            }
+          },
+          "origins": 6139,
+          "escalated": 2768,
+          "timing_seconds": {
+            "window_filter": 0.15185969998856308,
+            "central": 0.05132869998487877,
+            "direct16": 0.4351057999956538,
+            "cheb16": 0.4369934000133071,
+            "direct64": 1.5769065000131377,
+            "adaptive_refine64": 0.6962471999941044,
+            "mixture_direct16": 0.48506569999153726,
+            "stream_direct16": 0.4334848999933456
+          }
+        },
+        "test_2": {
+          "models": {
+            "central_gru": {
+              "hits": 168,
+              "events": 175,
+              "alerts": 223,
+              "uncredited": 21,
+              "exposure_periods": 384.0,
+              "recall": 0.96,
+              "uncredited_per_100_periods": 5.46875,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "cheb_stt_gru": {
+              "hits": 168,
+              "events": 175,
+              "alerts": 221,
+              "uncredited": 21,
+              "exposure_periods": 384.0,
+              "recall": 0.96,
+              "uncredited_per_100_periods": 5.46875,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "direct_gru": {
+              "hits": 168,
+              "events": 175,
+              "alerts": 226,
+              "uncredited": 25,
+              "exposure_periods": 384.0,
+              "recall": 0.96,
+              "uncredited_per_100_periods": 6.510416666666667,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "direct_timing_gru": {
+              "hits": 166,
+              "events": 175,
+              "alerts": 233,
+              "uncredited": 28,
+              "exposure_periods": 384.0,
+              "recall": 0.9485714285714286,
+              "uncredited_per_100_periods": 7.291666666666667,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 157,
+              "events": 175,
+              "alerts": 209,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.8971428571428571,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 161,
+              "events": 175,
+              "alerts": 213,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.92,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 161,
+              "events": 175,
+              "alerts": 213,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.92,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 175,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 175,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3139,
+          "timing_seconds": {
+            "window_filter": 0.14765759999136208,
+            "central": 0.052293499997176696,
+            "direct16": 0.4270825000057812,
+            "cheb16": 0.4373817000014242,
+            "direct64": 1.6096687000099337,
+            "adaptive_refine64": 0.7977018999954453,
+            "mixture_direct16": 0.48622750001231907,
+            "stream_direct16": 0.43007829999987734
+          }
+        },
+        "test_3": {
+          "models": {
+            "central_gru": {
+              "hits": 14,
+              "events": 28,
+              "alerts": 14,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.5,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": 9.0
+            },
+            "cheb_stt_gru": {
+              "hits": 15,
+              "events": 28,
+              "alerts": 15,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.5357142857142857,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": 9.0
+            },
+            "direct_gru": {
+              "hits": 15,
+              "events": 28,
+              "alerts": 15,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.5357142857142857,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": 9.0
+            },
+            "direct_timing_gru": {
+              "hits": 22,
+              "events": 28,
+              "alerts": 28,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.7857142857142857,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 0.9991861979166666,
+              "median_lead": 11.0
+            },
+            "physics16": {
+              "hits": 24,
+              "events": 28,
+              "alerts": 29,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.8571428571428571,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 0.9991861979166666,
+              "median_lead": 14.5
+            },
+            "physics64": {
+              "hits": 25,
+              "events": 28,
+              "alerts": 36,
+              "uncredited": 6,
+              "exposure_periods": 384.0,
+              "recall": 0.8928571428571429,
+              "uncredited_per_100_periods": 1.5625,
+              "availability": 0.9991861979166666,
+              "median_lead": 14.0
+            },
+            "physics_adaptive": {
+              "hits": 25,
+              "events": 28,
+              "alerts": 36,
+              "uncredited": 6,
+              "exposure_periods": 384.0,
+              "recall": 0.8928571428571429,
+              "uncredited_per_100_periods": 1.5625,
+              "availability": 0.9991861979166666,
+              "median_lead": 14.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 28,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 28,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            }
+          },
+          "origins": 6139,
+          "escalated": 3254,
+          "timing_seconds": {
+            "window_filter": 0.14739479999116156,
+            "central": 0.05314899999211775,
+            "direct16": 0.4310261000136961,
+            "cheb16": 0.4334770999994362,
+            "direct64": 1.5914789999951608,
+            "adaptive_refine64": 0.8130292000059853,
+            "mixture_direct16": 0.4837128000071971,
+            "stream_direct16": 0.4339238999891677
+          }
+        },
+        "test_4": {
+          "models": {
+            "central_gru": {
+              "hits": 133,
+              "events": 148,
+              "alerts": 148,
+              "uncredited": 3,
+              "exposure_periods": 384.0,
+              "recall": 0.8986486486486487,
+              "uncredited_per_100_periods": 0.78125,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "cheb_stt_gru": {
+              "hits": 135,
+              "events": 148,
+              "alerts": 152,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.9121621621621622,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_gru": {
+              "hits": 138,
+              "events": 148,
+              "alerts": 156,
+              "uncredited": 6,
+              "exposure_periods": 384.0,
+              "recall": 0.9324324324324325,
+              "uncredited_per_100_periods": 1.5625,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_timing_gru": {
+              "hits": 133,
+              "events": 148,
+              "alerts": 157,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.8986486486486487,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics16": {
+              "hits": 127,
+              "events": 148,
+              "alerts": 160,
+              "uncredited": 15,
+              "exposure_periods": 384.0,
+              "recall": 0.8581081081081081,
+              "uncredited_per_100_periods": 3.90625,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 134,
+              "events": 148,
+              "alerts": 163,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.9054054054054054,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 134,
+              "events": 148,
+              "alerts": 163,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.9054054054054054,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 148,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 148,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 2879,
+          "timing_seconds": {
+            "window_filter": 0.15509219999512425,
+            "central": 0.057434599999396596,
+            "direct16": 0.43801759999769274,
+            "cheb16": 0.4422351000030176,
+            "direct64": 1.6737754000059795,
+            "adaptive_refine64": 0.7321690999815473,
+            "mixture_direct16": 0.4974150999914855,
+            "stream_direct16": 0.4369900999881793
+          }
+        },
+        "test_5": {
+          "models": {
+            "central_gru": {
+              "hits": 90,
+              "events": 111,
+              "alerts": 111,
+              "uncredited": 7,
+              "exposure_periods": 384.0,
+              "recall": 0.8108108108108109,
+              "uncredited_per_100_periods": 1.8229166666666667,
+              "availability": 1.0,
+              "median_lead": 9.5
+            },
+            "cheb_stt_gru": {
+              "hits": 92,
+              "events": 111,
+              "alerts": 112,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.8288288288288288,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "direct_gru": {
+              "hits": 92,
+              "events": 111,
+              "alerts": 114,
+              "uncredited": 7,
+              "exposure_periods": 384.0,
+              "recall": 0.8288288288288288,
+              "uncredited_per_100_periods": 1.8229166666666667,
+              "availability": 1.0,
+              "median_lead": 10.0
+            },
+            "direct_timing_gru": {
+              "hits": 93,
+              "events": 111,
+              "alerts": 120,
+              "uncredited": 10,
+              "exposure_periods": 384.0,
+              "recall": 0.8378378378378378,
+              "uncredited_per_100_periods": 2.6041666666666665,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics16": {
+              "hits": 90,
+              "events": 111,
+              "alerts": 122,
+              "uncredited": 12,
+              "exposure_periods": 384.0,
+              "recall": 0.8108108108108109,
+              "uncredited_per_100_periods": 3.125,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics64": {
+              "hits": 96,
+              "events": 111,
+              "alerts": 124,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.8648648648648649,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics_adaptive": {
+              "hits": 96,
+              "events": 111,
+              "alerts": 124,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.8648648648648649,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 111,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 111,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3015,
+          "timing_seconds": {
+            "window_filter": 0.14943909999419702,
+            "central": 0.05258780001895502,
+            "direct16": 0.4298245999889332,
+            "cheb16": 0.42860660000587814,
+            "direct64": 1.6051580000203103,
+            "adaptive_refine64": 0.7609999999840511,
+            "mixture_direct16": 0.4751887999882456,
+            "stream_direct16": 0.4276776000042446
+          }
+        },
+        "test_6": {
+          "models": {
+            "central_gru": {
+              "hits": 36,
+              "events": 63,
+              "alerts": 41,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.5714285714285714,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 1.0,
+              "median_lead": 9.5
+            },
+            "cheb_stt_gru": {
+              "hits": 33,
+              "events": 63,
+              "alerts": 35,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.5238095238095238,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "direct_gru": {
+              "hits": 36,
+              "events": 63,
+              "alerts": 41,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.5714285714285714,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 1.0,
+              "median_lead": 9.5
+            },
+            "direct_timing_gru": {
+              "hits": 47,
+              "events": 63,
+              "alerts": 61,
+              "uncredited": 9,
+              "exposure_periods": 384.0,
+              "recall": 0.746031746031746,
+              "uncredited_per_100_periods": 2.34375,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "physics16": {
+              "hits": 49,
+              "events": 63,
+              "alerts": 60,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.7777777777777778,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics64": {
+              "hits": 49,
+              "events": 63,
+              "alerts": 70,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.7777777777777778,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics_adaptive": {
+              "hits": 49,
+              "events": 63,
+              "alerts": 70,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.7777777777777778,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 63,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 63,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3057,
+          "timing_seconds": {
+            "window_filter": 0.1529819999996107,
+            "central": 0.05319700000109151,
+            "direct16": 0.43274949999613455,
+            "cheb16": 0.43725619999167975,
+            "direct64": 1.5993113000149606,
+            "adaptive_refine64": 0.7591672999915318,
+            "mixture_direct16": 0.47987009998905705,
+            "stream_direct16": 0.4297608999913791
+          }
+        },
+        "test_7": {
+          "models": {
+            "central_gru": {
+              "hits": 17,
+              "events": 42,
+              "alerts": 21,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.40476190476190477,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "cheb_stt_gru": {
+              "hits": 15,
+              "events": 42,
+              "alerts": 18,
+              "uncredited": 1,
+              "exposure_periods": 384.0,
+              "recall": 0.35714285714285715,
+              "uncredited_per_100_periods": 0.2604166666666667,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "direct_gru": {
+              "hits": 19,
+              "events": 42,
+              "alerts": 23,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.4523809523809524,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 1.0,
+              "median_lead": 9.0
+            },
+            "direct_timing_gru": {
+              "hits": 29,
+              "events": 42,
+              "alerts": 44,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.6904761904761905,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "physics16": {
+              "hits": 39,
+              "events": 42,
+              "alerts": 53,
+              "uncredited": 8,
+              "exposure_periods": 384.0,
+              "recall": 0.9285714285714286,
+              "uncredited_per_100_periods": 2.0833333333333335,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics64": {
+              "hits": 41,
+              "events": 42,
+              "alerts": 62,
+              "uncredited": 13,
+              "exposure_periods": 384.0,
+              "recall": 0.9761904761904762,
+              "uncredited_per_100_periods": 3.3854166666666665,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics_adaptive": {
+              "hits": 41,
+              "events": 42,
+              "alerts": 62,
+              "uncredited": 13,
+              "exposure_periods": 384.0,
+              "recall": 0.9761904761904762,
+              "uncredited_per_100_periods": 3.3854166666666665,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 42,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 42,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3181,
+          "timing_seconds": {
+            "window_filter": 0.146111900008691,
+            "central": 0.051729799997701775,
+            "direct16": 0.42013439999573166,
+            "cheb16": 0.42816109998966567,
+            "direct64": 1.5548231999855489,
+            "adaptive_refine64": 0.7847705999884056,
+            "mixture_direct16": 0.473422400013078,
+            "stream_direct16": 0.4265952999849105
+          }
+        }
+      },
+      "paired_intervals": {
+        "direct_gru_minus_cheb_stt_gru": {
+          "recall_points_ci": [
+            0.6385696040868455,
+            2.1683673469387754
+          ],
+          "alerts_per100_ci": [
+            0.2604166666666667,
+            0.8463541666666666
+          ]
+        },
+        "direct_gru_minus_central_gru": {
+          "recall_points_ci": [
+            0.6184103036385221,
+            2.6642448470397366
+          ],
+          "alerts_per100_ci": [
+            0.09765625,
+            0.6510416666666666
+          ]
+        },
+        "direct_timing_gru_minus_direct_gru": {
+          "recall_points_ci": [
+            0.8646541673279535,
+            4.5941659272404625
+          ],
+          "alerts_per100_ci": [
+            0.09765625,
+            1.3997395833333333
+          ]
+        },
+        "direct_gru_minus_physics16": {
+          "recall_points_ci": [
+            -3.2940624130575906,
+            1.3848504003371271
+          ],
+          "alerts_per100_ci": [
+            -1.1393229166666667,
+            0.3255208333333333
+          ]
+        },
+        "physics64_minus_physics16": {
+          "recall_points_ci": [
+            2.152479659838914,
+            5.233809933447826
+          ],
+          "alerts_per100_ci": [
+            -0.13020833333333334,
+            1.0091145833333333
+          ]
+        },
+        "physics_adaptive_minus_physics64": {
+          "recall_points_ci": [
+            0.0,
+            0.0
+          ],
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "physics_stream16_minus_physics16": {
+          "recall_points_ci": [
+            -88.37088490099009,
+            -83.74264479273566
+          ],
+          "alerts_per100_ci": [
+            -3.0924479166666665,
+            -1.9205729166666667
+          ]
+        },
+        "physics_mixture16_minus_physics_stream16": {
+          "recall_points_ci": [
+            0.0,
+            0.0
+          ],
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "origins": 49142,
+      "ensemble_dispatch_fraction": 0.4945057181229905,
+      "mae_against_fixed64": {
+        "fixed16": 0.006519372574985027,
+        "adaptive": 0.0005653260159306228
+      },
+      "batch_component_seconds": {
+        "window_filter": 1.1992224999485188,
+        "central": 0.42422169999190373,
+        "direct16": 3.447356899996521,
+        "cheb16": 3.476855200002319,
+        "direct64": 12.76693210004305,
+        "adaptive_refine64": 6.097422899925732,
+        "mixture_direct16": 3.8632836999968276,
+        "stream_direct16": 3.452594299953489
+      },
+      "elapsed_seconds": 36.90143479999824
+    },
+    "damping_drift": {
+      "models": {
+        "central_gru": {
+          "hits": 723,
+          "events": 811,
+          "alerts": 925,
+          "uncredited": 87,
+          "exposure_periods": 3072.0,
+          "recall": 0.8914919852034525,
+          "uncredited_per_100_periods": 2.83203125,
+          "availability": 0.9996541341145834,
+          "median_lead": 12.0,
+          "brier": 0.04370078137467462,
+          "lead_quartiles": [
+            10.0,
+            12.0,
+            13.0
+          ]
+        },
+        "cheb_stt_gru": {
+          "hits": 724,
+          "events": 811,
+          "alerts": 920,
+          "uncredited": 82,
+          "exposure_periods": 3072.0,
+          "recall": 0.8927250308261405,
+          "uncredited_per_100_periods": 2.6692708333333335,
+          "availability": 0.9996541341145834,
+          "median_lead": 11.0,
+          "brier": 0.03858445204420256,
+          "lead_quartiles": [
+            10.0,
+            11.0,
+            13.0
+          ]
+        },
+        "direct_gru": {
+          "hits": 734,
+          "events": 811,
+          "alerts": 947,
+          "uncredited": 97,
+          "exposure_periods": 3072.0,
+          "recall": 0.905055487053021,
+          "uncredited_per_100_periods": 3.1575520833333335,
+          "availability": 0.9996541341145834,
+          "median_lead": 12.0,
+          "brier": 0.03840823899517799,
+          "lead_quartiles": [
+            10.0,
+            12.0,
+            13.0
+          ]
+        },
+        "direct_timing_gru": {
+          "hits": 736,
+          "events": 811,
+          "alerts": 990,
+          "uncredited": 119,
+          "exposure_periods": 3072.0,
+          "recall": 0.9075215782983971,
+          "uncredited_per_100_periods": 3.8736979166666665,
+          "availability": 0.9996541341145834,
+          "median_lead": 14.0,
+          "brier": 0.039053441916287866,
+          "lead_quartiles": [
+            13.0,
+            14.0,
+            14.0
+          ]
+        },
+        "physics16": {
+          "hits": 690,
+          "events": 811,
+          "alerts": 975,
+          "uncredited": 154,
+          "exposure_periods": 3072.0,
+          "recall": 0.8508014796547472,
+          "uncredited_per_100_periods": 5.013020833333333,
+          "availability": 0.9996541341145834,
+          "median_lead": 15.0,
+          "brier": 0.03356592487534344,
+          "lead_quartiles": [
+            14.0,
+            15.0,
+            16.0
+          ]
+        },
+        "physics64": {
+          "hits": 710,
+          "events": 811,
+          "alerts": 1001,
+          "uncredited": 160,
+          "exposure_periods": 3072.0,
+          "recall": 0.8754623921085081,
+          "uncredited_per_100_periods": 5.208333333333333,
+          "availability": 0.9996541341145834,
+          "median_lead": 15.0,
+          "brier": 0.033352322324654016,
+          "lead_quartiles": [
+            13.25,
+            15.0,
+            16.0
+          ]
+        },
+        "physics_adaptive": {
+          "hits": 710,
+          "events": 811,
+          "alerts": 1001,
+          "uncredited": 160,
+          "exposure_periods": 3072.0,
+          "recall": 0.8754623921085081,
+          "uncredited_per_100_periods": 5.208333333333333,
+          "availability": 0.9996541341145834,
+          "median_lead": 15.0,
+          "brier": 0.033382641772985146,
+          "lead_quartiles": [
+            13.25,
+            15.0,
+            16.0
+          ]
+        },
+        "physics_stream16": {
+          "hits": 0,
+          "events": 811,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 3072.0,
+          "recall": 0.0,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 0.9996541341145834,
+          "median_lead": null,
+          "brier": 0.04484312989722194,
+          "lead_quartiles": null
+        },
+        "physics_mixture16": {
+          "hits": 0,
+          "events": 811,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 3072.0,
+          "recall": 0.0,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 0.9996541341145834,
+          "median_lead": null,
+          "brier": 0.050149646154470755,
+          "lead_quartiles": null
+        }
+      },
+      "settings": {
+        "test_0": {
+          "models": {
+            "central_gru": {
+              "hits": 110,
+              "events": 118,
+              "alerts": 148,
+              "uncredited": 13,
+              "exposure_periods": 384.0,
+              "recall": 0.9322033898305084,
+              "uncredited_per_100_periods": 3.3854166666666665,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "cheb_stt_gru": {
+              "hits": 110,
+              "events": 118,
+              "alerts": 148,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.9322033898305084,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_gru": {
+              "hits": 111,
+              "events": 118,
+              "alerts": 152,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.940677966101695,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_timing_gru": {
+              "hits": 107,
+              "events": 118,
+              "alerts": 149,
+              "uncredited": 15,
+              "exposure_periods": 384.0,
+              "recall": 0.9067796610169492,
+              "uncredited_per_100_periods": 3.90625,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 101,
+              "events": 118,
+              "alerts": 144,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.8559322033898306,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 100,
+              "events": 118,
+              "alerts": 143,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.847457627118644,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 100,
+              "events": 118,
+              "alerts": 143,
+              "uncredited": 19,
+              "exposure_periods": 384.0,
+              "recall": 0.847457627118644,
+              "uncredited_per_100_periods": 4.947916666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 118,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 118,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3025,
+          "timing_seconds": {
+            "window_filter": 0.15623539998341585,
+            "central": 0.05646040001738584,
+            "direct16": 0.4482393999933265,
+            "cheb16": 0.45782240001426544,
+            "direct64": 1.6180961999925785,
+            "adaptive_refine64": 0.7933993999904487,
+            "mixture_direct16": 0.5035058000139543,
+            "stream_direct16": 0.4487063000051421
+          }
+        },
+        "test_1": {
+          "models": {
+            "central_gru": {
+              "hits": 113,
+              "events": 121,
+              "alerts": 142,
+              "uncredited": 10,
+              "exposure_periods": 384.0,
+              "recall": 0.9338842975206612,
+              "uncredited_per_100_periods": 2.6041666666666665,
+              "availability": 0.998046875,
+              "median_lead": 10.0
+            },
+            "cheb_stt_gru": {
+              "hits": 114,
+              "events": 121,
+              "alerts": 144,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.9421487603305785,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 0.998046875,
+              "median_lead": 11.0
+            },
+            "direct_gru": {
+              "hits": 115,
+              "events": 121,
+              "alerts": 145,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.9504132231404959,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 0.998046875,
+              "median_lead": 11.0
+            },
+            "direct_timing_gru": {
+              "hits": 115,
+              "events": 121,
+              "alerts": 150,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.9504132231404959,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 0.998046875,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 109,
+              "events": 121,
+              "alerts": 149,
+              "uncredited": 18,
+              "exposure_periods": 384.0,
+              "recall": 0.9008264462809917,
+              "uncredited_per_100_periods": 4.6875,
+              "availability": 0.998046875,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 111,
+              "events": 121,
+              "alerts": 154,
+              "uncredited": 22,
+              "exposure_periods": 384.0,
+              "recall": 0.9173553719008265,
+              "uncredited_per_100_periods": 5.729166666666667,
+              "availability": 0.998046875,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 111,
+              "events": 121,
+              "alerts": 154,
+              "uncredited": 22,
+              "exposure_periods": 384.0,
+              "recall": 0.9173553719008265,
+              "uncredited_per_100_periods": 5.729166666666667,
+              "availability": 0.998046875,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 121,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.998046875,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 121,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.998046875,
+              "median_lead": null
+            }
+          },
+          "origins": 6132,
+          "escalated": 2651,
+          "timing_seconds": {
+            "window_filter": 0.15843920000770595,
+            "central": 0.06123089999164222,
+            "direct16": 0.4377992999943672,
+            "cheb16": 0.44080009999743197,
+            "direct64": 1.6238487000009627,
+            "adaptive_refine64": 0.6866071000040392,
+            "mixture_direct16": 0.5039751000076649,
+            "stream_direct16": 0.4706834999815328
+          }
+        },
+        "test_2": {
+          "models": {
+            "central_gru": {
+              "hits": 183,
+              "events": 188,
+              "alerts": 238,
+              "uncredited": 28,
+              "exposure_periods": 384.0,
+              "recall": 0.973404255319149,
+              "uncredited_per_100_periods": 7.291666666666667,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "cheb_stt_gru": {
+              "hits": 183,
+              "events": 188,
+              "alerts": 239,
+              "uncredited": 29,
+              "exposure_periods": 384.0,
+              "recall": 0.973404255319149,
+              "uncredited_per_100_periods": 7.552083333333333,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "direct_gru": {
+              "hits": 183,
+              "events": 188,
+              "alerts": 241,
+              "uncredited": 31,
+              "exposure_periods": 384.0,
+              "recall": 0.973404255319149,
+              "uncredited_per_100_periods": 8.072916666666666,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "direct_timing_gru": {
+              "hits": 180,
+              "events": 188,
+              "alerts": 242,
+              "uncredited": 30,
+              "exposure_periods": 384.0,
+              "recall": 0.9574468085106383,
+              "uncredited_per_100_periods": 7.8125,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 166,
+              "events": 188,
+              "alerts": 213,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.8829787234042553,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 171,
+              "events": 188,
+              "alerts": 218,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.9095744680851063,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 171,
+              "events": 188,
+              "alerts": 218,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.9095744680851063,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 188,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 188,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3037,
+          "timing_seconds": {
+            "window_filter": 0.15186209999228595,
+            "central": 0.05251069999212632,
+            "direct16": 0.4237885999973514,
+            "cheb16": 0.42707580001297174,
+            "direct64": 1.5330841999893892,
+            "adaptive_refine64": 0.7484270999921137,
+            "mixture_direct16": 0.4720999000055599,
+            "stream_direct16": 0.42690690000745235
+          }
+        },
+        "test_3": {
+          "models": {
+            "central_gru": {
+              "hits": 25,
+              "events": 37,
+              "alerts": 28,
+              "uncredited": 1,
+              "exposure_periods": 384.0,
+              "recall": 0.6756756756756757,
+              "uncredited_per_100_periods": 0.2604166666666667,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "cheb_stt_gru": {
+              "hits": 22,
+              "events": 37,
+              "alerts": 26,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.5945945945945946,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 0.9991861979166666,
+              "median_lead": 9.0
+            },
+            "direct_gru": {
+              "hits": 26,
+              "events": 37,
+              "alerts": 30,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.7027027027027027,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 0.9991861979166666,
+              "median_lead": 10.0
+            },
+            "direct_timing_gru": {
+              "hits": 28,
+              "events": 37,
+              "alerts": 36,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.7567567567567568,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 0.9991861979166666,
+              "median_lead": 12.0
+            },
+            "physics16": {
+              "hits": 31,
+              "events": 37,
+              "alerts": 46,
+              "uncredited": 12,
+              "exposure_periods": 384.0,
+              "recall": 0.8378378378378378,
+              "uncredited_per_100_periods": 3.125,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 32,
+              "events": 37,
+              "alerts": 49,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.8648648648648649,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 32,
+              "events": 37,
+              "alerts": 49,
+              "uncredited": 14,
+              "exposure_periods": 384.0,
+              "recall": 0.8648648648648649,
+              "uncredited_per_100_periods": 3.6458333333333335,
+              "availability": 0.9991861979166666,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 37,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 37,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 0.9991861979166666,
+              "median_lead": null
+            }
+          },
+          "origins": 6139,
+          "escalated": 3222,
+          "timing_seconds": {
+            "window_filter": 0.1515672000023187,
+            "central": 0.054022200012695976,
+            "direct16": 0.43157729999074945,
+            "cheb16": 0.43517699998483295,
+            "direct64": 1.5763846000045305,
+            "adaptive_refine64": 0.7968239000038011,
+            "mixture_direct16": 0.4804195000178879,
+            "stream_direct16": 0.4332548999955179
+          }
+        },
+        "test_4": {
+          "models": {
+            "central_gru": {
+              "hits": 123,
+              "events": 133,
+              "alerts": 150,
+              "uncredited": 11,
+              "exposure_periods": 384.0,
+              "recall": 0.924812030075188,
+              "uncredited_per_100_periods": 2.8645833333333335,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "cheb_stt_gru": {
+              "hits": 125,
+              "events": 133,
+              "alerts": 150,
+              "uncredited": 9,
+              "exposure_periods": 384.0,
+              "recall": 0.9398496240601504,
+              "uncredited_per_100_periods": 2.34375,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_gru": {
+              "hits": 126,
+              "events": 133,
+              "alerts": 152,
+              "uncredited": 9,
+              "exposure_periods": 384.0,
+              "recall": 0.9473684210526315,
+              "uncredited_per_100_periods": 2.34375,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "direct_timing_gru": {
+              "hits": 123,
+              "events": 133,
+              "alerts": 151,
+              "uncredited": 9,
+              "exposure_periods": 384.0,
+              "recall": 0.924812030075188,
+              "uncredited_per_100_periods": 2.34375,
+              "availability": 1.0,
+              "median_lead": 14.0
+            },
+            "physics16": {
+              "hits": 111,
+              "events": 133,
+              "alerts": 158,
+              "uncredited": 26,
+              "exposure_periods": 384.0,
+              "recall": 0.8345864661654135,
+              "uncredited_per_100_periods": 6.770833333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 117,
+              "events": 133,
+              "alerts": 155,
+              "uncredited": 18,
+              "exposure_periods": 384.0,
+              "recall": 0.8796992481203008,
+              "uncredited_per_100_periods": 4.6875,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 117,
+              "events": 133,
+              "alerts": 155,
+              "uncredited": 18,
+              "exposure_periods": 384.0,
+              "recall": 0.8796992481203008,
+              "uncredited_per_100_periods": 4.6875,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 133,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 133,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3024,
+          "timing_seconds": {
+            "window_filter": 0.14554920000227867,
+            "central": 0.051292899988766294,
+            "direct16": 0.42561340000247583,
+            "cheb16": 0.4308999000058975,
+            "direct64": 1.5538504000069224,
+            "adaptive_refine64": 0.7471714000130305,
+            "mixture_direct16": 0.47207839998736745,
+            "stream_direct16": 0.42498889999842504
+          }
+        },
+        "test_5": {
+          "models": {
+            "central_gru": {
+              "hits": 95,
+              "events": 105,
+              "alerts": 131,
+              "uncredited": 18,
+              "exposure_periods": 384.0,
+              "recall": 0.9047619047619048,
+              "uncredited_per_100_periods": 4.6875,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "cheb_stt_gru": {
+              "hits": 97,
+              "events": 105,
+              "alerts": 132,
+              "uncredited": 16,
+              "exposure_periods": 384.0,
+              "recall": 0.9238095238095239,
+              "uncredited_per_100_periods": 4.166666666666667,
+              "availability": 1.0,
+              "median_lead": 10.0
+            },
+            "direct_gru": {
+              "hits": 97,
+              "events": 105,
+              "alerts": 136,
+              "uncredited": 20,
+              "exposure_periods": 384.0,
+              "recall": 0.9238095238095239,
+              "uncredited_per_100_periods": 5.208333333333333,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_timing_gru": {
+              "hits": 94,
+              "events": 105,
+              "alerts": 137,
+              "uncredited": 24,
+              "exposure_periods": 384.0,
+              "recall": 0.8952380952380953,
+              "uncredited_per_100_periods": 6.25,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics16": {
+              "hits": 89,
+              "events": 105,
+              "alerts": 129,
+              "uncredited": 21,
+              "exposure_periods": 384.0,
+              "recall": 0.8476190476190476,
+              "uncredited_per_100_periods": 5.46875,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 92,
+              "events": 105,
+              "alerts": 137,
+              "uncredited": 25,
+              "exposure_periods": 384.0,
+              "recall": 0.8761904761904762,
+              "uncredited_per_100_periods": 6.510416666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 92,
+              "events": 105,
+              "alerts": 137,
+              "uncredited": 25,
+              "exposure_periods": 384.0,
+              "recall": 0.8761904761904762,
+              "uncredited_per_100_periods": 6.510416666666667,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 105,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 105,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 2864,
+          "timing_seconds": {
+            "window_filter": 0.14708090000931406,
+            "central": 0.05261949999839999,
+            "direct16": 0.4256633999902988,
+            "cheb16": 0.43044979999103816,
+            "direct64": 1.5627743000077317,
+            "adaptive_refine64": 0.7197943000137457,
+            "mixture_direct16": 0.47555779999674996,
+            "stream_direct16": 0.42981700001109857
+          }
+        },
+        "test_6": {
+          "models": {
+            "central_gru": {
+              "hits": 50,
+              "events": 67,
+              "alerts": 60,
+              "uncredited": 5,
+              "exposure_periods": 384.0,
+              "recall": 0.746268656716418,
+              "uncredited_per_100_periods": 1.3020833333333333,
+              "availability": 1.0,
+              "median_lead": 10.5
+            },
+            "cheb_stt_gru": {
+              "hits": 49,
+              "events": 67,
+              "alerts": 54,
+              "uncredited": 1,
+              "exposure_periods": 384.0,
+              "recall": 0.7313432835820896,
+              "uncredited_per_100_periods": 0.2604166666666667,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_gru": {
+              "hits": 51,
+              "events": 67,
+              "alerts": 61,
+              "uncredited": 6,
+              "exposure_periods": 384.0,
+              "recall": 0.7611940298507462,
+              "uncredited_per_100_periods": 1.5625,
+              "availability": 1.0,
+              "median_lead": 11.0
+            },
+            "direct_timing_gru": {
+              "hits": 58,
+              "events": 67,
+              "alerts": 77,
+              "uncredited": 15,
+              "exposure_periods": 384.0,
+              "recall": 0.8656716417910447,
+              "uncredited_per_100_periods": 3.90625,
+              "availability": 1.0,
+              "median_lead": 13.0
+            },
+            "physics16": {
+              "hits": 49,
+              "events": 67,
+              "alerts": 77,
+              "uncredited": 26,
+              "exposure_periods": 384.0,
+              "recall": 0.7313432835820896,
+              "uncredited_per_100_periods": 6.770833333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 50,
+              "events": 67,
+              "alerts": 81,
+              "uncredited": 29,
+              "exposure_periods": 384.0,
+              "recall": 0.746268656716418,
+              "uncredited_per_100_periods": 7.552083333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 50,
+              "events": 67,
+              "alerts": 81,
+              "uncredited": 29,
+              "exposure_periods": 384.0,
+              "recall": 0.746268656716418,
+              "uncredited_per_100_periods": 7.552083333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 67,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 67,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3176,
+          "timing_seconds": {
+            "window_filter": 0.1596196000027703,
+            "central": 0.0559209000057308,
+            "direct16": 0.4452042000120855,
+            "cheb16": 0.4711539000054472,
+            "direct64": 1.7095912000004319,
+            "adaptive_refine64": 0.8628506999957608,
+            "mixture_direct16": 0.5448805000196444,
+            "stream_direct16": 0.4946801999976742
+          }
+        },
+        "test_7": {
+          "models": {
+            "central_gru": {
+              "hits": 24,
+              "events": 42,
+              "alerts": 28,
+              "uncredited": 1,
+              "exposure_periods": 384.0,
+              "recall": 0.5714285714285714,
+              "uncredited_per_100_periods": 0.2604166666666667,
+              "availability": 1.0,
+              "median_lead": 10.0
+            },
+            "cheb_stt_gru": {
+              "hits": 24,
+              "events": 42,
+              "alerts": 27,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.5714285714285714,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": 10.0
+            },
+            "direct_gru": {
+              "hits": 25,
+              "events": 42,
+              "alerts": 30,
+              "uncredited": 2,
+              "exposure_periods": 384.0,
+              "recall": 0.5952380952380952,
+              "uncredited_per_100_periods": 0.5208333333333334,
+              "availability": 1.0,
+              "median_lead": 10.0
+            },
+            "direct_timing_gru": {
+              "hits": 31,
+              "events": 42,
+              "alerts": 48,
+              "uncredited": 7,
+              "exposure_periods": 384.0,
+              "recall": 0.7380952380952381,
+              "uncredited_per_100_periods": 1.8229166666666667,
+              "availability": 1.0,
+              "median_lead": 12.0
+            },
+            "physics16": {
+              "hits": 34,
+              "events": 42,
+              "alerts": 59,
+              "uncredited": 15,
+              "exposure_periods": 384.0,
+              "recall": 0.8095238095238095,
+              "uncredited_per_100_periods": 3.90625,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics64": {
+              "hits": 37,
+              "events": 42,
+              "alerts": 64,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.8809523809523809,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_adaptive": {
+              "hits": 37,
+              "events": 42,
+              "alerts": 64,
+              "uncredited": 17,
+              "exposure_periods": 384.0,
+              "recall": 0.8809523809523809,
+              "uncredited_per_100_periods": 4.427083333333333,
+              "availability": 1.0,
+              "median_lead": 15.0
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 42,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 42,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": 0.0,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 3241,
+          "timing_seconds": {
+            "window_filter": 0.15533629999117693,
+            "central": 0.053476699999009725,
+            "direct16": 0.4538593999968725,
+            "cheb16": 0.4517441000061808,
+            "direct64": 1.5874803000042448,
+            "adaptive_refine64": 0.8407172000152059,
+            "mixture_direct16": 0.49230379999789875,
+            "stream_direct16": 0.43990259998099646
+          }
+        }
+      },
+      "paired_intervals": {
+        "direct_gru_minus_cheb_stt_gru": {
+          "recall_points_ci": [
+            0.5006257822277848,
+            2.114978162875134
+          ],
+          "alerts_per100_ci": [
+            0.1953125,
+            0.78125
+          ]
+        },
+        "direct_gru_minus_central_gru": {
+          "recall_points_ci": [
+            0.4877758592740322,
+            2.286401925391095
+          ],
+          "alerts_per100_ci": [
+            -0.06510416666666667,
+            0.7486979166666666
+          ]
+        },
+        "direct_timing_gru_minus_direct_gru": {
+          "recall_points_ci": [
+            -1.3538883233659924,
+            1.8061959027445524
+          ],
+          "alerts_per100_ci": [
+            0.032552083333333336,
+            1.4168294270833364
+          ]
+        },
+        "direct_gru_minus_physics16": {
+          "recall_points_ci": [
+            3.078632820853486,
+            7.997732696897375
+          ],
+          "alerts_per100_ci": [
+            -2.8645833333333335,
+            -0.78125
+          ]
+        },
+        "physics64_minus_physics16": {
+          "recall_points_ci": [
+            1.0968591248031847,
+            4.01484867904032
+          ],
+          "alerts_per100_ci": [
+            -0.3580729166666667,
+            0.7486979166666666
+          ]
+        },
+        "physics_adaptive_minus_physics64": {
+          "recall_points_ci": [
+            0.0,
+            0.0
+          ],
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "physics_stream16_minus_physics16": {
+          "recall_points_ci": [
+            -87.2931938593661,
+            -82.77511961722487
+          ],
+          "alerts_per100_ci": [
+            -5.859375,
+            -4.231770833333333
+          ]
+        },
+        "physics_mixture16_minus_physics_stream16": {
+          "recall_points_ci": [
+            0.0,
+            0.0
+          ],
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "origins": 49135,
+      "ensemble_dispatch_fraction": 0.49333469013941184,
+      "mae_against_fixed64": {
+        "fixed16": 0.006743856240063906,
+        "adaptive": 0.0005450544413179159
+      },
+      "batch_component_seconds": {
+        "window_filter": 1.2256898999912664,
+        "central": 0.43753420000575716,
+        "direct16": 3.491744999977527,
+        "cheb16": 3.545123000018066,
+        "direct64": 12.765109900006792,
+        "adaptive_refine64": 6.195791100028146,
+        "mixture_direct16": 3.9448208000467275,
+        "stream_direct16": 3.5689402999778395
+      },
+      "elapsed_seconds": 47.84016029999475
+    },
+    "fold": {
+      "models": {
+        "central_gru": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.0003080047547077872,
+          "lead_quartiles": null
+        },
+        "cheb_stt_gru": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.00030193541823687696,
+          "lead_quartiles": null
+        },
+        "direct_gru": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.00030382800585144126,
+          "lead_quartiles": null
+        },
+        "direct_timing_gru": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 1,
+          "uncredited": 1,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.06510416666666667,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.0004531345208424554,
+          "lead_quartiles": null
+        },
+        "physics16": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.0003325144449869792,
+          "lead_quartiles": null
+        },
+        "physics64": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.00034043192863464355,
+          "lead_quartiles": null
+        },
+        "physics_adaptive": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.00034040212631225586,
+          "lead_quartiles": null
+        },
+        "physics_stream16": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.0004507700602213542,
+          "lead_quartiles": null
+        },
+        "physics_mixture16": {
+          "hits": 0,
+          "events": 0,
+          "alerts": 0,
+          "uncredited": 0,
+          "exposure_periods": 1536.0,
+          "recall": null,
+          "uncredited_per_100_periods": 0.0,
+          "availability": 1.0,
+          "median_lead": null,
+          "brier": 0.0004564921061197917,
+          "lead_quartiles": null
+        }
+      },
+      "settings": {
+        "fold_-0.0020": {
+          "models": {
+            "central_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "cheb_stt_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_timing_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics64": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_adaptive": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 229,
+          "timing_seconds": {
+            "window_filter": 0.1824189000108163,
+            "central": 0.061633299992536195,
+            "direct16": 0.4964315999968676,
+            "cheb16": 0.49452580000070157,
+            "direct64": 1.8333173999999417,
+            "mixture_direct16": 0.5741304999974091,
+            "stream_direct16": 0.5215091000063694,
+            "adaptive_refine64": 0.09298880000278587
+          }
+        },
+        "fold_-0.0005": {
+          "models": {
+            "central_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "cheb_stt_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_timing_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics64": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_adaptive": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 382,
+          "timing_seconds": {
+            "window_filter": 0.20478959999309154,
+            "central": 0.07104529999924125,
+            "direct16": 0.5818577000318328,
+            "cheb16": 0.6007990000143764,
+            "direct64": 2.0364530999868293,
+            "mixture_direct16": 0.6329850999900373,
+            "stream_direct16": 0.5999165999965044,
+            "adaptive_refine64": 0.14135309999255696
+          }
+        },
+        "fold_+0.0005": {
+          "models": {
+            "central_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "cheb_stt_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_timing_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 1,
+              "uncredited": 1,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.2604166666666667,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics64": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_adaptive": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 550,
+          "timing_seconds": {
+            "window_filter": 0.2031869999918854,
+            "central": 0.0748384000180522,
+            "direct16": 0.5707025000010617,
+            "cheb16": 0.5857979000065825,
+            "direct64": 2.1120763000144507,
+            "mixture_direct16": 0.6540348999988055,
+            "stream_direct16": 0.5377512999984901,
+            "adaptive_refine64": 0.22399529999529477
+          }
+        },
+        "fold_+0.0020": {
+          "models": {
+            "central_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "cheb_stt_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "direct_timing_gru": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics64": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_adaptive": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_stream16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            },
+            "physics_mixture16": {
+              "hits": 0,
+              "events": 0,
+              "alerts": 0,
+              "uncredited": 0,
+              "exposure_periods": 384.0,
+              "recall": null,
+              "uncredited_per_100_periods": 0.0,
+              "availability": 1.0,
+              "median_lead": null
+            }
+          },
+          "origins": 6144,
+          "escalated": 647,
+          "timing_seconds": {
+            "window_filter": 0.1755681000140612,
+            "central": 0.057347000009031035,
+            "direct16": 0.47163040000305045,
+            "cheb16": 0.477061199992022,
+            "direct64": 1.6856472000072245,
+            "adaptive_refine64": 0.1813856000007945,
+            "mixture_direct16": 0.5103417000209447,
+            "stream_direct16": 0.46138529999007005
+          }
+        }
+      },
+      "paired_intervals": {
+        "direct_gru_minus_cheb_stt_gru": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "direct_gru_minus_central_gru": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "direct_timing_gru_minus_direct_gru": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.1953125
+          ]
+        },
+        "direct_gru_minus_physics16": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "physics64_minus_physics16": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "physics_adaptive_minus_physics64": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "physics_stream16_minus_physics16": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "physics_mixture16_minus_physics_stream16": {
+          "recall_points_ci": null,
+          "alerts_per100_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "origins": 24576,
+      "ensemble_dispatch_fraction": 0.07356770833333333,
+      "mae_against_fixed64": {
+        "fixed16": 3.751118856598623e-05,
+        "adaptive": 1.9073486328125e-06
+      },
+      "batch_component_seconds": {
+        "window_filter": 0.7659636000098544,
+        "central": 0.2648640000188607,
+        "direct16": 2.1206222000328125,
+        "cheb16": 2.1581839000136824,
+        "direct64": 7.667494000008446,
+        "mixture_direct16": 2.3714922000071965,
+        "stream_direct16": 2.120562299991434,
+        "adaptive_refine64": 0.6397227999914321
+      },
+      "elapsed_seconds": 24.159677399999055
+    }
+  },
+  "truth_checks": {
+    "known": {
+      "test_0": {
+        "two_tolerance_state_max": 3.7463884213218e-06,
+        "coarse_core_disagreements": 0
+      },
+      "test_1": {
+        "two_tolerance_state_max": 7.495929201795093e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_2": {
+        "two_tolerance_state_max": 5.393162652023165e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_3": {
+        "two_tolerance_state_max": 2.910476993994715e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_4": {
+        "two_tolerance_state_max": 1.3106696872267065e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_5": {
+        "two_tolerance_state_max": 5.8017211518324174e-06,
+        "coarse_core_disagreements": 0
+      },
+      "test_6": {
+        "two_tolerance_state_max": 2.7198175406306646e-08,
+        "coarse_core_disagreements": 0
+      },
+      "test_7": {
+        "two_tolerance_state_max": 1.3497946541041195e-07,
+        "coarse_core_disagreements": 0
+      }
+    },
+    "damping_bias": {
+      "test_0": {
+        "two_tolerance_state_max": 3.7463884213218e-06,
+        "coarse_core_disagreements": 0
+      },
+      "test_1": {
+        "two_tolerance_state_max": 7.495929201795093e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_2": {
+        "two_tolerance_state_max": 5.393162652023165e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_3": {
+        "two_tolerance_state_max": 2.910476993994715e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_4": {
+        "two_tolerance_state_max": 1.3106696872267065e-07,
+        "coarse_core_disagreements": 0
+      },
+      "test_5": {
+        "two_tolerance_state_max": 5.8017211518324174e-06,
+        "coarse_core_disagreements": 0
+      },
+      "test_6": {
+        "two_tolerance_state_max": 2.7198175406306646e-08,
+        "coarse_core_disagreements": 0
+      },
+      "test_7": {
+        "two_tolerance_state_max": 1.3497946541041195e-07,
+        "coarse_core_disagreements": 0
+      }
+    },
+    "damping_drift": {
+      "test_0": {
+        "two_tolerance_state_max": 0.00012087462715512642,
+        "coarse_core_disagreements": 0
+      },
+      "test_1": {
+        "two_tolerance_state_max": 6.144619946191199e-08,
+        "coarse_core_disagreements": 0
+      },
+      "test_2": {
+        "two_tolerance_state_max": 4.585498135367683e-06,
+        "coarse_core_disagreements": 0
+      },
+      "test_3": {
+        "two_tolerance_state_max": 1.753452738562089e-08,
+        "coarse_core_disagreements": 0
+      },
+      "test_4": {
+        "two_tolerance_state_max": 7.169984267418883e-08,
+        "coarse_core_disagreements": 0
+      },
+      "test_5": {
+        "two_tolerance_state_max": 6.095947052697781e-08,
+        "coarse_core_disagreements": 0
+      },
+      "test_6": {
+        "two_tolerance_state_max": 2.6512256529054312e-08,
+        "coarse_core_disagreements": 0
+      },
+      "test_7": {
+        "two_tolerance_state_max": 9.454416860510406e-08,
+        "coarse_core_disagreements": 0
+      }
+    },
+    "fold": {
+      "fold_-0.0020": {
+        "two_tolerance_state_max": 8.635973880455339e-12,
+        "coarse_core_disagreements": 0
+      },
+      "fold_-0.0005": {
+        "two_tolerance_state_max": 6.869810276199928e-11,
+        "coarse_core_disagreements": 0
+      },
+      "fold_+0.0005": {
+        "two_tolerance_state_max": 9.554179669635232e-11,
+        "coarse_core_disagreements": 0
+      },
+      "fold_+0.0020": {
+        "two_tolerance_state_max": 1.1223022511330782e-11,
+        "coarse_core_disagreements": 0
+      }
+    }
+  }
+}

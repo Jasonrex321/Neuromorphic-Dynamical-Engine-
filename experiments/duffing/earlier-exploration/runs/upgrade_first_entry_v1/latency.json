@@ -1,0 +1,44 @@
+{
+  "scope": "Warm batch-one, prepared position window through state estimation, physics and model scores; no acquisition or I/O.",
+  "fold_or_mismatch": false,
+  "distinct_origins": 64,
+  "seed": 626091,
+  "adaptive_refine_count": 29,
+  "duration_milliseconds": {
+    "central_gru": {
+      "n": 128,
+      "p50": 5.768,
+      "p95": 6.706675000000001
+    },
+    "cheb_stt_gru": {
+      "n": 128,
+      "p50": 8.0965,
+      "p95": 9.451875
+    },
+    "direct_gru": {
+      "n": 128,
+      "p50": 8.1735,
+      "p95": 9.29232
+    },
+    "direct_timing_gru": {
+      "n": 128,
+      "p50": 8.10195,
+      "p95": 9.234214999999995
+    },
+    "physics16": {
+      "n": 128,
+      "p50": 5.29465,
+      "p95": 6.141575
+    },
+    "physics64": {
+      "n": 128,
+      "p50": 5.48515,
+      "p95": 6.221099999999999
+    },
+    "physics_adaptive": {
+      "n": 128,
+      "p50": 8.1598,
+      "p95": 10.147834999999999
+    }
+  }
+}

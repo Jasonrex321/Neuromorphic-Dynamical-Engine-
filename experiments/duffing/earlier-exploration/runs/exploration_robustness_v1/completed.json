@@ -1,0 +1,10 @@
+{
+  "result_sha256": "097ab0fdf49765fa40bac98d8d2d050c9d2bab1f44e66a25bce38ae9c6f2fd58",
+  "archive_sha256": {
+    "development_gap.npz": "a0c687f490017b2bdde365b3522fc50f398fbc1b14a43fb5ec4b9400ec5cd8fe",
+    "gap.npz": "592a2a5a0d976965b5646652b6e0c40e9dde0bf76513e2e19fb43b70b5c9ef05",
+    "irregular.npz": "3e3b99ae043fa3adebad8ee1c17354169f7ff8cf415481b891d8baef7172960f",
+    "noise20.npz": "6de11431736edfc3e09832fa5cc0ab58cb9acabfea5a9b660c5ceed4f24de034",
+    "ordinary.npz": "1fe9cfcf1215d22a450d2bfc37357ddf5f019a698f11a0a41b0bd133d9c80de7"
+  }
+}

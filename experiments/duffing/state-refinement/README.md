@@ -12,14 +12,12 @@ The main result is timely warning recall. The results also include state errors,
 
 ## Repeat the experiment
 
-1. Extract the Duffing Exploration Study archive. See [the summary](../README.md) for the archive.
-2. Install NumPy, SciPy, and PyTorch.
-3. Open the directory that contains this file.
-4. Replace `/path/to/exploration` with the extracted source directory.
-5. Run the command.
+1. Install NumPy, SciPy, and PyTorch.
+2. Open this directory in a shell that supports the command syntax below.
+3. Run the command.
 
 ```bash
-PYTHONPATH=/path/to/exploration python run_refinement.py /path/to/exploration rerun.json
+PYTHONPATH=../earlier-exploration python run_refinement.py ../earlier-exploration rerun.json
 ```
 
 The runner compares numerical gradients with finite differences. It also checks the warning rules and verifies that later observations cannot affect an earlier prediction.

@@ -1,38 +1,37 @@
-# Contributing
+# Contribute to the Duffing study
 
-## Research workflow
+## Make a change
 
-1. Select or create an issue with a specific question and deliverable. Avoid duplicating the four existing Phase 0 tasks.
-2. Create a branch such as `docs/qt-audit` or `research/biological-dynamics`.
-3. Make a small change with citations and explicit evidence status.
-4. Run `python scripts/check_docs.py`.
-5. Open a pull request that links the issue, summarizes the conclusion, and records validation and limitations.
+1. Select an issue with a specific research question.
+2. Create a branch for the change.
+3. Record the method and the result.
+4. Run the documentation and experiment checks.
+5. Open a pull request with the results and reproduction steps.
 
-Close a research issue only after its deliverable has been reviewed. Creating an outline or collecting citations does not complete the investigation. Preserve blockers until their reason is resolved and recorded.
+## Record an experiment
 
-## Evidence standards
+Record the oscillator equations, parameters, time step, and sensor noise. Record the random seeds and alert thresholds. A random seed gives a repeatable sequence of random values.
 
-- Separate **published finding**, **our inference**, **proposed experiment**, and **unresolved question**.
-- Verify equations and implementation claims against full text or official source code before treating them as established.
-- Cite a DOI, publisher page, or author repository. Prefer the published version when available and identify preprints.
-- Link important references to the shared Zotero library with the `Phase 0` tag. Check for duplicates before importing.
-- Distinguish a paper's demonstrated result from what we hope to transfer to our model.
-- Document search terms, date, scope, and screening depth for prior-art work. Do not equate absence in a search with proof of novelty.
+Use separate trajectories for training, calibration, and testing. Use the same test trajectories for each method in a direct comparison. Record timely warnings, warning lead, uncredited alerts, and computation time. Keep results from tests that give poor performance.
 
-## Model and experiment records
+Use the [experiment guide](experiments/duffing/README.md) for the current comparisons. Use [Terms and measurements](experiments/duffing/TERMS.md) for the names of the methods and measures.
 
-When implementation begins, record equations, units or normalization conventions, parameters, integrator/time step, initial conditions, random seeds, stimulus generation, and readout thresholds. Separate training, validation, and test trajectories. Overlapping windows must not cross data splits.
+## Write documentation
 
-For feature ablations, control feature dimension and fitting budget where practical. Keep negative results and numerical failure cases. Hypergraphs remain deferred unless the team explicitly revisits the scope.
+Use ASD-STE100 Simplified Technical English. Use the same term for the same item. Give the full term before its abbreviation. Use short sentences. Use one instruction per sentence in a procedure.
 
-## Files and data
+Give the source for a published result. Identify each result from this project. Give the assumptions and test conditions for each result.
 
-- Use the named root documents for Phase 0 deliverables and `docs/literature/` for citation resources.
-- Future code, configurations, tests, and notebooks should be added with actual implementations rather than empty placeholders.
-- Keep generated outputs, large datasets, credentials, local environments, and licensed PDFs out of commits.
-- Share data sources and reproduction instructions. Confirm dataset rights before adding data.
-- Keep UTF-8 text, descriptive filenames, and relative links within the repository.
+## Store experiment files
 
-## Checks
+Keep source code, test settings, and the evidence that supports the reported results. Put generated caches and local software environments outside the committed files. Keep credentials and restricted data outside the repository.
 
-The documentation check validates required setup files, local Markdown links, bibliography counts/identifiers, and the deferred status of hypergraph references. It does not validate scientific findings or execute a neural model.
+Use the [earlier literature guide](docs/literature/PHASE0_READING_GUIDE.md) for the source list from the original research plan.
+
+## Check a change
+
+1. Run `python scripts/check_docs.py` from the repository root.
+2. Run the check for the changed experiment.
+3. Record the command and the result in the pull request.
+
+The documentation check examines links and the earlier literature catalog. The experiment checks examine the saved data and warning results.

@@ -31,7 +31,7 @@
 ## Warning rules and results
 
 - **Data splits.** Training adjusts the model. Selection chooses the fitted model. Calibration chooses alert thresholds. The held-out test estimates performance on separate trajectories.
-- **Alert threshold.** The method starts an alert when the score reaches the threshold from below. A continuous sequence above the threshold is one alert.
+- **Alert threshold.** The method starts an alert when the score reaches the threshold from below. In the earlier tests, a continuous sequence above the threshold is one alert.
 - **Timely warning and lead.** A warning is timely if it starts 4 to 16 samples before the first opposite-well entry. Lead is the number of samples between the warning and entry. Each entry receives at most one credit.
 - **Eligible transition.** An eligible transition has a complete warning window inside the monitoring interval. A first timely alert for an entry near the boundary counts in total alerts. It receives neither detection credit nor an uncredited-alert penalty.
 - **Recall and uncredited-alert rate.** Recall is the fraction of eligible transitions with a timely warning. The uncredited-alert rate counts penalties per 100 drive periods. Penalties include alerts with no timely entry and duplicate warnings.
@@ -61,3 +61,17 @@ The result files keep the original field names so that existing analysis scripts
 | `rmse`, `state_rmse`, `first_entry_nll` | Root mean square error, root mean square error of the state, and negative log likelihood of the first-entry prediction. |
 | `recall_ci_pp` | Confidence interval for the recall difference in percentage points. A change from 40 percent to 45 percent is five percentage points. |
 | `timing_mae_ticks` | Mean absolute timing error in sample steps. It is the average magnitude of the timing errors. |
+
+## Alert rule experiments
+
+- **Differential evolution.** This search changes groups of numerical settings. It keeps settings that give better results.
+- **Genetic algorithm.** This search combines or changes candidate settings. It gives preference to candidates with better results.
+- **Selective Chebyshev.** The method uses a direct forecast first. It adds Chebyshev information when the score or distance meets a condition.
+- **Persistence.** The number of consecutive scores that must reach the start threshold before an alert starts.
+- **Start and stop thresholds.** A high threshold starts an alert. A lower threshold stops the alert. Two different thresholds give hysteresis.
+- **Nominal sensor noise.** The specified reference level of simulated measurement noise. The main test uses 10 percent of the clean position standard deviation. The high-noise test uses 25 percent.
+- **Noise adjustment.** The method estimates noise from current and earlier readings. It uses this estimate to adjust the warning score.
+- **Smoothing.** A calculation uses recent scores to decrease the effect of sudden changes in a single score.
+- **Numerical compilation.** A compiler converts a numerical procedure to machine instructions. Numba compiles the state estimator for the speed test.
+- **Checkpoint.** A file that stores the trained network weights. The network uses those weights to calculate scores.
+- **SHA-256 checksum.** The 256-bit result of the Secure Hash Algorithm. It can identify changes in a file.

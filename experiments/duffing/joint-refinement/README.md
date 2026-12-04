@@ -12,17 +12,15 @@ The tests cover moderate drift, stronger drift, and constant damping. The study 
 
 ## Repeat the experiment
 
-1. Extract the Duffing Exploration Study archive. See [the summary](../README.md) for the archive.
-2. Install NumPy, SciPy, and PyTorch.
-3. Install a C compiler that can build a Unix-style shared library.
-4. Open the directory that contains this file.
-5. Replace `/path/to/exploration` with the extracted source directory.
-6. Run the first command to repeat the joint experiment.
-7. Run the second command to repeat the Direct Physics 64 control.
+1. Install NumPy, SciPy, and PyTorch.
+2. Install a C compiler that can build a Unix shared library.
+3. Open this directory in a shell that supports the command syntax below.
+4. Run the first command to repeat the joint experiment.
+5. Run the second command to repeat the Direct Physics 64 control.
 
 ```bash
-PYTHONPATH=/path/to/exploration python run_joint.py rerun.json --cache ./fresh_cache
-PYTHONPATH=/path/to/exploration python physics_control.py physics64_rerun.json --cache ./fresh_cache
+PYTHONPATH=../earlier-exploration python run_joint.py rerun.json --cache ./fresh_cache
+PYTHONPATH=../earlier-exploration python physics_control.py physics64_rerun.json --cache ./fresh_cache
 ```
 
 The runner checks the numerical gradients and the warning rules. It compares the first group of reference trajectories at two error tolerances. The control reuses the moderate-drift cache from the first command.

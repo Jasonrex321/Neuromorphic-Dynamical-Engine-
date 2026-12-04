@@ -1,0 +1,49 @@
+{
+  "rows": [
+    {
+      "id": "flip_-0.0020",
+      "n": 64,
+      "seed": 626700,
+      "config": [
+        0.2,
+        0.26,
+        1.2811003397614888
+      ]
+    },
+    {
+      "id": "flip_-0.0005",
+      "n": 64,
+      "seed": 626701,
+      "config": [
+        0.2,
+        0.26,
+        1.282600339761489
+      ]
+    },
+    {
+      "id": "flip_+0.0005",
+      "n": 64,
+      "seed": 626702,
+      "config": [
+        0.2,
+        0.26,
+        1.2836003397614888
+      ]
+    },
+    {
+      "id": "flip_+0.0020",
+      "n": 64,
+      "seed": 626703,
+      "config": [
+        0.2,
+        0.26,
+        1.2851003397614889
+      ]
+    }
+  ],
+  "model_lock_sha256": "698a4f3ac59fb3bacdfd4484caf3d450693392cc76f9a953e1dd82cc88038ac8",
+  "discovery_sha256": "b5dcb17f68c60928bdcab441e484f01aff1b6963af2433e4aa373b722199eb08",
+  "source_sha256": "f9239a2247f8734898e7c956f89b8cba5f362359e57d4fd13ac73107a7033010",
+  "start_distribution": "Half local around the phase-zero periodic orbit and its sign/phase symmetry. Half broad.",
+  "scope": "Static known-parameter settings on both sides of one period doubling."
+}
