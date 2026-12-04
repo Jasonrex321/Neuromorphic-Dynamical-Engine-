@@ -6,6 +6,8 @@ I put the Julia solver, accepted training data, raw reference archive, and clean
 
 We completed the clean benchmark at drive amplitude 0.30. The tanh reservoir had 1.85% balanced switch error and the tunnelling-inspired reservoir had 8.88%. I included the proposed follow-up on actionable warnings from imperfect position readings in the handoff.
 
+See the [Duffing warning results and reproduction guide](experiments/duffing/README.md) for the current comparison. The guide explains the warning rules and how to repeat the experiments.
+
 ## Phase 0 background
 
 A research project investigating whether a quantum-tunnelling-inspired neural model, extended with leakage, adaptation, and recurrent excitation/inhibition, can describe bistable perceptual switching and support useful Koopman analysis.
