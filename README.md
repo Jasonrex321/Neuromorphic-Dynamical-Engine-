@@ -31,4 +31,5 @@ Differential evolution selected the settings for the tuned alert rule. The rule 
 | Code, saved results, and test commands | [Evolution study](experiments/duffing/evolution/README.md) |
 | Technical terms and result fields | [Terms and measurements](experiments/duffing/TERMS.md) |
 | Reference solver, reference data, and clean switch test | [Duffing team handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) |
+| Project sources and citation file | [Bibliography](docs/literature/BIBLIOGRAPHY.md) |
 | Open questions and earlier research | [Research roadmap](ROADMAP.md) |

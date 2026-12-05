@@ -10,4 +10,6 @@ Use the [original annotated guide](https://github.com/Jasonrex321/Neuromorphic-D
 | References for LaTeX | [BibTeX file](phase0_references.bib) |
 | References for citation software | [Research Information Systems file](phase0_papers.ris) |
 
+See the [project bibliography](BIBLIOGRAPHY.md) for the later work and the combined BibTeX file.
+
 See the [current study](../../experiments/duffing/README.md) for the Duffing experiment and its results.
