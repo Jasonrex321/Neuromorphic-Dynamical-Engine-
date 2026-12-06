@@ -28,6 +28,10 @@ Selective Chebyshev used the Chebyshev score at 4.25 percent of the available fo
 
 The high-noise test used the same trajectories. Both tuned rules gave 679 timely warnings and 7.29 uncredited alerts per 100 drive periods. See the [test results and paired intervals](evidence/confirmation_results.json).
 
+## Fairness test
+
+The [fairness test](fairness-test/README.md) tuned the alert rule for both the single-forecast network and Direct Physics 64. It scored both on 720 new trajectories.
+
 ## Results from the noise follow-up
 
 The follow-up used 288 trajectories at eight oscillator settings. The two noise levels used the same trajectories.

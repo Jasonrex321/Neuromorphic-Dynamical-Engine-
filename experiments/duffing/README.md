@@ -40,6 +40,8 @@ The [evolution study](evolution/README.md) uses different test trajectories. It 
 
 On the second nominal-noise test, the tuned alert rule gave 746 timely warnings for 768 eligible switches. The same alert rule with a single physics forecast gave 744 timely warnings. Both rules gave 679 timely warnings at the higher noise level on these trajectories.
 
+The [fairness test](evolution/fairness-test/README.md) tuned the alert rule for both the gated recurrent unit and Direct Physics 64 and scored them on new trajectories. The tuned rules gave 1,406 and 1,397 timely warnings for 1,466 eligible switches. The recall difference was +0.61 percentage points (95 percent interval -0.40 to +1.63). The gated recurrent unit gave 2.19 uncredited alerts per 100 drive periods, against 2.88.
+
 On a subsequent high-noise test, a smoothed score decreased the rate of uncredited alerts from 7.07 to 2.99 per 100 drive periods. Timely warnings decreased from 484 to 450 for 571 eligible switches.
 
 ## Reproduce a test

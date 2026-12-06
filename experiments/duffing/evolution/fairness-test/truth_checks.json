@@ -1,0 +1,38 @@
+{
+  "fair_0": {
+    "two_tolerance_state_max": 1.1749444953301769e-05,
+    "coarse_core_disagreements": 0
+  },
+  "fair_1": {
+    "two_tolerance_state_max": 5.154446735530782e-06,
+    "coarse_core_disagreements": 0
+  },
+  "fair_2": {
+    "two_tolerance_state_max": 5.852169854270173e-08,
+    "coarse_core_disagreements": 0
+  },
+  "fair_3": {
+    "two_tolerance_state_max": 6.67047347162851e-08,
+    "coarse_core_disagreements": 0
+  },
+  "fair_4": {
+    "two_tolerance_state_max": 1.7933431818301093e-06,
+    "coarse_core_disagreements": 0
+  },
+  "fair_5": {
+    "two_tolerance_state_max": 3.064238581901302e-07,
+    "coarse_core_disagreements": 0
+  },
+  "fair_6": {
+    "two_tolerance_state_max": 2.545167208101162e-07,
+    "coarse_core_disagreements": 0
+  },
+  "fair_7": {
+    "two_tolerance_state_max": 1.7724114997896834e-06,
+    "coarse_core_disagreements": 0
+  },
+  "fair_8": {
+    "two_tolerance_state_max": 5.007165169157446e-07,
+    "coarse_core_disagreements": 0
+  }
+}
