@@ -169,7 +169,8 @@ def run_cells(pool, log, cells):
         results[name][seed] = (p, info)
         stage, cfg, spec, seeds, _, ensembles = todo[name]
         if len(results[name]) == len(seeds):
-            parts = [results.pop(name)[s] for s in seeds]
+            done = results.pop(name)
+            parts = [done[s] for s in seeds]
             row = score_cell(stage, cfg, spec, seeds, [a for a, _ in parts], [b for _, b in parts], ensembles)
             log.add(row)
             print(f"  {stage} {round(row['objective'], 4)} spec={spec} cfg={short(row['cfg'])} "

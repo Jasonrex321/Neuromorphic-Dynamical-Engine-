@@ -16,3 +16,4 @@ generation 4: 0 new trials in 0s, best this batch 0.9421, best so far 0.9497, 30
 generation 5: 0 new trials in 0s, best this batch 0.9429, best so far 0.9497, 309 screened
 generation 6: 0 new trials in 0s, best this batch 0.9497, best so far 0.9497, 309 screened
 generation 7: 43 new trials in 164s, best this batch 0.9426, best so far 0.9497, 352 screened
+generation 8: 44 new trials in 224s, best this batch 0.9460, best so far 0.9497, 396 screened
