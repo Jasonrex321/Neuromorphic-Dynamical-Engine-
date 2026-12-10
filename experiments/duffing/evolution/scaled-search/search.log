@@ -45,3 +45,11 @@ generation 33: 44 new trials in 112s, best this batch 0.9481, best so far 0.9531
 generation 34: 44 new trials in 120s, best this batch 0.9463, best so far 0.9531, 1540 screened
 generation 35: 44 new trials in 110s, best this batch 0.9497, best so far 0.9531, 1584 screened
 stage 1 done: 1584 trials, 3880s
+promoted 0.9319 [0.9218, 0.9367, 0.9377, 0.942] {'width': 42, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.140419, 'log_lr': -2.53906, 'log_wd': -3.807455, 'log_positive_weight': 0.080879}
+promoted 0.9344 [0.9153, 0.931, 0.9223, 0.9339] {'width': 46, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.065754, 'log_lr': -2.596475, 'log_wd': -4.21917, 'log_positive_weight': 0.02111}
+promoted 0.942 [0.9194, 0.9315, 0.9312, 0.9473] {'width': 53, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.009533, 'log_lr': -2.508331, 'log_wd': -3.698358, 'log_positive_weight': -0.093296}
+promoted 0.9306 [0.9292, 0.9353, 0.9286, 0.9354] {'width': 60, 'history': 13, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.078034, 'log_lr': -2.564491, 'log_wd': -3.754731, 'log_positive_weight': -0.058019}
+promoted 0.9439 [0.9366, 0.9412, 0.9358, 0.9354] {'width': 32, 'history': 8, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.051989, 'log_lr': -2.527064, 'log_wd': -3.890989, 'log_positive_weight': 0.011068}
+promoted 0.9413 [0.9281, 0.9392, 0.9388, 0.932] {'width': 50, 'history': 12, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.108441, 'log_lr': -2.394202, 'log_wd': -3.890989, 'log_positive_weight': 0.039783}
+promoted 0.9438 [0.9498, 0.9419, 0.9412, 0.9446] {'width': 37, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.075355, 'log_lr': -2.237654, 'log_wd': -3.535193, 'log_positive_weight': -0.037031}
+promoted 0.9463 [0.9405, 0.9444, 0.9463, 0.9406] {'width': 57, 'history': 9, 'features': 'direct', 'head': 3, 'augmentation': False, 'layers': 1, 'batch': 64, 'dropout': 0.102094, 'log_lr': -2.30639, 'log_wd': -4.175981, 'log_positive_weight': -0.085487}
