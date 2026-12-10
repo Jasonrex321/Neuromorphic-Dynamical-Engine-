@@ -362,3 +362,15 @@ arch generation 10: best 0.9194
   arch_final 0.919 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 63, 'history': 12, 'features': 'direct', 'head': 3, 'layers': 2} [654s]
   arch_final 0.92 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 71, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 2} [723s]
 stage rerank
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9221
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9224
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 22}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9231
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9249
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 22}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9246
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 22}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9251
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 44}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9237
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 44}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9257
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 44}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9257
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 88}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9278
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 88}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9272
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 11}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9251
