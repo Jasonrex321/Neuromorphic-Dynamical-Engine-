@@ -161,3 +161,17 @@ arch generation 1: best 0.9165
 arch generation 2: best 0.9191
   arch 0.909 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 27, 'history': 11, 'features': 'cheb', 'head': 17, 'layers': 1} [43s]
   arch 0.9143 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 18, 'history': 14, 'features': 'direct', 'head': 3, 'layers': 2} [65s]
+  arch 0.9056 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 119, 'history': 7, 'features': 'direct', 'head': 17, 'layers': 2} [99s]
+  arch 0.9153 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 52, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 2} [108s]
+  arch 0.8955 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 103, 'history': 8, 'features': 'spf', 'head': 3, 'layers': 2} [118s]
+  arch 0.8984 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 109, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 2} [136s]
+arch generation 3: best 0.9157
+  arch 0.9122 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 118, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 1} [64s]
+  arch 0.9082 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 63, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 2} [77s]
+  arch 0.9081 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 109, 'history': 7, 'features': 'direct', 'head': 17, 'layers': 2} [90s]
+  arch 0.907 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 81, 'history': 12, 'features': 'direct', 'head': 3, 'layers': 2} [102s]
+  arch 0.9115 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 50, 'history': 8, 'features': 'direct', 'head': 3, 'layers': 1} [114s]
+  arch 0.9104 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 109, 'history': 7, 'features': 'cheb', 'head': 3, 'layers': 1} [126s]
+  arch 0.9133 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 38, 'history': 13, 'features': 'cheb', 'head': 17, 'layers': 1} [139s]
+  arch 0.912 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 88, 'history': 12, 'features': 'direct', 'head': 3, 'layers': 2} [171s]
+  arch 0.913 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 38, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [192s]
