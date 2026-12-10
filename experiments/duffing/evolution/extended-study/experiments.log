@@ -56,3 +56,7 @@ stage data
   data 0.9025 spec={'pool': 'in', 'settings': 88, 'per': 16, 'high': 0.0} cfg={'width': 32, 'history': 16, 'features': 'spf', 'head': 3, 'layers': 1} [1075s]
   data 0.9086 spec={'pool': 'in', 'settings': 88, 'per': 32, 'high': 0.0} cfg={'width': 32, 'history': 16, 'features': 'spf', 'head': 3, 'layers': 1} [1112s]
 stage noise
+  noise 0.9162 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.25} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [73s]
+  noise 0.9166 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [113s]
+  noise 0.9166 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 1.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [151s]
+stage range
