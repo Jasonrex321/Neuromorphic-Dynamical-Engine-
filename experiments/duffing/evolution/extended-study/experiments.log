@@ -374,3 +374,28 @@ stage rerank
   rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 88}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9278
   rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 88}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9272
   rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 11}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9251
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 11}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9162
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 11}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9165
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 22}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9163
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 22}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9162
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 88}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9271
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 22}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9188
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 44}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9160
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 44}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9216
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 44}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9159
+  rerank data:{"high": 0.0, "per": 8, "pool": "in", "settings": 88}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9175
+  rerank data:{"high": 0.0, "per": 16, "pool": "in", "settings": 88}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9193
+  rerank data:{"high": 0.0, "per": 32, "pool": "in", "settings": 88}:{"features": "spf", "head": 3, "history": 16, "layers": 1, "width": 32}: 0.9185
+  rerank noise:{"high": 0.25, "per": 32, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9230
+  rerank noise:{"high": 0.5, "per": 32, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9273
+  rerank noise:{"high": 1.0, "per": 32, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9239
+  rerank range:{"high": 0.5, "per": 32, "pool": "in", "settings": 44}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9230
+  rerank range:{"high": 0.5, "per": 32, "pool": "wide", "settings": 44}:{"features": "direct", "head": 3, "history": 13, "layers": 1, "width": 37}: 0.9227
+  rerank arch_final:{"high": 0.5, "per": 32, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 11, "layers": 1, "width": 62}: 0.9260
+  rerank arch_final:{"high": 0.5, "per": 32, "pool": "in", "settings": 11}:{"features": "cheb", "head": 3, "history": 13, "layers": 2, "width": 115}: 0.9232
+  rerank arch_final:{"high": 0.5, "per": 32, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 12, "layers": 2, "width": 107}: 0.9223
+  rerank arch_final:{"high": 0.5, "per": 32, "pool": "in", "settings": 11}:{"features": "cheb", "head": 3, "history": 12, "layers": 1, "width": 89}: 0.9221
+  rerank arch_final:{"high": 0.5, "per": 32, "pool": "in", "settings": 11}:{"features": "direct", "head": 3, "history": 12, "layers": 2, "width": 63}: 0.9259
+  rerank arch_final:{"high": 0.5, "per": 32, "pool": "in", "settings": 11}:{"features": "cheb", "head": 3, "history": 12, "layers": 2, "width": 71}: 0.9208
+  rerank winner data {'pool': 'in', 'settings': 88, 'per': 8, 'high': 0.0} {'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1}; the earlier grid picked arch_final {'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} {'width': 107, 'history': 12, 'features': 'direct', 'head': 3, 'layers': 2}
+stage ensemble
