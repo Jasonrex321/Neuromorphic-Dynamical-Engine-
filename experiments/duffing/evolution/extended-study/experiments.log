@@ -410,3 +410,10 @@ stage physics
   physics  16 est10: 0.9151 select 1401/1453 alerts 2.32 high 0.851 5.38
   physics  64 est10: 0.9152 select 1400/1453 alerts 2.37 high 0.851 5.43
   physics 256 est10: 0.9150 select 1406/1453 alerts 3.04 high 0.851 4.93
+  physics  16 est17: 0.9192 select 1398/1453 alerts 3.19 high 0.869 6.58
+  physics  64 est17: 0.9147 select 1401/1453 alerts 3.17 high 0.860 5.06
+  physics 256 est17: 0.9163 select 1403/1453 alerts 3.26 high 0.861 4.95
+  physics  16 est25: 0.9113 select 1389/1453 alerts 3.10 high 0.864 5.53
+  physics  64 est25: 0.9146 select 1391/1453 alerts 3.52 high 0.869 6.10
+  physics 256 est25: 0.9154 select 1397/1453 alerts 3.49 high 0.867 5.36
+stage alerts
