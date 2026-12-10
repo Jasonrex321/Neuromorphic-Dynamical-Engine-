@@ -401,3 +401,12 @@ stage rerank
 stage ensemble
   ensemble 0.9149 spec={'pool': 'in', 'settings': 88, 'per': 8, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [198s]
 stage ensemble size
+  rerank ensemble_1: 0.9248
+  rerank ensemble_2: 0.9272
+  rerank ensemble_4: 0.9267
+  rerank ensemble_8: 0.9268
+  ensemble size 2: {1: 0.9247545316899392, 2: 0.9272410450883525, 4: 0.9267426348344855, 8: 0.9267805584429433}
+stage physics
+  physics  16 est10: 0.9151 select 1401/1453 alerts 2.32 high 0.851 5.38
+  physics  64 est10: 0.9152 select 1400/1453 alerts 2.37 high 0.851 5.43
+  physics 256 est10: 0.9150 select 1406/1453 alerts 3.04 high 0.851 4.93
