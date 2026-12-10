@@ -115,6 +115,7 @@ def worker_init():
 def fit_job(args):
     """Train one seed and return its development probabilities."""
     cfg, spec, seed, epochs, name = args
+    cfg = replace(cfg, augmentation=False)
     train = training_record(POOLS, spec)
     model, info = S.fit(cfg, {"train": train, "select": DEV["select"]}, seed, epochs)
     p = {k: S.probability(model, rec) for k, rec in DEV.items()}
@@ -191,7 +192,9 @@ def scaled_configs():
     promoted = sorted((r for r in rows if r["stage"] == "promote"), key=lambda r: r["objective"], reverse=True)
     if not promoted:
         raise SystemExit("the scaled search has not finished its promotion stage")
-    return {"scaled_best": S.Config(**promoted[0]["cfg"]), "default": S.Config(features="spf")}
+    # augmentation in search.py meant a separate high-noise set; here the noise stage sets that mix explicitly
+    return {"scaled_best": replace(S.Config(**promoted[0]["cfg"]), augmentation=False),
+            "default": S.Config(features="spf")}
 
 
 def stage_data(pool, log):

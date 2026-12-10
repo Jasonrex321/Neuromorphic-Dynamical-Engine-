@@ -1,1 +1,32 @@
 stage data
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/home/user/Neuromorphic-Dynamical-Engine-/experiments/duffing/evolution/extended-study/experiments.py", line 119, in fit_job
+    model, info = S.fit(cfg, {"train": train, "select": DEV["select"]}, seed, epochs)
+                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Neuromorphic-Dynamical-Engine-/experiments/duffing/evolution/scaled-search/search.py", line 106, in fit
+    xa, ea = inputs(data["train_shift"], cfg.features)
+                    ~~~~^^^^^^^^^^^^^^^
+KeyError: 'train_shift'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Neuromorphic-Dynamical-Engine-/experiments/duffing/evolution/extended-study/experiments.py", line 356, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/Neuromorphic-Dynamical-Engine-/experiments/duffing/evolution/extended-study/experiments.py", line 285, in main
+    best = stage_data(pool, log)
+  File "/home/user/Neuromorphic-Dynamical-Engine-/experiments/duffing/evolution/extended-study/experiments.py", line 201, in stage_data
+    rows = run_cells(pool, log, jobs)
+  File "/home/user/Neuromorphic-Dynamical-Engine-/experiments/duffing/evolution/extended-study/experiments.py", line 168, in run_cells
+    for name, seed, p, info in pool.imap_unordered(fit_job, jobs):
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 873, in next
+    raise value
+KeyError: 'train_shift'
