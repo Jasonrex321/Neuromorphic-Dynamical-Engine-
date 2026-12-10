@@ -417,3 +417,4 @@ stage physics
   physics  64 est25: 0.9146 select 1391/1453 alerts 3.52 high 0.869 6.10
   physics 256 est25: 0.9154 select 1397/1453 alerts 3.49 high 0.867 5.36
 stage alerts
+  alerts gru cap 5: 8594 rules, chosen 0.9275 (nudged q25 0.9180; wins 0/50 resamples) select 1417/1453 alerts 1.93 lead 10.0 [509s]
