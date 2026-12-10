@@ -39,7 +39,7 @@ The discussions also used preprints of entries in that catalog. Use the same cit
 - Stephen Joe and Frances Y. Kuo (2008). *Constructing Sobol Sequences with Better Two-Dimensional Projections*. Direction numbers used by the SciPy Sobol generator. [Source](https://doi.org/10.1137/070709359)
 - SciPy developers. *Sobol*. Software reference for Sobol sampling and its balance properties. [Source](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.qmc.Sobol.html)
 - Lloyd N. Trefethen (2019). *Approximation Theory and Approximation Practice, Extended Edition*. Background on Chebyshev polynomials and choices of sample points. [Source](https://doi.org/10.1137/1.9781611975949)
-- Laurent Demanet and Lexing Ying (2010). *On Chebyshev interpolation of analytic functions*. Background on interpolation. The branch fits a local polynomial of degree two to physics forecasts. [Source](https://math.mit.edu/icg/papers/cheb-interp.pdf)
+- Laurent Demanet and Lexing Ying (2010). *On Chebyshev interpolation of analytic functions*. Background on interpolation. The study fits a local polynomial of degree two to physics forecasts. [Source](https://math.mit.edu/icg/papers/cheb-interp.pdf)
 - Ryan S. Park and Daniel J. Scheeres (2006). *Nonlinear Mapping of Gaussian Statistics: Theory and Applications to Spacecraft Trajectory Design*. Background on state transition matrices and tensors. These give derivatives of a forecast with respect to its starting state. The Chebyshev fit estimates the local forecast map from propagated samples. [Source](https://doi.org/10.2514/1.20177)
 
 ## Neural network, search, and evaluation
@@ -49,8 +49,8 @@ The discussions also used preprints of entries in that catalog. Use the same cit
 - Diederik P. Kingma and Jimmy Ba (2014). *Adam: A Method for Stochastic Optimization*. Adam updates the neural network weights during training. [Source](https://arxiv.org/abs/1412.6980)
 - Ilya Loshchilov and Frank Hutter (2019). *Decoupled Weight Decay Regularization*. Background for training runs that use AdamW. [Source](https://arxiv.org/abs/1711.05101)
 - Rainer Storn and Kenneth Price (1997). *Differential Evolution – A Simple and Efficient Heuristic for Global Optimization over Continuous Spaces*. Differential evolution searches over model settings, parameters, and alert rules. The selective alert search uses fixed network weights. [Source](https://doi.org/10.1023/A:1008202821328)
-- Takaya Saito and Marc Rehmsmeier (2015). *The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets*. Background on rare-event evaluation from the warning-design discussion. Use the branch scoring rules for warning lead and alert counts. [Source](https://doi.org/10.1371/journal.pone.0118432)
-- Marten Scheffer and colleagues (2009). *Early-warning signals for critical transitions*. Related research on warning signals. The branch measures forced switches on a fixed forecast horizon. [Source](https://doi.org/10.1038/nature08227)
+- Takaya Saito and Marc Rehmsmeier (2015). *The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets*. Background on rare-event evaluation from the warning-design discussion. Use the study scoring rules for warning lead and alert counts. [Source](https://doi.org/10.1371/journal.pone.0118432)
+- Marten Scheffer and colleagues (2009). *Early-warning signals for critical transitions*. Related research on warning signals. The study measures forced switches on a fixed forecast horizon. [Source](https://doi.org/10.1038/nature08227)
 
 ## Earlier experiments and related methods
 
@@ -63,7 +63,7 @@ The discussions also used preprints of entries in that catalog. Use the same cit
 
 ## Documentation and figures
 
-- AeroSpace and Defence Industries Association of Europe. *ASD-STE100 Simplified Technical English*. Writing standard for branch documentation. [Source](https://www.asd-ste100.org/)
+- AeroSpace and Defence Industries Association of Europe. *ASD-STE100 Simplified Technical English*. Writing standard for the project documentation. [Source](https://www.asd-ste100.org/)
 - Chartosaur. *Chartosaur. Data Visualization and Storytelling*. General source from the forecast visualizer discussion. [Source](https://www.chartosaur.com/)
 
 ## Forecast alternatives from the project discussions

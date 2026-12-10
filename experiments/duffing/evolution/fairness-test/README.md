@@ -39,6 +39,11 @@ At matched alert rates of 2, 2.5 and 3 per 100 drive periods, the GRU gave 1,400
 
 The Chebyshev score was used at 4.20 percent of the available forecast origins.
 
+## Independent checks
+
+- A new run on 10 December 2026 generated the trajectories again. It gave the same counts, paired intervals, and matched-rate values. That run used PyTorch 2.14.0, SciPy 1.16.3, and Numba 0.62.1.
+- Wolfram Mathematica solved the nine cases in `mathematica_cases.wl`. All switch samples matched. See `check_switches.wl`.
+
 ## Files
 
 | File | Contents |
@@ -48,6 +53,7 @@ The Chebyshev score was used at 4.20 percent of the available forecast origins.
 | `scores.npz` | Scores, switch indicators and per-trajectory counts |
 | `truth_checks.json` | For each setting, the maximum state difference between a coarse and a fine solver tolerance, and the number of well classifications that differed between them (none) |
 | `mathematica_cases.wl` | One trajectory per setting, for independent checks of the switch times |
+| `check_switches.wl` | Mathematica script that solves these cases and compares the switch samples |
 
 ## Rerun
 

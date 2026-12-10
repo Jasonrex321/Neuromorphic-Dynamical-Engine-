@@ -13,4 +13,6 @@ The [runs directory](runs/) contains the test settings and results. The array fi
 3. Run `python -B exploration_study/verify_exploration.py runs/exploration_v1`.
 4. Run `python -B exploration_study/verify_followups.py runs`.
 
+The saved records use Windows path separators. Thus the commands in steps 3 and 4 run on Windows, but fail on Linux and macOS with a missing file error.
+
 See the [experiment guide](../README.md) for the later tests. See [Terms and measurements](../TERMS.md) for the warning rules.

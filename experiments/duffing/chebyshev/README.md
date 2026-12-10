@@ -6,6 +6,17 @@ One method solves the equations for each of 16 sampled states. The other method 
 
 The test uses the moderate and stronger damping drift trajectories from the joint refinement study. It uses separate calibration trajectories. The results give warning scores at three alert limits.
 
+## Results
+
+These results use the calibration limit of four uncredited alerts per 100 drive periods.
+
+| Method | Timely warnings, moderate drift | Alerts per 100 periods, moderate drift | Timely warnings, stronger drift | Alerts per 100 periods, stronger drift |
+| --- | ---: | ---: | ---: | ---: |
+| Network with Chebyshev forecasts | 719 / 798 | 3.68 | 724 / 830 | 4.07 |
+| Network with 16 direct forecasts | 716 / 798 | 3.61 | 735 / 830 | 4.49 |
+
+Neither method was better at both drift levels. The Chebyshev forecasts gave no clear gain over the direct forecasts.
+
 ## Reproduce the test
 
 1. Install NumPy, SciPy, PyTorch, and Numba.

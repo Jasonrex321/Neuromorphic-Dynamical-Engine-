@@ -8,6 +8,18 @@ Both methods use three weighted damping samples to make forecasts. The first-ent
 
 The study uses three paired training seeds and 384 test trajectories per condition. It tests moderate drift, stronger drift, and constant damping. The conditions use the same random values for starting state and measurement noise. They use separate calibration sets.
 
+## Results
+
+These results use the calibration limit of four uncredited alerts per 100 drive periods.
+
+| Condition | Eligible switches | Network without correction | Network with correction | Direct Physics 64 |
+| --- | ---: | ---: | ---: | ---: |
+| Moderate damping drift | 798 | 342 | 423 | 635 |
+| Stronger damping drift | 830 | 370 | 414 | 585 |
+| Constant damping | 841 | 367 | 443 | not tested here |
+
+The correction during training increased timely warnings. Both networks gave far fewer timely warnings than Direct Physics 64 at both drift levels. The result for stronger drift comes from the [Chebyshev comparison](../chebyshev/results.json), which uses the same trajectories.
+
 ## Reproduce the test
 
 1. Install NumPy, SciPy, and PyTorch.

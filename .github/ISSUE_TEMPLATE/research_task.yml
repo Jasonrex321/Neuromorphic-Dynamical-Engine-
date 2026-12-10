@@ -14,7 +14,7 @@ body:
     id: scope
     attributes:
       label: Scope and exclusions
-      description: Keep the task small; hypergraphs remain deferred from the active experiment.
+      description: Keep the task small. State the oscillator settings, the sensor noise, and the alert limit.
     validations:
       required: true
   - type: textarea

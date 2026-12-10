@@ -10,6 +10,29 @@
 - **Trajectory.** The sequence of positions and velocities over time.
 - **Sample and forecast origin.** A sample is one position reading. The forecast origin is the sample at which a forecast starts. The main tests use 16 samples per drive period.
 
+## Units
+
+The study solves the equations without units. A physical oscillator of this type obeys this equation.
+
+```text
+m X'' + c X' - k1 X + k3 X^3 = F cos(W T + phi)
+```
+
+`X` is displacement in metres and `T` is time in seconds. The mass `m` is in kg. The damping constant `c` is in kg/s. The stiffness `k1` is in N/m and `k3` is in N/m^3. The force amplitude `F` is in N, and the drive angular frequency `W` is in rad/s.
+
+Use the length `L = sqrt(k1/k3)` in metres and the natural rate `w0 = sqrt(k1/m)` in 1/s.
+
+| Model quantity | Definition | Units check |
+| --- | --- | --- |
+| `x` | `X / L` | m / m |
+| `t` | `w0 T` | (1/s) s |
+| `v` | `X' / (L w0)` | (m/s) / (m/s) |
+| `gamma` | `c / sqrt(m k1)` | (kg/s) / (kg/s) |
+| `A` | `F sqrt(k3) / k1^(3/2)` | N / N |
+| `omega` | `W / w0` | (1/s) / (1/s) |
+
+The wells are at `X = -L` and `X = +L`. The switch thresholds are `X = -0.4 L` and `X = +0.4 L`. A drive period is `2 pi / (omega w0)` seconds. One sample is 1/16 of a drive period.
+
 ## State estimate and forecast
 
 - **State.** The displacement and velocity at a given time. Some tests also include a damping estimate.
@@ -50,7 +73,7 @@
 - **Eligible switch.** A switch with a complete warning window in the monitoring interval. Each eligible switch can receive one credit. A first timely alert for an entry near the boundary counts as an alert start but gives no credit or penalty.
 - **Recall.** The fraction of eligible switches that have a timely warning.
 - **Uncredited-alert rate.** The number of alert penalties per 100 monitored drive periods. Late alerts, early alerts, and duplicate alerts can give penalties.
-- **Calibration limit and test sweep.** The calibration limit sets the maximum alert rate for threshold selection. A test sweep compares a range of thresholds on test data. Its results describe those test trajectories.
+- **Calibration limit and test sweep.** The calibration limit sets the maximum alert rate for threshold selection. The later tests used four uncredited alerts per 100 drive periods on calibration data. Their report limit for test data was five. A test sweep compares a range of thresholds on test data. Its results describe those test trajectories.
 - **Nominal and high sensor noise.** In the later tests, the noise standard deviation equals 10 percent or 25 percent of the reference position scale, respectively.
 - **Smoothing and noise adjustment.** Smoothing uses earlier scores and the current score to decrease sudden changes. A noise adjustment uses an estimate of sensor noise to change the score.
 - **Median and percentiles.** The median is the middle value in ordered data. A percentile gives a value at a specified position in ordered data.

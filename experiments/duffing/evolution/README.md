@@ -12,6 +12,10 @@ The rule uses the single-forecast score at each available sample. It adds the Ch
 
 The selected rule starts an alert after three consecutive scores reach the start threshold. A lower threshold stops the alert. See the [selected settings](evidence/frozen_selection.json) for the numerical values.
 
+## Main result
+
+The [fairness test](#fairness-test) is the direct comparison of the network and Direct Physics 64. The other tests are development tests.
+
 ## Results from the second nominal-noise test
 
 This test used 360 trajectories at nine oscillator settings. Each method used the same 768 eligible switches.
@@ -20,17 +24,27 @@ This test used 360 trajectories at nine oscillator settings. Each method used th
 | --- | ---: | ---: | ---: |
 | Original network with Chebyshev forecasts | 702 | 2.99 | 12 |
 | Original network with a single physics forecast | 711 | 2.81 | 12 |
-| Direct Physics 64 | 614 | 2.01 | 15 |
+| Direct Physics 64, single threshold | 614 | 2.01 | 15 |
+| Original network with Chebyshev forecasts and only a tuned alert rule | 743 | 2.15 | 12 |
 | Tuned rule with selective Chebyshev forecasts | 746 | 2.57 | 12 |
 | Same rule with a single physics forecast | 744 | 2.78 | 12 |
 
+Direct Physics 64 did not have a tuned alert rule in this test. Do not use the difference between 746 and 614 to rank the methods. The original network with only a tuned alert rule gave nearly the same number of timely warnings as the selective rule, with fewer uncredited alerts. Thus the gain over 702 came mainly from the alert rule.
+
 Selective Chebyshev used the Chebyshev score at 4.25 percent of the available forecast origins. The paired 95 percent interval for the increase in timely warning recall was 0.00 to 0.65 percentage points.
 
-The high-noise test used the same trajectories. Both tuned rules gave 679 timely warnings and 7.29 uncredited alerts per 100 drive periods. See the [test results and paired intervals](evidence/confirmation_results.json).
+The high-noise test used the same trajectories. Both tuned rules gave 679 timely warnings and 7.29 uncredited alerts per 100 drive periods. This rate is above the limit of five. Only two of the nine settings met the limit. See the [test results and paired intervals](evidence/confirmation_results.json).
 
 ## Fairness test
 
-The [fairness test](fairness-test/README.md) tuned the alert rule for both the single-forecast network and Direct Physics 64. It scored both on 720 new trajectories.
+The [fairness test](fairness-test/README.md) tuned the alert rule for both the single-forecast network and Direct Physics 64. It scored both on 720 new trajectories with 1,466 eligible switches.
+
+| Method with tuned alert rule | Timely warnings | Uncredited alerts per 100 drive periods | Median lead in samples |
+| --- | ---: | ---: | ---: |
+| Single-forecast network | 1,406 | 2.19 | 12 |
+| Direct Physics 64 | 1,397 | 2.88 | 14 |
+
+The recall difference was +0.61 percentage points (95 percent interval -0.40 to +1.63). The test showed no clear difference in recall. The network gave fewer uncredited alerts.
 
 ## Results from the noise follow-up
 
@@ -43,19 +57,28 @@ The follow-up used 288 trajectories at eight oscillator settings. The two noise 
 | High | Selective Chebyshev | 484 | 7.07 | 12 |
 | High | Single physics forecast with a smoothed score | 450 | 2.99 | 10 |
 
-The single-forecast rule met the limit of five uncredited alerts per 100 drive periods at all eight high-noise settings. The selective rule met this limit at one setting. In a separate test, the state estimator used the known sensor noise. The high-noise result was 481 timely warnings and 7.25 uncredited alerts per 100 drive periods.
+The table shows a different second rule at each noise level. The smoothed single-forecast rule has a cost at nominal noise: it gave 489 timely warnings and 0.61 uncredited alerts per 100 drive periods.
+
+The smoothed single-forecast rule met the limit of five uncredited alerts per 100 drive periods at all eight high-noise settings. The selective rule met this limit at one setting. In a separate test, the state estimator used the known sensor noise. The high-noise result was 481 timely warnings and 7.25 uncredited alerts per 100 drive periods.
 
 See the [alert results](evidence/alert_refinement.json) and the [state estimator results](evidence/sensor_covariance.json).
 
 ## Network training and physics parameters
 
-The study used 76 network training trials and 288 alert rule trials. It also tested random search, pruning, and eight-bit arithmetic. Pruning removes selected units from a trained network.
+The study used 76 network training trials and 288 alert rule trials. It also tested random search, pruning, and eight-bit arithmetic. Pruning removes selected units from a trained network. The searches did not give a clear gain over the original network.
 
-On the first nominal-noise test, the differential evolution training finalist gave 552 timely warnings for 591 eligible switches. The genetic algorithm finalist gave 512. The original Chebyshev network gave 556. See the [warning results](evidence/warning_results.json).
+On the first nominal-noise test, the differential evolution training finalist gave 552 timely warnings for 591 eligible switches. The genetic algorithm finalist gave 512. The original Chebyshev network gave 556. The best search finalist gave 559. See the [warning results](evidence/warning_results.json).
 
-Differential evolution decreased the errors in the damping and drive amplitude estimates in the long calibration test. Those estimates gave 411 timely warnings for 523 eligible switches. The local search with several starting points gave 414. See the [parameter results](evidence/parameter_results.json).
+In the longest calibration test (96 samples), differential evolution gave smaller errors in the damping and drive amplitude estimates than the local search with several starting points. It did not give more timely warnings: 411 for differential evolution and 414 for the local search, with 523 eligible switches. See the [long calibration results](evidence/likelihood_fit.json) and the [shorter calibration results](evidence/parameter_results.json).
 
-A separate test used new trajectories at three difficult settings. The original Chebyshev network gave 84 timely warnings for 127 eligible switches. Direct Physics 64 gave 117. See the [search for difficult settings](evidence/failure_search.json).
+A separate test searched for settings where the original Chebyshev network fails. It then used new trajectories at the three worst settings from each search method. Direct Physics 64 used a single threshold.
+
+| Source of the three settings | Eligible switches | Original Chebyshev network, timely warnings | Direct Physics 64, timely warnings |
+| --- | ---: | ---: | ---: |
+| Random search | 459 | 449 | 421 |
+| Differential evolution | 127 | 84 | 117 |
+
+Neither method was better at all the difficult settings. See the [search for difficult settings](evidence/failure_search.json).
 
 ## Computation time
 

@@ -8,6 +8,18 @@ The test uses 320 separate trajectories. The known-damping test gives the predic
 
 The [saved results](results.json) include timely warnings, state errors, uncredited alerts, and entry-time errors. The entry-time error applies when the central forecast and the reference trajectory both show entry in the forecast window.
 
+## Results
+
+| Method | Damping known: timely warnings of 701 | Damping hidden: timely warnings of 701 |
+| --- | ---: | ---: |
+| Single forecast, no correction | 663 | 625 |
+| Single forecast, fixed correction | 658 | 614 |
+| Single forecast, learned correction | 659 | 614 |
+| Chebyshev forecast, no correction | 655 | 610 |
+| Chebyshev forecast, fixed correction | 647 | 605 |
+
+The corrections did not increase timely warnings in these tests. Some of them decreased the rate of uncredited alerts.
+
 ## Reproduce the test
 
 1. Install NumPy, SciPy, and PyTorch.
