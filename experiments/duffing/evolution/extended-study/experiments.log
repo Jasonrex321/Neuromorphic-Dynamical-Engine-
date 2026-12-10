@@ -35,3 +35,7 @@ stage data
   data 0.9076 spec={'pool': 'in', 'settings': 11, 'per': 16, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [117s]
   data 0.9151 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [167s]
   data 0.909 spec={'pool': 'in', 'settings': 22, 'per': 8, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [217s]
+  data 0.9114 spec={'pool': 'in', 'settings': 22, 'per': 16, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [268s]
+  data 0.9128 spec={'pool': 'in', 'settings': 22, 'per': 32, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [318s]
+  data 0.9125 spec={'pool': 'in', 'settings': 44, 'per': 8, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [368s]
+  data 0.9127 spec={'pool': 'in', 'settings': 44, 'per': 16, 'high': 0.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [418s]
