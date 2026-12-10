@@ -271,93 +271,115 @@ def stage_physics():
     return out
 
 
-# ------------------------------------------------------------------ alert rules
-def _perturb(rule, rng):
-    r = dict(rule)
-    r["alpha"] = 1. if rule["alpha"] >= 1 and rng.random() < .5 else float(np.clip(rule["alpha"] + rng.normal(0, .05), .15, 1.))
-    r["n"] = int(np.clip(rule["n"] + rng.integers(-1, 2), 1, 16))
-    r["k"] = int(np.clip(rule["k"] + rng.integers(-1, 2), 1, r["n"]))
-    r["gap"] = float(np.clip(rule["gap"] + rng.normal(0, .03), 0, .5))
-    r["cooldown"] = int(np.clip(rule["cooldown"] + rng.integers(-2, 3), 0, 32))
-    return r
+# ------------------------------------------------------------------ rich alert rules
+RICH_CAP = 4.
 
 
-def alert_search(task):
-    """Grid, random fuzzing and differential evolution over the alert rule family for one method."""
-    name, kind, arg, fuzz, de_iter, top, shakes = task
-    if kind == "gru":
-        with np.load(arg) as f:
-            p = {k: f[k] for k in f.files}
-        dev = dev_sets()
-    else:
-        nodes, est = arg
+def light(dev):
+    return {s: {k: dev[s][k] for k in ("available", "leads", "switch", "labels", "groups")} for s in dev}
+
+
+def physics_sources():
+    """Direct Physics scores of all nine variants on the development splits, and the shared row records."""
+    sources, base = {}, None
+    for est in ("est10", "est17", "est25"):
         dev = dev_sets(est)
-        p = {k: unpack(v[f"physics{nodes}"], v).astype(np.float64) for k, v in dev.items()}
-    cache, start = {}, perf_counter()
-
-    def ev(rule, family):
-        key = A.rule_key(rule)
-        if key not in cache:
-            value, info = A.evaluate(p, dev, rule)
-            cache[key] = dict(objective=value, rule=info, family=family)
-        return cache[key]["objective"]
-
-    for cap in A.CAPS:
-        for gap in GAPS:
-            for persistence in PERSISTENCE:
-                ev(dict(alpha=1., k=persistence, n=persistence, gap=gap, cooldown=0, cap=cap), "grid")
-    rng = np.random.default_rng(941201)
-    lo, hi = np.array(A.BOUNDS).T
-    for v in rng.uniform(lo, hi, (fuzz, len(lo))):
-        ev(A.decode(v), "fuzz")
-    ranked = sorted(cache.values(), key=lambda r: r["objective"], reverse=True)
-    pop = 10 * len(lo)
-    init = rng.uniform(lo, hi, (pop, len(lo)))
-    for i, r in enumerate(ranked[:pop // 2]):
-        rr = r["rule"]
-        init[i] = (min(rr["alpha"], 1.), rr["n"], rr["k"] / rr["n"], rr["gap"], rr["cooldown"], A.CAPS.index(rr["cap"]))
-    from scipy.optimize import differential_evolution as de
-    de(lambda v: -ev(A.decode(v), "evolution"), A.BOUNDS, integrality=A.INTEGER, init=init, maxiter=de_iter,
-       popsize=10, polish=False, tol=0, atol=0, rng=941202, updating="deferred")
-    ranked = sorted(cache.values(), key=lambda r: r["objective"], reverse=True)
-    candidates = list({A.rule_key(r["rule"]): r for r in ranked[:top]}.values())
-    # robustness: nudge each candidate's settings and keep the one whose lower quartile objective is highest
-    for c in candidates:
-        base = {f: c["rule"][f] for f in ("alpha", "k", "n", "gap", "cooldown", "cap")}
-        values = [ev(_perturb(base, rng), "perturbation") for _ in range(shakes)]
-        c["perturbed"] = dict(q05=float(np.quantile(values, .05)), q25=float(np.quantile(values, .25)),
-                              median=float(np.median(values)), drop_median=c["objective"] - float(np.median(values)))
-    chosen = max(candidates, key=lambda c: c["perturbed"]["q25"])
-    best_of = {fam: max((r for r in cache.values() if r["family"] == fam), key=lambda r: r["objective"])
-               for fam in ("grid", "fuzz", "evolution")}
-    legacy = max((r for r in cache.values() if r["family"] == "grid" and r["rule"]["cap"] == 4.),
-                 key=lambda r: r["objective"])
-    print(f"  alerts {name}: {len(cache)} rules in {perf_counter() - start:.0f}s; grid cap 4 {legacy['objective']:.4f}, "
-          f"best {ranked[0]['objective']:.4f}, chosen {chosen['objective']:.4f} "
-          f"(nudged q25 {chosen['perturbed']['q25']:.4f})", flush=True)
-    return name, dict(chosen=chosen, top=candidates, best_by_family=best_of, legacy_grid_cap4=legacy,
-                      evaluated=len(cache), seconds=perf_counter() - start)
+        base = base or light(dev)
+        for split in dev:
+            assert np.array_equal(dev[split]["available"], base[split]["available"])
+        for nodes in (16, 64, 256):
+            sources[f"physics{nodes}_{est}"] = {k: unpack(v[f"physics{nodes}"], v).astype(np.float64) for k, v in dev.items()}
+    return sources, base
 
 
-def stage_alerts(ensemble, size, workers, fuzz=20000, de_iter=100, top=50, shakes=200):
-    n = int(size.split("_")[1])
-    cfg = S.Config(**ensemble["cfg"])
-    key = cell_key("ensemble", cfg, ensemble["spec"])
+def gru_probs(cfg, key, seeds):
     models = []
-    for seed in ensemble["seeds"][:n]:
+    for seed in seeds:
         m = S.Model(cfg)
         m.load_state_dict(torch.load(CKPT / f"{key}_{seed}.pt", weights_only=True))
         models.append(m.eval())
-    probs = {k: np.mean([S.probability(m, rec) for m in models], axis=0) for k, rec in DEV.items()}
-    path = D.CACHE / "alert_gru_probs.npz"
-    np.savez(path, **probs)
-    tasks = [("gru", "gru", str(path), fuzz, de_iter, top, shakes)]
-    tasks += [(f"physics{nodes}_{est}", "physics", (nodes, est), fuzz, de_iter, top, shakes)
-              for est in ("est10", "est17", "est25") for nodes in (16, 64, 256)]
-    with mp.get_context("spawn").Pool(workers) as pool:
-        out = dict(pool.imap_unordered(alert_search, tasks))
-    (HERE / "alert_search.json").write_text(json.dumps(out, indent=1, allow_nan=False) + "\n")
-    return out
+    return {k: np.mean([S.probability(m, rec) for m in models], axis=0) for k, rec in DEV.items()}
+
+
+def light_init():
+    global DEV
+    torch.set_num_threads(1)
+    DEV = dev_sets()
+
+
+def rerank_job(args):
+    """Score one trained cell (its seed ensemble) with the full rule family at a cap of 4."""
+    key, cfg, seeds, label = args
+    probs = gru_probs(S.Config(**cfg), key, seeds)
+    out = A.search("gru", RICH_CAP, {"gru": probs}, light(DEV), fuzz=2000, de_iter=20, seed=941301)
+    return key, label, dict(objective=out["best"]["objective"], rule=out["best"]["rule"], evaluated=out["evaluated"],
+                            best_by_family={f: v["objective"] for f, v in out["best_by_family"].items()})
+
+
+def cached_jobs(path, jobs, workers):
+    done = json.loads(path.read_text()) if path.exists() else {}
+    todo = [j for j in jobs if f"{j[0]}|{j[3]}" not in done]
+    if todo:
+        with mp.get_context("spawn").Pool(workers, initializer=light_init) as pool:
+            for key, label, result in pool.imap_unordered(rerank_job, todo):
+                done[f"{key}|{label}"] = result
+                path.write_text(json.dumps(done, indent=1, allow_nan=False) + "\n")
+                print(f"  rerank {label}: {result['objective']:.4f}", flush=True)
+    return done
+
+
+def stage_rerank(log, workers):
+    """Re-rank every seed-ensemble cell of the data, noise, range and network stages with the full rule family."""
+    cells = [r for r in log.rows if r["stage"] in ("data", "noise", "range", "arch_final") and not r.get("failed")]
+    jobs = [(r["key"], r["cfg"], r["seeds"], f"{r['stage']}:{json.dumps(r['spec'], sort_keys=True)}:"
+                                              f"{json.dumps(short(r['cfg']), sort_keys=True)}") for r in cells]
+    done = cached_jobs(HERE / "rerank.json", jobs, workers)
+    best = max(cells, key=lambda r: done[f"{r['key']}|{jobs[cells.index(r)][3]}"]["objective"])
+    old = max(cells, key=lambda r: r["objective"])
+    print(f"  rerank winner {best['stage']} {best['spec']} {short(best['cfg'])}; the earlier grid picked "
+          f"{old['stage']} {old['spec']} {short(old['cfg'])}", flush=True)
+    return best
+
+
+def stage_ensemble_size(ensemble, workers):
+    key = cell_key("ensemble", S.Config(**ensemble["cfg"]), ensemble["spec"])
+    jobs = [(key, ensemble["cfg"], ensemble["seeds"][:n], f"ensemble_{n}") for n in (1, 2, 4, 8)]
+    done = cached_jobs(HERE / "ensemble_size.json", jobs, workers)
+    scores = {n: done[f"{key}|ensemble_{n}"]["objective"] for n in (1, 2, 4, 8)}
+    size = max(scores, key=lambda n: (round(scores[n], 4), -n))
+    print(f"  ensemble size {size}: {scores}", flush=True)
+    return size
+
+
+def alert_job(task):
+    method, cap, gru_path, seed = task
+    sources, base = physics_sources()
+    with np.load(gru_path) as f:
+        sources["gru"] = {k: f[k] for k in f.files}
+    start = perf_counter()
+    out = A.search(method, cap, sources, base, fuzz=6000, de_iter=60, top=30, shakes=100, resamples=50,
+                   lead_floor=A.LEAD_FLOOR if cap == RICH_CAP else None, seed=seed)
+    out["seconds"] = perf_counter() - start
+    c = out["chosen"]
+    print(f"  alerts {method} cap {cap:g}: {out['evaluated']} rules, chosen {c['objective']:.4f} "
+          f"(nudged q25 {c['nudged']['q25']:.4f}; wins {out['resampling']['chosen_wins']}/50 resamples) "
+          f"select {c['rule']['select']['hits']}/{c['rule']['select']['events']} "
+          f"alerts {c['rule']['select']['uncredited_per100']:.2f} lead {c['rule']['select']['median_lead']} "
+          f"[{out['seconds']:.0f}s]", flush=True)
+    return f"{method}_cap{cap:g}", out
+
+
+def stage_alerts(gru_path, workers):
+    path = HERE / "alert_search.json"
+    done = json.loads(path.read_text()) if path.exists() else {}
+    tasks = [(m, cap, str(gru_path), 941400 + 10 * i + j) for i, m in enumerate(("gru", "physics", "combined"))
+             for j, cap in enumerate(A.CAPS) if f"{m}_cap{cap:g}" not in done]
+    if tasks:
+        with mp.get_context("spawn").Pool(workers) as pool:
+            for name, out in pool.imap_unordered(alert_job, tasks):
+                done[name] = out
+                path.write_text(json.dumps(done, indent=1, allow_nan=False) + "\n")
+    return done
 
 
 def main():
@@ -379,83 +401,94 @@ def main():
         print("stage noise", flush=True)
         best = stage_noise(pool, log, best)
         print("stage range", flush=True)
-        ranges, best = stage_range(pool, log, best)
+        _, best = stage_range(pool, log, best)
         print("stage arch", flush=True)
-        best = stage_arch(pool, log, best, args.arch_generations, args.arch_popsize)
+        stage_arch(pool, log, best, args.arch_generations, args.arch_popsize)
+    print("stage rerank", flush=True)
+    best = stage_rerank(log, args.workers)
+    with mp.get_context("spawn").Pool(args.workers, initializer=worker_init) as pool:
         print("stage ensemble", flush=True)
         ensemble = stage_ensemble(pool, log, best)
+    print("stage ensemble size", flush=True)
+    size = stage_ensemble_size(ensemble, args.workers)
     print("stage physics", flush=True)
     physics = stage_physics()
     (HERE / "physics_dev.json").write_text(json.dumps(physics, indent=1) + "\n")
-    size = ensemble_size(ensemble)
+    key = cell_key("ensemble", S.Config(**ensemble["cfg"]), ensemble["spec"])
+    probs = gru_probs(S.Config(**ensemble["cfg"]), key, ensemble["seeds"][:size])
+    gru_path = D.CACHE / "alert_gru_probs.npz"
+    np.savez(gru_path, **probs)
     print("stage alerts", flush=True)
-    rules = stage_alerts(ensemble, size, args.workers)
+    rules = stage_alerts(gru_path, args.workers)
     freeze(log, ensemble, size, rules, perf_counter() - started)
 
 
-def ensemble_size(ensemble):
-    sizes = ("ensemble_8", "ensemble_4", "ensemble_2", "ensemble_1")
-    return max(sizes, key=lambda k: (round(ensemble[k]["objective"], 4), -int(k.split("_")[1])))
+def rule_fields(info):
+    return {k: info[k] for k in (*A.KEYS, "threshold") if k in info}
 
 
 def freeze(log, ensemble, size, rules, seconds):
-    n = int(size.split("_")[1])
     cfg = S.Config(**ensemble["cfg"])
     key = cell_key("ensemble", cfg, ensemble["spec"])
     files = {f"checkpoints/{key}_{s}.pt": hashlib.sha256((CKPT / f"{key}_{s}.pt").read_bytes()).hexdigest()
-             for s in ensemble["seeds"][:n]}
+             for s in ensemble["seeds"][:size]}
     for path in CKPT.glob("*.pt"):
         if f"checkpoints/{path.name}" not in files:
             path.unlink()
-    phys_name = max((k for k in rules if k != "gru"), key=lambda k: rules[k]["chosen"]["perturbed"]["q25"])
-    phys = rules[phys_name]["chosen"]
-    nodes, est = int(phys_name.split("_")[0][7:]), phys_name.split("_")[1]
-    gru = rules["gru"]["chosen"]
+    frozen = {}
+    for m in ("gru", "physics", "combined"):
+        for cap in A.CAPS:
+            frozen[f"{m}_cap{cap:g}"] = rule_fields(rules[f"{m}_cap{cap:g}"]["chosen"]["rule"])
+        lead = rules[f"{m}_cap{RICH_CAP:g}"].get("lead_protected")
+        if lead:
+            frozen[f"{m}_cap{RICH_CAP:g}_lead{A.LEAD_FLOOR}"] = rule_fields(lead["rule"])
     scaled = json.loads((EVO / "scaled-search" / "protocol.json").read_text())
     fair = json.loads((EVO / "fairness-test" / "protocol.json").read_text())
+    pick = lambda r: {k: r[k] for k in ("threshold", "gap", "persistence")}
+    frozen.update(
+        scaled_gru=dict(source="scaled_gru", **pick(scaled["rules"]["scaled_gru"])),
+        physics_scaled=dict(source="physics64_est10", **pick(scaled["rules"]["physics_scaled"])),
+        gru_tuned=dict(source="archived_gru", **pick(fair["rules"]["gru_tuned"])),
+        physics_tuned=dict(source="physics64_est10", **pick(fair["rules"]["physics_tuned"])))
     in_range = [r["config"] for r in fair["trajectories"]]
     trajectories = [dict(id=f"final_{i}", config=c, n=320, seed=915100 + i) for i, c in enumerate(in_range)]
     trajectories += [dict(id=f"final_out_{i}", config=D.to_config(p), n=160, seed=915200 + i)
                      for i, p in enumerate(D.out_of_range_points())]
-    pick = lambda r: {k: r[k] for k in ("threshold", "gap", "persistence")}
     protocol = dict(
+        version=2,
         frozen_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        question="With every tunable part searched on development data, does the GRU differ from Direct Physics?",
-        development=dict(seconds=seconds, cells=len(log.rows), chosen_training=ensemble["spec"],
-                         gru_objective=gru["objective"], physics_objective=phys["objective"],
-                         alert_rule_search="alert_search.json: grid at four caps, random rules, differential evolution; "
-                                           "the chosen rule has the best lower-quartile objective when its settings are nudged",
-                         physics_choice=phys_name),
+        question="At the same false-alert cap, with every tunable part searched on development data, does the GRU "
+                 "differ from Direct Physics, and does combining the two scores help?",
+        development=dict(seconds=seconds, cells=len(log.rows), chosen_training=ensemble["spec"], ensemble_size=size,
+                         files=["results.jsonl", "rerank.json", "ensemble_size.json", "physics_dev.json",
+                                "alert_search.json"]),
         trajectories=trajectories,
         conditions=dict(nominal="sensor noise 10%", high_noise="sensor noise 25%",
                         bias="reported damping 5% high", drift="damping drifts from 90% to 110% over each trajectory"),
-        primary="extended_gru minus extended_physics on the nine in-range settings at nominal noise: timely recall "
+        primary="gru_cap4 minus physics_cap4 on the nine in-range settings at nominal noise: timely recall "
                 "(percentage points) and uncredited alerts per 100 drive periods",
-        secondary=["The same difference in each other condition and on the six out-of-range settings",
-                   "Earlier rules rescored unchanged: scaled search and fairness test"],
+        secondary=["The same difference at caps 2, 3 and 5, and for the lead-protected rules at cap 4",
+                   "combined_capC minus gru_capC and minus physics_capC at each cap",
+                   "Every comparison in each other condition and on the six out-of-range settings",
+                   "Earlier rules rescored unchanged: scaled search and fairness test",
+                   "Diagnostic, chosen on test data: recall against uncredited alerts as the threshold is swept "
+                   "with the cap-4 rule shape fixed, and recall at matched alert rates 2, 3, 4 and 5"],
         interval="95% percentile, 10000 paired trajectory bootstrap draws stratified by setting, seed 20261211",
         cap_uncredited_per_100_periods=5,
-        gru=dict(cfg=asdict(cfg), training=ensemble["spec"], ensemble=n, checkpoints=files),
-        physics=dict(nodes=nodes, estimator_sd=dict(est10=.10, est17=.175, est25=.25)[est]),
+        gru=dict(cfg=asdict(cfg), training=ensemble["spec"], ensemble=size, checkpoints=files),
         scaled_gru=dict(cfg=scaled["winner"]["cfg"], checkpoints=scaled["winner"]["checkpoints"]),
-        rules=dict(
-            extended_gru=dict(score="extended_gru", **rule_fields(gru["rule"])),
-            extended_physics=dict(score="extended_physics", **rule_fields(phys["rule"])),
-            scaled_gru=dict(score="scaled_gru", **pick(scaled["rules"]["scaled_gru"])),
-            physics_scaled=dict(score="physics", **pick(scaled["rules"]["physics_scaled"])),
-            gru_tuned=dict(score="gru", **pick(fair["rules"]["gru_tuned"])),
-            physics_tuned=dict(score="physics", **pick(fair["rules"]["physics_tuned"])),
-        ),
+        rules=frozen,
         limits=["The nine in-range settings are the ones the earlier confirmation and fairness test used, with new seeds",
-                "Out-of-range settings put one coordinate at 1.3 spreads from nominal, as in the earliest test design"],
-        source_sha256={n: hashlib.sha256((HERE / n).read_bytes()).hexdigest() for n in ("data.py", "experiments.py", "alerts.py")},
+                "Out-of-range settings put one coordinate at 1.3 spreads from nominal",
+                "The network search inside the arch stage ranked settings with the earlier start/stop grid; "
+                "its finalists and all other trained cells were re-ranked with the full rule family"],
+        source_sha256={n: hashlib.sha256((HERE / n).read_bytes()).hexdigest()
+                       for n in ("data.py", "experiments.py", "alerts.py")},
     )
     (HERE / "protocol.json").write_text(json.dumps(protocol, indent=2) + "\n")
-    print("frozen", size, short(asdict(cfg)), ensemble["spec"], rule_fields(gru["rule"]), phys_name, rule_fields(phys["rule"]))
-
-
-def rule_fields(rule):
-    return {k: rule[k] for k in ("threshold", "gap", "alpha", "k", "n", "cooldown", "cap")}
+    print("frozen", size, short(asdict(cfg)), ensemble["spec"])
+    for name, r in frozen.items():
+        print(f"  {name}: {r}")
 
 
 if __name__ == "__main__":

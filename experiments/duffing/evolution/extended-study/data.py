@@ -24,7 +24,7 @@ warnings.filterwarnings("ignore", message="The balance properties")
 
 from build_data import CENTER, PRIOR, SCALE, F, native
 
-CACHE = HERE / "data"
+CACHE = Path(os.environ.get("EXTENDED_STUDY_CACHE", HERE / "data"))
 NODE_POWERS = (4, 6, 8)  # 16, 64 and 256 forecasts
 
 

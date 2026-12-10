@@ -6,9 +6,10 @@ import platform
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-EVO = HERE.parent
-sys.path[:0] = [str(EVO), str(EVO / "scaled-search"), str(HERE)]
+SRC = Path(__file__).resolve().parent
+EVO = SRC.parent
+HERE = Path(os.environ.get("EXTENDED_STUDY_OUT", SRC))  # protocol, checkpoints and results
+sys.path[:0] = [str(EVO), str(EVO / "scaled-search"), str(SRC)]
 
 import numba
 import numpy as np
@@ -18,13 +19,15 @@ import torch
 import alerts as A
 import data as D
 import search as S
-from search_gru import archived_models, metric, unpack
+from search_gru import archived_models, unpack
 from search_gru import probability as archived_probability
 
 torch.set_num_threads(1)
 if (HERE / "results.json").exists():
     raise SystemExit("results.json exists; this test is meant to run once")
 protocol = json.loads((HERE / "protocol.json").read_text())
+if protocol.get("version") != 2:
+    raise SystemExit("protocol.json is not version 2; freeze again with the current experiments.py")
 
 
 def ensemble(cfg, files, root):
@@ -40,33 +43,40 @@ def ensemble(cfg, files, root):
 extended = ensemble(protocol["gru"]["cfg"], protocol["gru"]["checkpoints"], HERE)
 scaled = ensemble(protocol["scaled_gru"]["cfg"], protocol["scaled_gru"]["checkpoints"], EVO / "scaled-search")
 archived = archived_models("central_gru")
-nodes, est = protocol["physics"]["nodes"], protocol["physics"]["estimator_sd"]
-power = int(np.log2(nodes))
 rows = {"in": [r for r in protocol["trajectories"] if not r["id"].startswith("final_out")],
         "out": [r for r in protocol["trajectories"] if r["id"].startswith("final_out")]}
+ESTIMATORS = {"est10": .10, "est17": .175, "est25": .25}
 CONDITIONS = {"nominal": dict(noise=.10), "high_noise": dict(noise=.25), "bias": dict(noise=.10, bias=1.05)}
 workers = int(sys.argv[1]) if len(sys.argv) > 1 else os.cpu_count()
 
 for part, rs in rows.items():
-    variants = {}
-    for name, kw in CONDITIONS.items():
-        variants[name] = dict(kw, est_sd=.10, node_powers=tuple(sorted({6, power})))
-        if est != .10:
-            variants[name + "_phys"] = dict(kw, est_sd=est, node_powers=(power,))
-    D.build_pool(rs, variants, f"final_{part}", workers)
-    drift = {"drift": dict(noise=.10, est_sd=.10, node_powers=tuple(sorted({6, power})))}
-    if est != .10:
-        drift["drift_phys"] = dict(noise=.10, est_sd=est, node_powers=(power,))
-    D.build_pool(rs, drift, f"final_{part}_drift", workers, drift=True)
+    D.build_pool(rs, {f"{c}_{e}": dict(kw, est_sd=sd, node_powers=(4, 6, 8))
+                      for c, kw in CONDITIONS.items() for e, sd in ESTIMATORS.items()}, f"final_{part}", workers)
+    D.build_pool(rs, {f"drift_{e}": dict(noise=.10, est_sd=sd, node_powers=(4, 6, 8)) for e, sd in ESTIMATORS.items()},
+                 f"final_{part}_drift", workers, drift=True)
 
 
-def load(part, condition, suffix=""):
+def load(part, condition, est):
     prefix = f"final_{part}_drift" if condition == "drift" else f"final_{part}"
-    return D.load(f"{prefix}_{condition}{suffix}")
+    return D.load(f"{prefix}_{condition}_{est}")
 
 
-PAIRS = (("extended_gru", "extended_physics"), ("extended_gru", "scaled_gru"), ("extended_gru", "gru_tuned"),
-         ("extended_physics", "physics_tuned"), ("scaled_gru", "physics_scaled"), ("gru_tuned", "physics_tuned"))
+def rule_scores(rule, scores):
+    if "source" in rule:
+        return scores[rule["source"]]
+    sources = {"gru": {"t": scores["extended_gru"]}}
+    if "variant" in rule:
+        sources[rule["variant"]] = {"t": scores[rule["variant"]]}
+    return A.method_scores(rule, sources, "t")
+
+
+CAP_TAGS = [f"cap{c:g}" for c in A.CAPS]
+PAIRS = [(f"gru_{c}", f"physics_{c}") for c in CAP_TAGS]
+PAIRS += [(f"combined_{c}", f"{m}_{c}") for c in CAP_TAGS for m in ("gru", "physics")]
+PAIRS += [(f"gru_cap4_lead{A.LEAD_FLOOR}", f"physics_cap4_lead{A.LEAD_FLOOR}"),
+          ("gru_cap4", "gru_tuned"), ("physics_cap4", "physics_tuned"),
+          ("scaled_gru", "physics_scaled"), ("gru_tuned", "physics_tuned")]
+PAIRS = [(a, b) for a, b in PAIRS if a in protocol["rules"] and b in protocol["rules"]]
 output = dict(protocol_sha256=hashlib.sha256((HERE / "protocol.json").read_bytes()).hexdigest(),
               versions=dict(python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__,
                             torch=torch.__version__, numba=numba.__version__),
@@ -74,48 +84,77 @@ output = dict(protocol_sha256=hashlib.sha256((HERE / "protocol.json").read_bytes
 saved = {}
 for condition in ("nominal", "high_noise", "bias", "drift"):
     for part in ("in", "out"):
-        rec = load(part, condition)
-        phys = load(part, condition, "_phys") if est != .10 else rec
-        assert np.array_equal(rec["available"], phys["available"])
+        recs = {e: load(part, condition, e) for e in ESTIMATORS}
+        rec = recs["est10"]
+        for r in recs.values():
+            assert np.array_equal(r["available"], rec["available"])
         scores = dict(
             extended_gru=np.mean([S.probability(m, rec) for m in extended], axis=0),
             scaled_gru=np.mean([S.probability(m, rec) for m in scaled], axis=0),
-            gru=np.mean([archived_probability(m, rec, "spf", 3) for m in archived], axis=0),
-            physics=unpack(rec["physics64"], rec).astype(np.float64),
-            extended_physics=unpack(phys[f"physics{nodes}"], phys).astype(np.float64))
+            archived_gru=np.mean([archived_probability(m, rec, "spf", 3) for m in archived], axis=0))
+        for e, r in recs.items():
+            for nodes in (16, 64, 256):
+                scores[f"physics{nodes}_{e}"] = unpack(r[f"physics{nodes}"], r).astype(np.float64)
         groups = rec["groups"]
         counts, table = {}, {}
         for name, rule in protocol["rules"].items():
-            c, leads = A.score_rule(scores[rule["score"]], rec, rule)
+            p = rule_scores(rule, scores)
+            c, leads = A.score_rule(p, rec, rule)
             counts[name] = c
-            per = {g: metric(*A.score_rule(scores[rule["score"]], rec, rule, groups == g)) for g in np.unique(groups)}
-            table[name] = metric(c, leads) | dict(
+            per = {g: A.summarize(*A.score_rule(p, rec, rule, groups == g)) for g in np.unique(groups)}
+            table[name] = A.summarize(c, leads) | dict(
                 settings_under_cap=sum(m["uncredited_per100"] <= 5 for m in per.values()), settings=per)
         rng = np.random.default_rng(20261211)
         idx = np.concatenate([rng.choice(i, (10000, len(i))).astype(np.int32) for g in np.unique(groups)
                               for i in [np.flatnonzero(groups == g)]], axis=1)
 
         def paired(a, b):
-            A = np.concatenate([counts[a][idx[k:k + 500]].sum(1) for k in range(0, len(idx), 500)])
-            B = np.concatenate([counts[b][idx[k:k + 500]].sum(1) for k in range(0, len(idx), 500)])
-            d = 100 * (A[:, 0] / A[:, 1] - B[:, 0] / B[:, 1])
-            u = 1600 * (A[:, 2] / A[:, 4] - B[:, 2] / B[:, 4])
+            A_ = np.concatenate([counts[a][idx[k:k + 500]].sum(1) for k in range(0, len(idx), 500)])
+            B_ = np.concatenate([counts[b][idx[k:k + 500]].sum(1) for k in range(0, len(idx), 500)])
+            d = 100 * (A_[:, 0] / A_[:, 1] - B_[:, 0] / B_[:, 1])
+            u = 1600 * (A_[:, 2] / A_[:, 4] - B_[:, 2] / B_[:, 4])
             sa, sb = counts[a].sum(0), counts[b].sum(0)
-            return dict(recall_pp=100 * float(sa[0] / sa[1] - sb[0] / sb[1]), recall_pp_ci=np.quantile(d, [.025, .975]).tolist(),
+            return dict(recall_pp=100 * float(sa[0] / sa[1] - sb[0] / sb[1]),
+                        recall_pp_ci=np.quantile(d, [.025, .975]).tolist(),
                         uncredited_per100=float(1600 * (sa[2] / sa[4] - sb[2] / sb[4])),
                         uncredited_per100_ci=np.quantile(u, [.025, .975]).tolist())
 
+        # diagnostic chosen on test data: threshold sweep with the cap-4 rule shape fixed
+        curves = {}
+        for m in ("gru", "physics", "combined"):
+            rule = protocol["rules"][f"{m}_cap4"]
+            p = rule_scores(rule, scores)
+            values = A.prepared(p, rec["available"], rule["alpha"])[rec["available"]]
+            grid = np.unique(np.quantile(values, np.r_[np.linspace(0, .9, 60), np.linspace(.9, 1, 341)]))
+            points = []
+            for t in grid:
+                mm = A.summarize(*A.score_rule(p, rec, rule, threshold=t))
+                points.append([float(t), mm["uncredited_per100"], mm["recall"], mm["median_lead"], mm["hits"]])
+            matched = {}
+            for rate in (2, 2.5, 3, 4, 5):
+                ok = [q for q in points if q[1] <= rate]
+                best = max(ok, key=lambda q: q[4]) if ok else None
+                matched[str(rate)] = best and dict(threshold=best[0], uncredited_per100=best[1], recall=best[2],
+                                                   median_lead=best[3], hits=best[4])
+            curves[m] = dict(points=points, matched=matched)
+
         label = f"{condition}/{part}"
-        output["results"][label] = dict(metrics=table, paired={f"{a} - {b}": paired(a, b) for a, b in PAIRS})
-        saved.update({f"{condition}_{part}_p_{k}": v.astype(np.float32) for k, v in scores.items()})
+        output["results"][label] = dict(metrics=table, paired={f"{a} - {b}": paired(a, b) for a, b in PAIRS},
+                                        diagnostic_curves=curves)
         saved.update({f"{condition}_{part}_counts_{k}": v for k, v in counts.items()})
+        saved.update({f"{condition}_{part}_p_{k}": v.astype(np.float32) for k, v in scores.items()
+                      if not k.startswith("physics") or k == "physics64_est10"})
         print(label, flush=True)
         for name, m in table.items():
-            print(f"  {name:17s} {m['hits']}/{m['events']} recall {100 * m['recall']:.2f}% uncredited/100 "
-                  f"{m['uncredited_per100']:.2f} lead {m['median_lead']} under cap {m['settings_under_cap']}/{len(m['settings'])}")
+            print(f"  {name:22s} {m['hits']}/{m['events']} recall {100 * m['recall']:.2f}% uncredited/100 "
+                  f"{m['uncredited_per100']:.2f} lead {m['median_lead']} early {m['early_recall']:.3f} "
+                  f"under cap {m['settings_under_cap']}/{len(m['settings'])}")
         for k, v in output["results"][label]["paired"].items():
-            print(f"  {k:36s} recall {v['recall_pp']:+.2f} {np.round(v['recall_pp_ci'], 2)} "
-                  f"alerts {v['uncredited_per100']:+.2f} {np.round(v['uncredited_per100_ci'], 2)}", flush=True)
+            print(f"  {k:40s} recall {v['recall_pp']:+.2f} {np.round(v['recall_pp_ci'], 2)} "
+                  f"alerts {v['uncredited_per100']:+.2f} {np.round(v['uncredited_per100_ci'], 2)}")
+        for m, c in curves.items():
+            print(f"  matched-rate diagnostic {m}: " + ", ".join(
+                f"{r}: {v['hits'] if v else '-'}" for r, v in c["matched"].items()), flush=True)
         (HERE / "results.partial.json").write_text(json.dumps(output, indent=2) + "\n")
 
 (HERE / "results.json").write_text(json.dumps(output, indent=2) + "\n")
