@@ -309,3 +309,26 @@ arch generation 5: best 0.9169
 arch generation 6: best 0.9185
 arch generation 7: best 0.9164
 arch generation 8: best 0.9204
+  arch 0.9058 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 92, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 1} [68s]
+  arch 0.9081 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 66, 'history': 7, 'features': 'cheb', 'head': 3, 'layers': 2} [80s]
+  arch 0.9068 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 79, 'history': 13, 'features': 'cheb', 'head': 3, 'layers': 2} [139s]
+  arch 0.8983 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 25, 'history': 12, 'features': 'spf', 'head': 3, 'layers': 2} [166s]
+  arch 0.9004 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 115, 'history': 13, 'features': 'cheb', 'head': 3, 'layers': 2} [202s]
+  arch 0.9022 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 108, 'history': 14, 'features': 'cheb', 'head': 3, 'layers': 2} [235s]
+  arch 0.9092 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 91, 'history': 11, 'features': 'cheb', 'head': 3, 'layers': 1} [247s]
+  arch 0.912 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 125, 'history': 12, 'features': 'direct', 'head': 3, 'layers': 2} [260s]
+  arch 0.8858 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 80, 'history': 12, 'features': 'spf', 'head': 3, 'layers': 2} [272s]
+  arch 0.9132 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 54, 'history': 7, 'features': 'direct', 'head': 3, 'layers': 2} [293s]
+  arch 0.8858 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 91, 'history': 15, 'features': 'spf', 'head': 3, 'layers': 1} [314s]
+  arch 0.9131 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 48, 'history': 8, 'features': 'cheb', 'head': 3, 'layers': 2} [330s]
+  arch 0.919 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 71, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 2} [342s]
+  arch 0.9063 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 37, 'history': 6, 'features': 'cheb', 'head': 17, 'layers': 2} [355s]
+  arch 0.9142 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 63, 'history': 9, 'features': 'cheb', 'head': 3, 'layers': 1} [367s]
+  arch 0.9137 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 108, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 2} [391s]
+  arch 0.8964 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 118, 'history': 12, 'features': 'spf', 'head': 3, 'layers': 1} [407s]
+  arch 0.9138 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 119, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [420s]
+  arch 0.9136 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 14, 'history': 15, 'features': 'direct', 'head': 3, 'layers': 2} [431s]
+  arch 0.9144 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 11, 'history': 14, 'features': 'cheb', 'head': 3, 'layers': 2} [440s]
+  arch 0.9054 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 127, 'history': 13, 'features': 'cheb', 'head': 17, 'layers': 1} [483s]
+  arch 0.9061 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 121, 'history': 12, 'features': 'cheb', 'head': 3, 'layers': 2} [517s]
+arch generation 9: best 0.9190
