@@ -31,3 +31,6 @@ generation 19: 44 new trials in 128s, best this batch 0.9531, best so far 0.9531
 generation 20: 44 new trials in 125s, best this batch 0.9454, best so far 0.9531, 924 screened
 generation 21: 44 new trials in 138s, best this batch 0.9462, best so far 0.9531, 968 screened
 generation 22: 44 new trials in 125s, best this batch 0.9464, best so far 0.9531, 1012 screened
+generation 23: 44 new trials in 121s, best this batch 0.9463, best so far 0.9531, 1056 screened
+generation 24: 44 new trials in 132s, best this batch 0.9463, best so far 0.9531, 1100 screened
+generation 25: 44 new trials in 132s, best this batch 0.9482, best so far 0.9531, 1144 screened
