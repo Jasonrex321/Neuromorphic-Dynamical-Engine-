@@ -421,3 +421,4 @@ stage alerts
   alerts gru cap 3: 8622 rules, chosen 0.9275 (nudged q25 0.9168; wins 1/50 resamples) select 1417/1453 alerts 1.93 lead 10.0 [524s]
   alerts gru cap 2: 9225 rules, chosen 0.9158 (nudged q25 0.8926; wins 13/50 resamples) select 1395/1453 alerts 1.54 lead 13.0 [571s]
   alerts gru cap 4: 8815 rules, chosen 0.9275 (nudged q25 0.9162; wins 0/50 resamples) select 1417/1453 alerts 1.93 lead 10.0 [581s]
+  alerts physics cap 5: 11854 rules, chosen 0.9303 (nudged q25 0.9148; wins 0/50 resamples) select 1404/1453 alerts 3.49 lead 9.0 [395s]
