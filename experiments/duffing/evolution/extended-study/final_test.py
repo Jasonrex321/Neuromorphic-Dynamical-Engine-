@@ -15,9 +15,10 @@ import numpy as np
 import scipy
 import torch
 
+import alerts as A
 import data as D
 import search as S
-from search_gru import archived_models, metric, score, unpack
+from search_gru import archived_models, metric, unpack
 from search_gru import probability as archived_probability
 
 torch.set_num_threads(1)
@@ -85,10 +86,9 @@ for condition in ("nominal", "high_noise", "bias", "drift"):
         groups = rec["groups"]
         counts, table = {}, {}
         for name, rule in protocol["rules"].items():
-            args = (scores[rule["score"]], rec, rule["threshold"], rule["gap"], rule["persistence"])
-            c, leads = score(*args)
+            c, leads = A.score_rule(scores[rule["score"]], rec, rule)
             counts[name] = c
-            per = {g: metric(*score(*args, groups == g)) for g in np.unique(groups)}
+            per = {g: metric(*A.score_rule(scores[rule["score"]], rec, rule, groups == g)) for g in np.unique(groups)}
             table[name] = metric(c, leads) | dict(
                 settings_under_cap=sum(m["uncredited_per100"] <= 5 for m in per.values()), settings=per)
         rng = np.random.default_rng(20261211)
