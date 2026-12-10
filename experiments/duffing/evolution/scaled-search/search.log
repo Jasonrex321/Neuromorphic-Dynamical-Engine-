@@ -17,3 +17,10 @@ generation 5: 0 new trials in 0s, best this batch 0.9429, best so far 0.9497, 30
 generation 6: 0 new trials in 0s, best this batch 0.9497, best so far 0.9497, 309 screened
 generation 7: 43 new trials in 164s, best this batch 0.9426, best so far 0.9497, 352 screened
 generation 8: 44 new trials in 224s, best this batch 0.9460, best so far 0.9497, 396 screened
+generation 9: 44 new trials in 165s, best this batch 0.9462, best so far 0.9497, 440 screened
+generation 10: 44 new trials in 134s, best this batch 0.9512, best so far 0.9512, 484 screened
+generation 11: 44 new trials in 145s, best this batch 0.9482, best so far 0.9512, 528 screened
+generation 12: 44 new trials in 128s, best this batch 0.9461, best so far 0.9512, 572 screened
+generation 13: 44 new trials in 132s, best this batch 0.9492, best so far 0.9512, 616 screened
+generation 14: 44 new trials in 120s, best this batch 0.9463, best so far 0.9512, 660 screened
+generation 15: 44 new trials in 134s, best this batch 0.9497, best so far 0.9512, 704 screened
