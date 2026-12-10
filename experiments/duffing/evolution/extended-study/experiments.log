@@ -60,3 +60,4 @@ stage noise
   noise 0.9166 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [113s]
   noise 0.9166 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 1.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [151s]
 stage range
+  range 0.9154 spec={'pool': 'in', 'settings': 44, 'per': 32, 'high': 0.5} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [146s]
