@@ -354,7 +354,7 @@ def main():
         winner=dict(cfg=winner["cfg"], objective=winner["objective"],
                     single_seed_objectives=winner["single_seed_objectives"], checkpoints=checkpoints),
         runner_up=[dict(cfg=r["cfg"], objective=r["objective"]) for r in promoted[1:6]],
-        trajectories=[dict(id=f"scaled_{i}", config=c, n=80, seed=914100 + i) for i, c in enumerate(settings)],
+        trajectories=[dict(id=f"scaled_{i}", config=c, n=320, seed=914100 + i) for i, c in enumerate(settings)],
         sensor_noise="primary nominal (10%); secondary high (25%) on the same trajectories",
         cap_uncredited_per_100_periods=5,
         primary="scaled_gru minus physics_scaled: timely recall (percentage points) and uncredited alerts per 100 drive periods",

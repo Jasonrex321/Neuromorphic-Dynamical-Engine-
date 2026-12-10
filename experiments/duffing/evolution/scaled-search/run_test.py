@@ -53,7 +53,7 @@ saved = {}
 for condition, mode in (("nominal", "confirm"), ("high_noise", "noise")):
     rec, scores = build(mode)
     groups = rec["groups"]
-    idx = np.concatenate([rng.choice(i, (10000, len(i))) for g in np.unique(groups)
+    idx = np.concatenate([rng.choice(i, (10000, len(i))).astype(np.int32) for g in np.unique(groups)
                           for i in [np.flatnonzero(groups == g)]], axis=1)
     counts, table = {}, {}
     for name, rule in protocol["rules"].items():
@@ -65,7 +65,9 @@ for condition, mode in (("nominal", "confirm"), ("high_noise", "noise")):
                                               settings=per)
 
     def paired(a, b):
-        A, B = counts[a][idx].sum(1), counts[b][idx].sum(1)
+        # resampled totals, 500 draws at a time to bound memory
+        A = np.concatenate([counts[a][idx[k:k + 500]].sum(1) for k in range(0, len(idx), 500)])
+        B = np.concatenate([counts[b][idx[k:k + 500]].sum(1) for k in range(0, len(idx), 500)])
         d = 100 * (A[:, 0] / A[:, 1] - B[:, 0] / B[:, 1])
         u = 1600 * (A[:, 2] / A[:, 4] - B[:, 2] / B[:, 4])
         sa, sb = counts[a].sum(0), counts[b].sum(0)
