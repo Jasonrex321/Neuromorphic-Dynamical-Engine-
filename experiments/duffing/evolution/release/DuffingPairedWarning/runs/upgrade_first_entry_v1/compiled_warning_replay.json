@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "id": "test_0",
+      "origins": 6144,
+      "max_abs_probability_difference": 4.470348358154297e-08
+    },
+    {
+      "id": "test_1",
+      "origins": 6139,
+      "max_abs_probability_difference": 4.470348358154297e-08
+    },
+    {
+      "id": "test_2",
+      "origins": 6144,
+      "max_abs_probability_difference": 5.960464477539063e-08
+    },
+    {
+      "id": "test_3",
+      "origins": 6139,
+      "max_abs_probability_difference": 5.960464477539063e-08
+    },
+    {
+      "id": "test_4",
+      "origins": 6144,
+      "max_abs_probability_difference": 8.940696716308594e-08
+    },
+    {
+      "id": "test_5",
+      "origins": 6144,
+      "max_abs_probability_difference": 5.960464477539063e-08
+    },
+    {
+      "id": "test_6",
+      "origins": 6144,
+      "max_abs_probability_difference": 8.940696716308594e-08
+    },
+    {
+      "id": "test_7",
+      "origins": 6144,
+      "max_abs_probability_difference": 2.9802322387695312e-08
+    }
+  ],
+  "archive_sha256": "3487fcf223a9011f352df3da63c2aa2bb50e5ebf64b4a9fd7e5374537cf8cab4",
+  "source_sha256": {
+    "verify_compiled_warning.py": "fb78ef668ddd9838d39298b6871c70e69044e5f80d0a602c75738739b6356bac",
+    "compiled_warning.py": "834cdd9e259b76234136f230751b2f80217214ec0b6e1d4066724ef1068e1b4d",
+    "forecast_integrators.py": "2e64c3183867f0a4ff460fbbd5b0de578fcd71b38f453f8cb365d60a512934f6"
+  },
+  "score_tolerance": 2e-06
+}

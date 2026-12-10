@@ -1,0 +1,6 @@
+__pycache__/
+reference_cache/
+fresh_cache/
+flow.so
+rerun.json
+physics64_rerun.json

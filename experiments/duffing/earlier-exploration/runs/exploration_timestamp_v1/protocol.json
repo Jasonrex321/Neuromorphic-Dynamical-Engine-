@@ -1,0 +1,275 @@
+{
+  "calibration": [
+    {
+      "family": "constant",
+      "group": 0,
+      "drive": 0.273,
+      "frequency": 1.27,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 66,
+      "count": 12,
+      "seed": 655000
+    },
+    {
+      "family": "drift",
+      "group": 0,
+      "drive": 0.273,
+      "frequency": 1.27,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 66,
+      "count": 12,
+      "seed": 655001
+    },
+    {
+      "family": "jump",
+      "group": 0,
+      "drive": 0.273,
+      "frequency": 1.27,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 66,
+      "count": 12,
+      "seed": 655002
+    },
+    {
+      "family": "constant",
+      "group": 1,
+      "drive": 0.323,
+      "frequency": 1.13,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 70,
+      "count": 12,
+      "seed": 655003
+    },
+    {
+      "family": "drift",
+      "group": 1,
+      "drive": 0.323,
+      "frequency": 1.13,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 70,
+      "count": 12,
+      "seed": 655004
+    },
+    {
+      "family": "jump",
+      "group": 1,
+      "drive": 0.323,
+      "frequency": 1.13,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 70,
+      "count": 12,
+      "seed": 655005
+    },
+    {
+      "family": "constant",
+      "group": 2,
+      "drive": 0.31,
+      "frequency": 1.23,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.21600000000000003,
+      "jump_tick": 74,
+      "count": 12,
+      "seed": 655006
+    },
+    {
+      "family": "drift",
+      "group": 2,
+      "drive": 0.31,
+      "frequency": 1.23,
+      "gamma_start": 0.184,
+      "gamma_end": 0.244,
+      "jump_tick": 74,
+      "count": 12,
+      "seed": 655007
+    },
+    {
+      "family": "jump",
+      "group": 2,
+      "drive": 0.31,
+      "frequency": 1.23,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.16400000000000003,
+      "jump_tick": 74,
+      "count": 12,
+      "seed": 655008
+    },
+    {
+      "family": "constant",
+      "group": 3,
+      "drive": 0.282,
+      "frequency": 1.19,
+      "gamma_start": 0.184,
+      "gamma_end": 0.184,
+      "jump_tick": 78,
+      "count": 12,
+      "seed": 655009
+    },
+    {
+      "family": "drift",
+      "group": 3,
+      "drive": 0.282,
+      "frequency": 1.19,
+      "gamma_start": 0.21600000000000003,
+      "gamma_end": 0.15600000000000003,
+      "jump_tick": 78,
+      "count": 12,
+      "seed": 655010
+    },
+    {
+      "family": "jump",
+      "group": 3,
+      "drive": 0.282,
+      "frequency": 1.19,
+      "gamma_start": 0.184,
+      "gamma_end": 0.236,
+      "jump_tick": 78,
+      "count": 12,
+      "seed": 655011
+    }
+  ],
+  "confirmation": [
+    {
+      "drive": 0.259,
+      "frequency": 1.17,
+      "family": "constant",
+      "count": 18,
+      "seed": 656000,
+      "group": 0,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.17400000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.259,
+      "frequency": 1.17,
+      "family": "drift",
+      "count": 18,
+      "seed": 656001,
+      "group": 0,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.259,
+      "frequency": 1.17,
+      "family": "jump",
+      "count": 18,
+      "seed": 656002,
+      "group": 0,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.288,
+      "frequency": 1.279,
+      "family": "constant",
+      "count": 18,
+      "seed": 656003,
+      "group": 1,
+      "gamma_start": 0.226,
+      "gamma_end": 0.226,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.288,
+      "frequency": 1.279,
+      "family": "drift",
+      "count": 18,
+      "seed": 656004,
+      "group": 1,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.288,
+      "frequency": 1.279,
+      "family": "jump",
+      "count": 18,
+      "seed": 656005,
+      "group": 1,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 77
+    },
+    {
+      "drive": 0.312,
+      "frequency": 1.101,
+      "family": "constant",
+      "count": 18,
+      "seed": 656006,
+      "group": 2,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.17400000000000002,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.312,
+      "frequency": 1.101,
+      "family": "drift",
+      "count": 18,
+      "seed": 656007,
+      "group": 2,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.312,
+      "frequency": 1.101,
+      "family": "jump",
+      "count": 18,
+      "seed": 656008,
+      "group": 2,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 83
+    },
+    {
+      "drive": 0.352,
+      "frequency": 1.242,
+      "family": "constant",
+      "count": 18,
+      "seed": 656009,
+      "group": 3,
+      "gamma_start": 0.226,
+      "gamma_end": 0.226,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.352,
+      "frequency": 1.242,
+      "family": "drift",
+      "count": 18,
+      "seed": 656010,
+      "group": 3,
+      "gamma_start": 0.17400000000000002,
+      "gamma_end": 0.24000000000000002,
+      "jump_tick": 71
+    },
+    {
+      "drive": 0.352,
+      "frequency": 1.242,
+      "family": "jump",
+      "count": 18,
+      "seed": 656011,
+      "group": 3,
+      "gamma_start": 0.226,
+      "gamma_end": 0.16,
+      "jump_tick": 71
+    }
+  ],
+  "base_lock_sha256": "e43a505f14bdebfe4063e3f4e1fe55d2fab32f5bd7eaa0acfaaa78ba37e6eb6d",
+  "source_sha256": {
+    "exploration_study\\timestamp_followup.py": "5e30075f77fd2c285ae8644ee44b92e79a1f13d0ed36a8251bd5db9d0f8999e0"
+  },
+  "definition": "Known causal timestamps, no readout refit. Separate thresholds calibrated using only matching prior conditions."
+}

@@ -1,0 +1,273 @@
+{
+  "learning": {
+    "physics_features": [
+      1.001578852152213,
+      0.9145066208309598,
+      0.8494673437542386,
+      0.7962881341958657,
+      0.7568757167229285,
+      0.7300937680097727
+    ],
+    "feedforward16": [
+      1.1244942321736588,
+      0.9935074204053634,
+      0.9233745198983413,
+      0.8763367976897802,
+      0.8415108725555942,
+      0.8114468368709596
+    ],
+    "gru16": [
+      1.1053958723687718,
+      1.0097451525875645,
+      0.9552635616726346,
+      0.9182912070527036,
+      0.8902398103322738,
+      0.8681188612921625
+    ]
+  },
+  "development": {
+    "adaptive": {
+      "hits": 153,
+      "events": 588,
+      "alerts": 246,
+      "uncredited": 69,
+      "exposure_periods": 1728.0,
+      "recall": 0.2602040816326531,
+      "uncredited_per_100_periods": 3.9930555555555554,
+      "availability": 0.9998191550925926,
+      "median_lead": 12.0,
+      "brier": 0.07501281864136038
+    },
+    "frozen_physics_features": {
+      "hits": 508,
+      "events": 588,
+      "alerts": 728,
+      "uncredited": 159,
+      "exposure_periods": 1728.0,
+      "recall": 0.8639455782312925,
+      "uncredited_per_100_periods": 9.20138888888889,
+      "availability": 0.9998191550925926,
+      "median_lead": 13.0,
+      "brier": 0.08109636745222341
+    },
+    "frozen_feedforward16": {
+      "hits": 518,
+      "events": 588,
+      "alerts": 717,
+      "uncredited": 134,
+      "exposure_periods": 1728.0,
+      "recall": 0.8809523809523809,
+      "uncredited_per_100_periods": 7.75462962962963,
+      "availability": 0.9998191550925926,
+      "median_lead": 13.0,
+      "brier": 0.08532719607907777
+    },
+    "frozen_gru16": {
+      "hits": 510,
+      "events": 588,
+      "alerts": 691,
+      "uncredited": 119,
+      "exposure_periods": 1728.0,
+      "recall": 0.8673469387755102,
+      "uncredited_per_100_periods": 6.886574074074074,
+      "availability": 0.9998191550925926,
+      "median_lead": 12.0,
+      "brier": 0.09139570447584826
+    },
+    "recalibrated_physics_features": {
+      "hits": 306,
+      "events": 588,
+      "alerts": 441,
+      "uncredited": 101,
+      "exposure_periods": 1728.0,
+      "recall": 0.5204081632653061,
+      "uncredited_per_100_periods": 5.844907407407407,
+      "availability": 0.9998191550925926,
+      "median_lead": 9.0,
+      "brier": 0.08109636745222341
+    },
+    "recalibrated_feedforward16": {
+      "hits": 459,
+      "events": 588,
+      "alerts": 583,
+      "uncredited": 68,
+      "exposure_periods": 1728.0,
+      "recall": 0.7806122448979592,
+      "uncredited_per_100_periods": 3.935185185185185,
+      "availability": 0.9998191550925926,
+      "median_lead": 12.0,
+      "brier": 0.08532719607907777
+    },
+    "recalibrated_gru16": {
+      "hits": 481,
+      "events": 588,
+      "alerts": 620,
+      "uncredited": 78,
+      "exposure_periods": 1728.0,
+      "recall": 0.8180272108843537,
+      "uncredited_per_100_periods": 4.513888888888889,
+      "availability": 0.9998191550925926,
+      "median_lead": 12.0,
+      "brier": 0.09139570447584826
+    },
+    "trained_physics_features": {
+      "hits": 167,
+      "events": 588,
+      "alerts": 262,
+      "uncredited": 70,
+      "exposure_periods": 1728.0,
+      "recall": 0.28401360544217685,
+      "uncredited_per_100_periods": 4.050925925925926,
+      "availability": 0.9998191550925926,
+      "median_lead": 13.0,
+      "brier": 0.07647643055716495
+    },
+    "trained_feedforward16": {
+      "hits": 446,
+      "events": 588,
+      "alerts": 569,
+      "uncredited": 65,
+      "exposure_periods": 1728.0,
+      "recall": 0.7585034013605442,
+      "uncredited_per_100_periods": 3.761574074074074,
+      "availability": 0.9998191550925926,
+      "median_lead": 13.0,
+      "brier": 0.08298272623169442
+    },
+    "trained_gru16": {
+      "hits": 453,
+      "events": 588,
+      "alerts": 569,
+      "uncredited": 61,
+      "exposure_periods": 1728.0,
+      "recall": 0.7704081632653061,
+      "uncredited_per_100_periods": 3.5300925925925926,
+      "availability": 0.9998191550925926,
+      "median_lead": 12.0,
+      "brier": 0.0930332193620954
+    }
+  },
+  "confirmation": {
+    "adaptive": {
+      "hits": 149,
+      "events": 527,
+      "alerts": 248,
+      "uncredited": 61,
+      "exposure_periods": 1728.0,
+      "recall": 0.2827324478178368,
+      "uncredited_per_100_periods": 3.5300925925925926,
+      "availability": 0.9996744791666666,
+      "median_lead": 12.0,
+      "brier": 0.07470114834337349
+    },
+    "frozen_physics_features": {
+      "hits": 426,
+      "events": 527,
+      "alerts": 622,
+      "uncredited": 118,
+      "exposure_periods": 1728.0,
+      "recall": 0.8083491461100569,
+      "uncredited_per_100_periods": 6.828703703703703,
+      "availability": 0.9996744791666666,
+      "median_lead": 13.0,
+      "brier": 0.08103975076348326
+    },
+    "frozen_feedforward16": {
+      "hits": 432,
+      "events": 527,
+      "alerts": 598,
+      "uncredited": 93,
+      "exposure_periods": 1728.0,
+      "recall": 0.8197343453510436,
+      "uncredited_per_100_periods": 5.381944444444445,
+      "availability": 0.9996744791666666,
+      "median_lead": 13.0,
+      "brier": 0.08554718812428394
+    },
+    "frozen_gru16": {
+      "hits": 440,
+      "events": 527,
+      "alerts": 606,
+      "uncredited": 94,
+      "exposure_periods": 1728.0,
+      "recall": 0.8349146110056926,
+      "uncredited_per_100_periods": 5.439814814814815,
+      "availability": 0.9996744791666666,
+      "median_lead": 12.0,
+      "brier": 0.0906723857859406
+    },
+    "recalibrated_physics_features": {
+      "hits": 275,
+      "events": 527,
+      "alerts": 444,
+      "uncredited": 115,
+      "exposure_periods": 1728.0,
+      "recall": 0.5218216318785579,
+      "uncredited_per_100_periods": 6.655092592592593,
+      "availability": 0.9996744791666666,
+      "median_lead": 9.0,
+      "brier": 0.08103975076348326
+    },
+    "recalibrated_feedforward16": {
+      "hits": 383,
+      "events": 527,
+      "alerts": 491,
+      "uncredited": 42,
+      "exposure_periods": 1728.0,
+      "recall": 0.7267552182163188,
+      "uncredited_per_100_periods": 2.4305555555555554,
+      "availability": 0.9996744791666666,
+      "median_lead": 12.0,
+      "brier": 0.08554718812428394
+    },
+    "recalibrated_gru16": {
+      "hits": 404,
+      "events": 527,
+      "alerts": 534,
+      "uncredited": 61,
+      "exposure_periods": 1728.0,
+      "recall": 0.7666034155597723,
+      "uncredited_per_100_periods": 3.5300925925925926,
+      "availability": 0.9996744791666666,
+      "median_lead": 12.0,
+      "brier": 0.0906723857859406
+    },
+    "trained_physics_features": {
+      "hits": 174,
+      "events": 527,
+      "alerts": 279,
+      "uncredited": 72,
+      "exposure_periods": 1728.0,
+      "recall": 0.3301707779886148,
+      "uncredited_per_100_periods": 4.166666666666667,
+      "availability": 0.9996744791666666,
+      "median_lead": 13.0,
+      "brier": 0.0766814759967317
+    },
+    "trained_feedforward16": {
+      "hits": 379,
+      "events": 527,
+      "alerts": 485,
+      "uncredited": 39,
+      "exposure_periods": 1728.0,
+      "recall": 0.7191650853889943,
+      "uncredited_per_100_periods": 2.2569444444444446,
+      "availability": 0.9996744791666666,
+      "median_lead": 13.0,
+      "brier": 0.08343136709596136
+    },
+    "trained_gru16": {
+      "hits": 389,
+      "events": 527,
+      "alerts": 503,
+      "uncredited": 47,
+      "exposure_periods": 1728.0,
+      "recall": 0.7381404174573055,
+      "uncredited_per_100_periods": 2.7199074074074074,
+      "availability": 0.9996744791666666,
+      "median_lead": 12.0,
+      "brier": 0.0916828222512803
+    }
+  },
+  "choice": "recalibrated_gru16"
+}

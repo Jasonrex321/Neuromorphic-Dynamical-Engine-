@@ -1,0 +1,189 @@
+{
+  "protocol_sha256": "9e4b67282e826449350ba72bbf905a72d09d1500352c100efaafc31a894513da",
+  "thresholds": {
+    "central_gru": 0.927857961654663,
+    "cheb_stt_gru": 0.9438153222203255,
+    "direct_gru": 0.9355659568309784,
+    "direct_timing_gru": 0.8193213257193566,
+    "physics16": 0.9375,
+    "physics64": 0.90625,
+    "physics_adaptive": 0.90625,
+    "physics_stream16": "inf",
+    "physics_mixture16": "inf"
+  },
+  "calibration": {
+    "central_gru": {
+      "hits": 345,
+      "events": 359,
+      "alerts": 425,
+      "uncredited": 39,
+      "exposure_periods": 1152.0,
+      "recall": 0.9610027855153204,
+      "uncredited_per_100_periods": 3.3854166666666665,
+      "availability": 1.0,
+      "median_lead": 11.0
+    },
+    "cheb_stt_gru": {
+      "hits": 343,
+      "events": 359,
+      "alerts": 421,
+      "uncredited": 38,
+      "exposure_periods": 1152.0,
+      "recall": 0.9554317548746518,
+      "uncredited_per_100_periods": 3.298611111111111,
+      "availability": 1.0,
+      "median_lead": 11.0
+    },
+    "direct_gru": {
+      "hits": 345,
+      "events": 359,
+      "alerts": 427,
+      "uncredited": 41,
+      "exposure_periods": 1152.0,
+      "recall": 0.9610027855153204,
+      "uncredited_per_100_periods": 3.5590277777777777,
+      "availability": 1.0,
+      "median_lead": 12.0
+    },
+    "direct_timing_gru": {
+      "hits": 341,
+      "events": 359,
+      "alerts": 434,
+      "uncredited": 43,
+      "exposure_periods": 1152.0,
+      "recall": 0.9498607242339833,
+      "uncredited_per_100_periods": 3.732638888888889,
+      "availability": 1.0,
+      "median_lead": 14.0
+    },
+    "physics16": {
+      "hits": 318,
+      "events": 359,
+      "alerts": 414,
+      "uncredited": 42,
+      "exposure_periods": 1152.0,
+      "recall": 0.8857938718662952,
+      "uncredited_per_100_periods": 3.6458333333333335,
+      "availability": 1.0,
+      "median_lead": 15.0
+    },
+    "physics64": {
+      "hits": 328,
+      "events": 359,
+      "alerts": 423,
+      "uncredited": 40,
+      "exposure_periods": 1152.0,
+      "recall": 0.9136490250696379,
+      "uncredited_per_100_periods": 3.4722222222222223,
+      "availability": 1.0,
+      "median_lead": 15.0
+    },
+    "physics_adaptive": {
+      "hits": 328,
+      "events": 359,
+      "alerts": 423,
+      "uncredited": 40,
+      "exposure_periods": 1152.0,
+      "recall": 0.9136490250696379,
+      "uncredited_per_100_periods": 3.4722222222222223,
+      "availability": 1.0,
+      "median_lead": 15.0
+    },
+    "physics_stream16": {
+      "hits": 0,
+      "events": 359,
+      "alerts": 0,
+      "uncredited": 0,
+      "exposure_periods": 1152.0,
+      "recall": 0.0,
+      "uncredited_per_100_periods": 0.0,
+      "availability": 1.0,
+      "median_lead": null
+    },
+    "physics_mixture16": {
+      "hits": 0,
+      "events": 359,
+      "alerts": 0,
+      "uncredited": 0,
+      "exposure_periods": 1152.0,
+      "recall": 0.0,
+      "uncredited_per_100_periods": 0.0,
+      "availability": 1.0,
+      "median_lead": null
+    }
+  },
+  "checkpoints": {
+    "central_gru": {
+      "central_gru_6261011.pt": "9fa9445d2f751746ac887e4a84955f64a1750d55d3ee955361eb88d76fc3c502",
+      "central_gru_6261012.pt": "38303b289fa30a438db17b489c46796ac0fba8173fbbcbd8dd710833019594a9"
+    },
+    "cheb_stt_gru": {
+      "cheb_stt_gru_6261011.pt": "67440f00500b3440d610ece0cd79bb2460cf0649233da443b89010739a79b020",
+      "cheb_stt_gru_6261012.pt": "863aea0c2ad55cca7c1346feac7139aa88a8ae5494452ce7cf975ed6ec415769"
+    },
+    "direct_gru": {
+      "direct_gru_6261011.pt": "bd1764a33c4b921926713bc483cd371d408ce0f4cdde832abaf88579211543d7",
+      "direct_gru_6261012.pt": "10649b782ed965c10f353d1d453baeb255c5c17dd1c1970fcb793c83a437e000"
+    },
+    "direct_timing_gru": {
+      "direct_timing_gru_6261011.pt": "8cdaaa7169cae9054870dbda55881893b21ebe5ce2b4a793c31542ef75c8cde7",
+      "direct_timing_gru_6261012.pt": "8eaa2229dd70c47d60ad93bd9668fe3718b3b70599d7c3cdef80bd913577e5b2"
+    }
+  },
+  "normalization": {
+    "center": 0.007078340159271457,
+    "scale": 0.868855071229289,
+    "mean": [
+      0.01614845102633893,
+      0.005291070812385338
+    ],
+    "covariance": [
+      [
+        0.7566610394436541,
+        0.0009473765346765347
+      ],
+      [
+        0.0009473765346765347,
+        0.1969921492357435
+      ]
+    ],
+    "mixture": [
+      [
+        [
+          -0.7743465622629869,
+          0.0035682832126504712
+        ],
+        [
+          0.7763562990555359,
+          0.006947851224390947
+        ]
+      ],
+      [
+        [
+          [
+            0.1557272346159361,
+            0.001192655835857176
+          ],
+          [
+            0.001192655835857176,
+            0.19790248925365525
+          ]
+        ],
+        [
+          [
+            0.15567530335150892,
+            -0.001857819633863157
+          ],
+          [
+            -0.001857819633863157,
+            0.19612824660530873
+          ]
+        ]
+      ],
+      [
+        0.490234375,
+        0.509765625
+      ]
+    ]
+  }
+}

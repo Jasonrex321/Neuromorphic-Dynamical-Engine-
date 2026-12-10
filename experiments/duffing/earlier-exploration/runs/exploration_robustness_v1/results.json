@@ -1,0 +1,461 @@
+{
+  "fit_windows": 33174,
+  "learning": [
+    0.907846212387085,
+    0.816016674041748,
+    0.7551890015602112,
+    0.7063413858413696,
+    0.6656259298324585,
+    0.63505619764328
+  ],
+  "development_gap": {
+    "frozen_hold0": {
+      "hits": 521,
+      "events": 588,
+      "alerts": 973,
+      "uncredited": 381,
+      "exposure_periods": 1728.0,
+      "recall": 0.8860544217687075,
+      "uncredited_per_100_periods": 22.04861111111111,
+      "availability": 0.8798466435185185,
+      "median_lead": 13.0
+    },
+    "frozen_hold1": {
+      "hits": 520,
+      "events": 588,
+      "alerts": 693,
+      "uncredited": 103,
+      "exposure_periods": 1728.0,
+      "recall": 0.8843537414965986,
+      "uncredited_per_100_periods": 5.960648148148148,
+      "availability": 0.8798466435185185,
+      "median_lead": 13.0
+    },
+    "frozen_hold2": {
+      "hits": 520,
+      "events": 588,
+      "alerts": 664,
+      "uncredited": 74,
+      "exposure_periods": 1728.0,
+      "recall": 0.8843537414965986,
+      "uncredited_per_100_periods": 4.282407407407407,
+      "availability": 0.8798466435185185,
+      "median_lead": 13.0
+    },
+    "frozen_hold3": {
+      "hits": 520,
+      "events": 588,
+      "alerts": 662,
+      "uncredited": 72,
+      "exposure_periods": 1728.0,
+      "recall": 0.8843537414965986,
+      "uncredited_per_100_periods": 4.166666666666667,
+      "availability": 0.8798466435185185,
+      "median_lead": 13.0
+    }
+  },
+  "ordinary": {
+    "fixed_policy": {
+      "hits": 496,
+      "events": 563,
+      "alerts": 665,
+      "uncredited": 89,
+      "exposure_periods": 1728.0,
+      "recall": 0.8809946714031972,
+      "uncredited_per_100_periods": 5.150462962962963,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_recalibrated": {
+      "hits": 481,
+      "events": 563,
+      "alerts": 630,
+      "uncredited": 69,
+      "exposure_periods": 1728.0,
+      "recall": 0.8543516873889876,
+      "uncredited_per_100_periods": 3.9930555555555554,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "single_recalibrated": {
+      "hits": 461,
+      "events": 563,
+      "alerts": 606,
+      "uncredited": 68,
+      "exposure_periods": 1728.0,
+      "recall": 0.8188277087033747,
+      "uncredited_per_100_periods": 3.935185185185185,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "mixed_recalibrated": {
+      "hits": 467,
+      "events": 563,
+      "alerts": 628,
+      "uncredited": 81,
+      "exposure_periods": 1728.0,
+      "recall": 0.8294849023090586,
+      "uncredited_per_100_periods": 4.6875,
+      "availability": 1.0,
+      "median_lead": 14.0
+    },
+    "physics_recalibrated": {
+      "hits": 182,
+      "events": 563,
+      "alerts": 296,
+      "uncredited": 81,
+      "exposure_periods": 1728.0,
+      "recall": 0.32326820603907636,
+      "uncredited_per_100_periods": 4.6875,
+      "availability": 1.0,
+      "median_lead": 10.0
+    },
+    "frozen_hold0": {
+      "hits": 496,
+      "events": 563,
+      "alerts": 665,
+      "uncredited": 89,
+      "exposure_periods": 1728.0,
+      "recall": 0.8809946714031972,
+      "uncredited_per_100_periods": 5.150462962962963,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold1": {
+      "hits": 496,
+      "events": 563,
+      "alerts": 665,
+      "uncredited": 89,
+      "exposure_periods": 1728.0,
+      "recall": 0.8809946714031972,
+      "uncredited_per_100_periods": 5.150462962962963,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold2": {
+      "hits": 496,
+      "events": 563,
+      "alerts": 665,
+      "uncredited": 89,
+      "exposure_periods": 1728.0,
+      "recall": 0.8809946714031972,
+      "uncredited_per_100_periods": 5.150462962962963,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold3": {
+      "hits": 496,
+      "events": 563,
+      "alerts": 665,
+      "uncredited": 89,
+      "exposure_periods": 1728.0,
+      "recall": 0.8809946714031972,
+      "uncredited_per_100_periods": 5.150462962962963,
+      "availability": 1.0,
+      "median_lead": 13.0
+    }
+  },
+  "noise20": {
+    "fixed_policy": {
+      "hits": 458,
+      "events": 563,
+      "alerts": 616,
+      "uncredited": 84,
+      "exposure_periods": 1728.0,
+      "recall": 0.8134991119005328,
+      "uncredited_per_100_periods": 4.861111111111111,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_recalibrated": {
+      "hits": 423,
+      "events": 563,
+      "alerts": 557,
+      "uncredited": 67,
+      "exposure_periods": 1728.0,
+      "recall": 0.7513321492007105,
+      "uncredited_per_100_periods": 3.877314814814815,
+      "availability": 1.0,
+      "median_lead": 12.0
+    },
+    "single_recalibrated": {
+      "hits": 352,
+      "events": 563,
+      "alerts": 491,
+      "uncredited": 91,
+      "exposure_periods": 1728.0,
+      "recall": 0.6252220248667851,
+      "uncredited_per_100_periods": 5.266203703703703,
+      "availability": 1.0,
+      "median_lead": 8.0
+    },
+    "mixed_recalibrated": {
+      "hits": 242,
+      "events": 563,
+      "alerts": 414,
+      "uncredited": 132,
+      "exposure_periods": 1728.0,
+      "recall": 0.42984014209591476,
+      "uncredited_per_100_periods": 7.638888888888889,
+      "availability": 1.0,
+      "median_lead": 11.0
+    },
+    "physics_recalibrated": {
+      "hits": 387,
+      "events": 563,
+      "alerts": 521,
+      "uncredited": 69,
+      "exposure_periods": 1728.0,
+      "recall": 0.6873889875666075,
+      "uncredited_per_100_periods": 3.9930555555555554,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold0": {
+      "hits": 458,
+      "events": 563,
+      "alerts": 616,
+      "uncredited": 84,
+      "exposure_periods": 1728.0,
+      "recall": 0.8134991119005328,
+      "uncredited_per_100_periods": 4.861111111111111,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold1": {
+      "hits": 458,
+      "events": 563,
+      "alerts": 616,
+      "uncredited": 84,
+      "exposure_periods": 1728.0,
+      "recall": 0.8134991119005328,
+      "uncredited_per_100_periods": 4.861111111111111,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold2": {
+      "hits": 458,
+      "events": 563,
+      "alerts": 616,
+      "uncredited": 84,
+      "exposure_periods": 1728.0,
+      "recall": 0.8134991119005328,
+      "uncredited_per_100_periods": 4.861111111111111,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold3": {
+      "hits": 458,
+      "events": 563,
+      "alerts": 616,
+      "uncredited": 84,
+      "exposure_periods": 1728.0,
+      "recall": 0.8134991119005328,
+      "uncredited_per_100_periods": 4.861111111111111,
+      "availability": 1.0,
+      "median_lead": 13.0
+    }
+  },
+  "gap": {
+    "fixed_policy": {
+      "hits": 489,
+      "events": 563,
+      "alerts": 636,
+      "uncredited": 71,
+      "exposure_periods": 1728.0,
+      "recall": 0.8685612788632326,
+      "uncredited_per_100_periods": 4.108796296296297,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "frozen_recalibrated": {
+      "hits": 475,
+      "events": 563,
+      "alerts": 614,
+      "uncredited": 63,
+      "exposure_periods": 1728.0,
+      "recall": 0.8436944937833037,
+      "uncredited_per_100_periods": 3.6458333333333335,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "single_recalibrated": {
+      "hits": 459,
+      "events": 563,
+      "alerts": 585,
+      "uncredited": 54,
+      "exposure_periods": 1728.0,
+      "recall": 0.8152753108348135,
+      "uncredited_per_100_periods": 3.125,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "mixed_recalibrated": {
+      "hits": 465,
+      "events": 563,
+      "alerts": 613,
+      "uncredited": 73,
+      "exposure_periods": 1728.0,
+      "recall": 0.8259325044404974,
+      "uncredited_per_100_periods": 4.224537037037037,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "physics_recalibrated": {
+      "hits": 381,
+      "events": 563,
+      "alerts": 533,
+      "uncredited": 87,
+      "exposure_periods": 1728.0,
+      "recall": 0.6767317939609236,
+      "uncredited_per_100_periods": 5.034722222222222,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "frozen_hold0": {
+      "hits": 492,
+      "events": 563,
+      "alerts": 917,
+      "uncredited": 349,
+      "exposure_periods": 1728.0,
+      "recall": 0.8738898756660746,
+      "uncredited_per_100_periods": 20.19675925925926,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "frozen_hold1": {
+      "hits": 489,
+      "events": 563,
+      "alerts": 657,
+      "uncredited": 92,
+      "exposure_periods": 1728.0,
+      "recall": 0.8685612788632326,
+      "uncredited_per_100_periods": 5.324074074074074,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "frozen_hold2": {
+      "hits": 489,
+      "events": 563,
+      "alerts": 638,
+      "uncredited": 73,
+      "exposure_periods": 1728.0,
+      "recall": 0.8685612788632326,
+      "uncredited_per_100_periods": 4.224537037037037,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    },
+    "frozen_hold3": {
+      "hits": 489,
+      "events": 563,
+      "alerts": 636,
+      "uncredited": 71,
+      "exposure_periods": 1728.0,
+      "recall": 0.8685612788632326,
+      "uncredited_per_100_periods": 4.108796296296297,
+      "availability": 0.8821252893518519,
+      "median_lead": 13.0
+    }
+  },
+  "irregular": {
+    "fixed_policy": {
+      "hits": 487,
+      "events": 563,
+      "alerts": 659,
+      "uncredited": 91,
+      "exposure_periods": 1728.0,
+      "recall": 0.8650088809946714,
+      "uncredited_per_100_periods": 5.266203703703703,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_recalibrated": {
+      "hits": 448,
+      "events": 563,
+      "alerts": 585,
+      "uncredited": 61,
+      "exposure_periods": 1728.0,
+      "recall": 0.7957371225577264,
+      "uncredited_per_100_periods": 3.5300925925925926,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "single_recalibrated": {
+      "hits": 434,
+      "events": 563,
+      "alerts": 602,
+      "uncredited": 97,
+      "exposure_periods": 1728.0,
+      "recall": 0.7708703374777975,
+      "uncredited_per_100_periods": 5.613425925925926,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "mixed_recalibrated": {
+      "hits": 378,
+      "events": 563,
+      "alerts": 540,
+      "uncredited": 96,
+      "exposure_periods": 1728.0,
+      "recall": 0.6714031971580817,
+      "uncredited_per_100_periods": 5.555555555555555,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "physics_recalibrated": {
+      "hits": 181,
+      "events": 563,
+      "alerts": 284,
+      "uncredited": 70,
+      "exposure_periods": 1728.0,
+      "recall": 0.32149200710479575,
+      "uncredited_per_100_periods": 4.050925925925926,
+      "availability": 1.0,
+      "median_lead": 11.0
+    },
+    "frozen_hold0": {
+      "hits": 487,
+      "events": 563,
+      "alerts": 659,
+      "uncredited": 91,
+      "exposure_periods": 1728.0,
+      "recall": 0.8650088809946714,
+      "uncredited_per_100_periods": 5.266203703703703,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold1": {
+      "hits": 487,
+      "events": 563,
+      "alerts": 659,
+      "uncredited": 91,
+      "exposure_periods": 1728.0,
+      "recall": 0.8650088809946714,
+      "uncredited_per_100_periods": 5.266203703703703,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold2": {
+      "hits": 487,
+      "events": 563,
+      "alerts": 659,
+      "uncredited": 91,
+      "exposure_periods": 1728.0,
+      "recall": 0.8650088809946714,
+      "uncredited_per_100_periods": 5.266203703703703,
+      "availability": 1.0,
+      "median_lead": 13.0
+    },
+    "frozen_hold3": {
+      "hits": 487,
+      "events": 563,
+      "alerts": 659,
+      "uncredited": 91,
+      "exposure_periods": 1728.0,
+      "recall": 0.8650088809946714,
+      "uncredited_per_100_periods": 5.266203703703703,
+      "availability": 1.0,
+      "median_lead": 13.0
+    }
+  }
+}

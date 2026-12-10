@@ -1,0 +1,7 @@
+{
+  "calibration_lock_sha256": "e43a505f14bdebfe4063e3f4e1fe55d2fab32f5bd7eaa0acfaaa78ba37e6eb6d",
+  "development_counts_sha256": "656b67e988b14ffbcc728cfc65ad55b35fb2df4019bd49f989be7f2fee8d7ca2",
+  "arm": "physics_features",
+  "recurrent_length_choice": "gru16",
+  "compiled_forecast_verified": true
+}

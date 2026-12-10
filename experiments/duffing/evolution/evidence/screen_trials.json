@@ -1,0 +1,4486 @@
+[
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 16,
+      "history": 16,
+      "features": "spf",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.1238331376959776,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9297432601451874,
+          0.8583016329341464
+        ],
+        [
+          0.7708711425463358,
+          0.7339627610312568
+        ],
+        [
+          0.6542567114035288,
+          0.6440941360261705
+        ]
+      ],
+      "seconds": 0.7738056000089273,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 33,
+        "events": 193,
+        "recall": 0.17098445595854922,
+        "uncredited": 24,
+        "uncredited_per100": 4.166666666666667,
+        "alerts": 62,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 6.0
+      },
+      "shifted": {
+        "hits": 16,
+        "events": 183,
+        "recall": 0.08743169398907104,
+        "uncredited": 25,
+        "uncredited_per100": 4.340277777777778,
+        "alerts": 44,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 6.0
+      },
+      "brier": 0.17907851573254238,
+      "threshold": 0.4375817793607712
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 16,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.0031832450483057113,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9732598265012106,
+          0.896010074350569
+        ],
+        [
+          0.8014419029156367,
+          0.7622947229279412
+        ],
+        [
+          0.6765719503164291,
+          0.6673520604769388
+        ]
+      ],
+      "seconds": 0.6238629000145011,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 3,
+        "events": 193,
+        "recall": 0.015544041450777202,
+        "uncredited": 15,
+        "uncredited_per100": 2.6041666666666665,
+        "alerts": 19,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.0
+      },
+      "shifted": {
+        "hits": 3,
+        "events": 183,
+        "recall": 0.01639344262295082,
+        "uncredited": 7,
+        "uncredited_per100": 1.2152777777777777,
+        "alerts": 10,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 8.0
+      },
+      "brier": 0.1902457690934368,
+      "threshold": 0.45745365522801884
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 24,
+      "history": 16,
+      "features": "spf",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.03606742025128026,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.234691729148229,
+          1.1250609821743436
+        ],
+        [
+          1.0073649436235428,
+          0.9346950650215149
+        ],
+        [
+          0.8216794480880102,
+          0.7876733475261264
+        ]
+      ],
+      "seconds": 0.9319619000016246,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 2,
+        "events": 193,
+        "recall": 0.010362694300518135,
+        "uncredited": 33,
+        "uncredited_per100": 5.729166666666667,
+        "alerts": 35,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 18,
+        "uncredited_per100": 3.125,
+        "alerts": 18,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.21475046546617046,
+      "threshold": 0.36440675199031836
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 24,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.024240330102588515,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.255129297574361,
+          1.1299268404642742
+        ],
+        [
+          1.0064936727285385,
+          0.9188190566168891
+        ],
+        [
+          0.8025848170121511,
+          0.7539101971520318
+        ]
+      ],
+      "seconds": 0.9047583999927156,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 12,
+        "events": 193,
+        "recall": 0.06217616580310881,
+        "uncredited": 26,
+        "uncredited_per100": 4.513888888888889,
+        "alerts": 40,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "shifted": {
+        "hits": 2,
+        "events": 183,
+        "recall": 0.01092896174863388,
+        "uncredited": 16,
+        "uncredited_per100": 2.7777777777777777,
+        "alerts": 19,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "brier": 0.19999314281454067,
+      "threshold": 0.3710829913616183
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "spf",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.6213074405559346,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.049935777982076,
+          0.9203588234053718
+        ],
+        [
+          0.8122941255569458,
+          0.7425649033652412
+        ],
+        [
+          0.6411979794502258,
+          0.6356994840833876
+        ]
+      ],
+      "seconds": 0.9348348999919835,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 149,
+        "events": 193,
+        "recall": 0.772020725388601,
+        "uncredited": 16,
+        "uncredited_per100": 2.7777777777777777,
+        "alerts": 188,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "shifted": {
+        "hits": 132,
+        "events": 183,
+        "recall": 0.7213114754098361,
+        "uncredited": 71,
+        "uncredited_per100": 12.32638888888889,
+        "alerts": 224,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.17574422340098772,
+      "threshold": 0.306534406542778
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.7094434033797931,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0411741187175114,
+          0.9004321893056234
+        ],
+        [
+          0.7893264641364416,
+          0.709411727057563
+        ],
+        [
+          0.608300119638443,
+          0.5929962264166938
+        ]
+      ],
+      "seconds": 0.9293420999892987,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 169,
+        "events": 193,
+        "recall": 0.8756476683937824,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 217,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 149,
+        "events": 183,
+        "recall": 0.8142076502732241,
+        "uncredited": 76,
+        "uncredited_per100": 13.194444444444445,
+        "alerts": 249,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.15637758671794,
+      "threshold": 0.34145283077074134
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 48,
+      "history": 16,
+      "features": "spf",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.16766399917201208,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.1274583985408146,
+          0.9831626878844367
+        ],
+        [
+          0.8342907180388769,
+          0.7671643959151374
+        ],
+        [
+          0.6489037026961645,
+          0.6804967919985453
+        ]
+      ],
+      "seconds": 1.249332899984438,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 28,
+        "events": 193,
+        "recall": 0.14507772020725387,
+        "uncredited": 72,
+        "uncredited_per100": 12.5,
+        "alerts": 102,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.0
+      },
+      "shifted": {
+        "hits": 23,
+        "events": 183,
+        "recall": 0.12568306010928962,
+        "uncredited": 54,
+        "uncredited_per100": 9.375,
+        "alerts": 79,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 5.0
+      },
+      "brier": 0.17672338344978458,
+      "threshold": 0.3900673651695253
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 48,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.0171729241719807,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0858740309874217,
+          0.948152482509613
+        ],
+        [
+          0.8006028930346171,
+          0.7436106271213956
+        ],
+        [
+          0.6272443681955338,
+          0.6539707581202189
+        ]
+      ],
+      "seconds": 1.241240100003779,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 0,
+        "events": 193,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.171729241719807,
+      "threshold": "inf"
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "spf",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.667226816013744,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0515636652708054,
+          0.9231585065523783
+        ],
+        [
+          0.8178175091743469,
+          0.7484955655203925
+        ],
+        [
+          0.6495529562234879,
+          0.6387877994113498
+        ]
+      ],
+      "seconds": 0.4993867000157479,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 156,
+        "events": 193,
+        "recall": 0.8082901554404145,
+        "uncredited": 19,
+        "uncredited_per100": 3.298611111111111,
+        "alerts": 199,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "shifted": {
+        "hits": 135,
+        "events": 183,
+        "recall": 0.7377049180327869,
+        "uncredited": 65,
+        "uncredited_per100": 11.284722222222221,
+        "alerts": 220,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.1737413133400078,
+      "threshold": 0.3221066445112229
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.7332419419495682,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0428373763958614,
+          0.9033597509066263
+        ],
+        [
+          0.7951088945070902,
+          0.7159218986829122
+        ],
+        [
+          0.6173324485619863,
+          0.5972034864955478
+        ]
+      ],
+      "seconds": 0.4984619000169914,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 170,
+        "events": 193,
+        "recall": 0.8808290155440415,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 217,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 151,
+        "events": 183,
+        "recall": 0.825136612021858,
+        "uncredited": 70,
+        "uncredited_per100": 12.152777777777779,
+        "alerts": 243,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.15438482361709088,
+      "threshold": 0.35779169020445456
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 12,
+      "features": "spf",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.655350556534704,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0503701170285542,
+          0.9210556215710111
+        ],
+        [
+          0.8137344568967819,
+          0.7441851629151238
+        ],
+        [
+          0.6434883872667948,
+          0.6363710893525018
+        ]
+      ],
+      "seconds": 0.7050269999890588,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 153,
+        "events": 193,
+        "recall": 0.7927461139896373,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 193,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "shifted": {
+        "hits": 137,
+        "events": 183,
+        "recall": 0.7486338797814208,
+        "uncredited": 67,
+        "uncredited_per100": 11.631944444444445,
+        "alerts": 224,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.17503150482057472,
+      "threshold": 0.31156167685985564
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 12,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.7255427052777553,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0415997505187988,
+          0.9011415772967868
+        ],
+        [
+          0.7908094028631846,
+          0.7111862103144327
+        ],
+        [
+          0.6107738465070724,
+          0.5940320160653856
+        ]
+      ],
+      "seconds": 0.7074067000066862,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 171,
+        "events": 193,
+        "recall": 0.8860103626943006,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 218,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 151,
+        "events": 183,
+        "recall": 0.825136612021858,
+        "uncredited": 74,
+        "uncredited_per100": 12.847222222222221,
+        "alerts": 249,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.1556809468119039,
+      "threshold": 0.34629523676374685
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "history",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.009351826478708872,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0364785840113957,
+          1.0023822916878595
+        ],
+        [
+          0.943634902437528,
+          0.9358616007698907
+        ],
+        [
+          0.8497168769439062,
+          0.8743243349923028
+        ]
+      ],
+      "seconds": 0.9362575999984983,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 54,
+        "events": 193,
+        "recall": 0.27979274611398963,
+        "uncredited": 57,
+        "uncredited_per100": 9.895833333333334,
+        "alerts": 124,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 36,
+        "events": 183,
+        "recall": 0.19672131147540983,
+        "uncredited": 57,
+        "uncredited_per100": 9.895833333333334,
+        "alerts": 101,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.21053417511777792,
+      "threshold": 0.2665276601910591
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.7327621022617099,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0413557489713032,
+          0.9006130894025167
+        ],
+        [
+          0.7895497232675552,
+          0.709616932604048
+        ],
+        [
+          0.6085862020651499,
+          0.5932259625858731
+        ]
+      ],
+      "seconds": 1.00323090000893,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 170,
+        "events": 193,
+        "recall": 0.8808290155440415,
+        "uncredited": 19,
+        "uncredited_per100": 3.298611111111111,
+        "alerts": 216,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 148,
+        "events": 183,
+        "recall": 0.8087431693989071,
+        "uncredited": 68,
+        "uncredited_per100": 11.805555555555555,
+        "alerts": 240,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.156493671315345,
+      "threshold": 0.34091615676879883
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "cheb",
+      "head": 17,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.03345350505262844,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.490957419077555,
+          2.3494994375440807
+        ],
+        [
+          2.1203264196713767,
+          2.0012031263775296
+        ],
+        [
+          1.7192792097727458,
+          1.6146749125586615
+        ]
+      ],
+      "seconds": 0.9573605000041425,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 11,
+        "events": 193,
+        "recall": 0.05699481865284974,
+        "uncredited": 41,
+        "uncredited_per100": 7.118055555555555,
+        "alerts": 55,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 6.0
+      },
+      "shifted": {
+        "hits": 6,
+        "events": 183,
+        "recall": 0.03278688524590164,
+        "uncredited": 24,
+        "uncredited_per100": 4.166666666666667,
+        "alerts": 32,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.5
+      },
+      "brier": 0.2002242201304636,
+      "threshold": 0.7546971347928049
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "spf",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.5900346897700888,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.045044521490733,
+          0.9222724239031473
+        ],
+        [
+          0.8140179465214411,
+          0.7457001474168565
+        ],
+        [
+          0.6508840620517731,
+          0.6363139152526855
+        ]
+      ],
+      "seconds": 0.9388111000007484,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 143,
+        "events": 193,
+        "recall": 0.7409326424870466,
+        "uncredited": 15,
+        "uncredited_per100": 2.6041666666666665,
+        "alerts": 182,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "shifted": {
+        "hits": 129,
+        "events": 183,
+        "recall": 0.7049180327868853,
+        "uncredited": 73,
+        "uncredited_per100": 12.67361111111111,
+        "alerts": 222,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.17433464321901423,
+      "threshold": 0.3151173830032349
+    }
+  },
+  {
+    "family": "controlled_sweep",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.6859111019215434,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0377368082602818,
+          0.9023582273059421
+        ],
+        [
+          0.7930935521920522,
+          0.7128564053111606
+        ],
+        [
+          0.6206995844841003,
+          0.5942879517873129
+        ]
+      ],
+      "seconds": 0.9574855999962892,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 164,
+        "events": 193,
+        "recall": 0.8497409326424871,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 211,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 144,
+        "events": 183,
+        "recall": 0.7868852459016393,
+        "uncredited": 75,
+        "uncredited_per100": 13.020833333333334,
+        "alerts": 242,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.5
+      },
+      "brier": 0.15502215361646995,
+      "threshold": 0.3495155085688052
+    }
+  },
+  {
+    "family": "GA_random_shared_start",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 17,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.0038312305717108364,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.4977675080299377,
+          2.3539513217078314
+        ],
+        [
+          2.1389139691988626,
+          2.0154080788294473
+        ],
+        [
+          1.7610163688659668,
+          1.6594496303134494
+        ]
+      ],
+      "seconds": 0.526810099981958,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 11,
+        "events": 193,
+        "recall": 0.05699481865284974,
+        "uncredited": 33,
+        "uncredited_per100": 5.729166666666667,
+        "alerts": 47,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.0
+      },
+      "shifted": {
+        "hits": 5,
+        "events": 183,
+        "recall": 0.0273224043715847,
+        "uncredited": 23,
+        "uncredited_per100": 3.9930555555555554,
+        "alerts": 29,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 9.0
+      },
+      "brier": 0.21450118082696135,
+      "threshold": 0.760862399339676
+    }
+  },
+  {
+    "family": "GA_random_shared_start",
+    "cfg": {
+      "width": 24,
+      "history": 16,
+      "features": "history",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.3615020642374849,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0695824921131134,
+          1.0430242353015475
+        ],
+        [
+          0.9970348725716273,
+          0.9828686184353299
+        ],
+        [
+          0.9147250801324844,
+          0.9146518508593241
+        ]
+      ],
+      "seconds": 0.9163791000028141,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 6,
+        "events": 193,
+        "recall": 0.031088082901554404,
+        "uncredited": 49,
+        "uncredited_per100": 8.506944444444445,
+        "alerts": 64,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.5
+      },
+      "shifted": {
+        "hits": 64,
+        "events": 183,
+        "recall": 0.34972677595628415,
+        "uncredited": 168,
+        "uncredited_per100": 29.166666666666668,
+        "alerts": 242,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.5
+      },
+      "brier": 0.20910564708194646,
+      "threshold": 0.2929087234288454
+    }
+  },
+  {
+    "family": "GA_random_shared_start",
+    "cfg": {
+      "width": 16,
+      "history": 12,
+      "features": "history",
+      "head": 17,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.03932754906071467,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.778031051158905,
+          2.7460285557640924
+        ],
+        [
+          2.6714479327201843,
+          2.6514935758378773
+        ],
+        [
+          2.551214893658956,
+          2.53680419921875
+        ]
+      ],
+      "seconds": 0.5158322000061162,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 0,
+        "events": 193,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.3932754906071467,
+      "threshold": 0.7490668976306916
+    }
+  },
+  {
+    "family": "GA_random_shared_start",
+    "cfg": {
+      "width": 16,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.0074626248049275735,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.970741018652916,
+          0.8964972363577949
+        ],
+        [
+          0.8069837987422943,
+          0.7629669374889798
+        ],
+        [
+          0.6894341707229614,
+          0.6670993301603529
+        ]
+      ],
+      "seconds": 0.6307306999806315,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 5,
+        "events": 193,
+        "recall": 0.025906735751295335,
+        "uncredited": 25,
+        "uncredited_per100": 4.340277777777778,
+        "alerts": 31,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "shifted": {
+        "hits": 5,
+        "events": 183,
+        "recall": 0.0273224043715847,
+        "uncredited": 13,
+        "uncredited_per100": 2.2569444444444446,
+        "alerts": 20,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.1893959496346904,
+      "threshold": 0.4550925734639167
+    }
+  },
+  {
+    "family": "GA_random_shared_start",
+    "cfg": {
+      "width": 48,
+      "history": 8,
+      "features": "cheb",
+      "head": 17,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.016115908630516297,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.6245193084081015,
+          2.40804484155443
+        ],
+        [
+          2.1636062065760293,
+          1.940076510111491
+        ],
+        [
+          1.5965852439403534,
+          1.4548190832138062
+        ]
+      ],
+      "seconds": 0.6760245000186842,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 0,
+        "events": 193,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.16115908630516296,
+      "threshold": "inf"
+    }
+  },
+  {
+    "family": "GA_random_shared_start",
+    "cfg": {
+      "width": 24,
+      "history": 16,
+      "features": "history",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.4766946424619096,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.068989525238673,
+          1.0426181024975247
+        ],
+        [
+          0.9978893647591273,
+          0.9814832939041985
+        ],
+        [
+          0.9157079458236694,
+          0.9133726954460144
+        ]
+      ],
+      "seconds": 0.948400599998422,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 61,
+        "events": 193,
+        "recall": 0.3160621761658031,
+        "uncredited": 159,
+        "uncredited_per100": 27.604166666666668,
+        "alerts": 229,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 8.0
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.20963181969681696,
+      "threshold": 0.2899500046670437
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 48,
+      "history": 8,
+      "features": "history",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.011125266198190379,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0015882551670074,
+          0.9599946737289429
+        ],
+        [
+          0.8704908589522043,
+          0.8684088918897841
+        ],
+        [
+          0.7706450372934341,
+          0.8429091506534152
+        ]
+      ],
+      "seconds": 0.6953025999828242,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 10,
+        "events": 193,
+        "recall": 0.05181347150259067,
+        "uncredited": 29,
+        "uncredited_per100": 5.034722222222222,
+        "alerts": 48,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 16,
+        "uncredited_per100": 2.7777777777777777,
+        "alerts": 24,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.21537865278493554,
+      "threshold": 0.2301908899843693
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 24,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.018887850662116918,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.2551621794700623,
+          1.1307124826643202
+        ],
+        [
+          1.0079903602600098,
+          0.9214994443787469
+        ],
+        [
+          0.806558147072792,
+          0.7591711481412252
+        ]
+      ],
+      "seconds": 0.5298640999826603,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 11,
+        "events": 193,
+        "recall": 0.05699481865284974,
+        "uncredited": 27,
+        "uncredited_per100": 4.6875,
+        "alerts": 39,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "shifted": {
+        "hits": 1,
+        "events": 183,
+        "recall": 0.00546448087431694,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 19,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "brier": 0.20071349768246347,
+      "threshold": 0.3704111407697207
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 16,
+      "history": 12,
+      "features": "spf",
+      "head": 17,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.029363681089395823,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.84056548277537,
+          2.694167561001248
+        ],
+        [
+          2.525159696737925,
+          2.402396069632636
+        ],
+        [
+          2.2156359354654946,
+          2.1165116363101535
+        ]
+      ],
+      "seconds": 0.5055434000096284,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 0,
+        "events": 193,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.2936368108939582,
+      "threshold": "inf"
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 48,
+      "history": 16,
+      "features": "history",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.5205537388304136,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0040316383043926,
+          0.9570793178346422
+        ],
+        [
+          0.869721382856369,
+          0.8633797764778137
+        ],
+        [
+          0.7667401929696401,
+          0.8527953094906278
+        ]
+      ],
+      "seconds": 1.2730879000155255,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 17,
+        "events": 193,
+        "recall": 0.08808290155440414,
+        "uncredited": 115,
+        "uncredited_per100": 19.96527777777778,
+        "alerts": 140,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "shifted": {
+        "hits": 30,
+        "events": 183,
+        "recall": 0.16393442622950818,
+        "uncredited": 93,
+        "uncredited_per100": 16.145833333333332,
+        "alerts": 132,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "brier": 0.21903424021104098,
+      "threshold": 0.2182720323652029
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.7469023515087945,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0430184851090114,
+          0.9035392469829984
+        ],
+        [
+          0.7953278919061025,
+          0.7161204020182291
+        ],
+        [
+          0.6176025867462158,
+          0.5974205467436049
+        ]
+      ],
+      "seconds": 0.5185082999814767,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 170,
+        "events": 193,
+        "recall": 0.8808290155440415,
+        "uncredited": 18,
+        "uncredited_per100": 3.125,
+        "alerts": 215,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 151,
+        "events": 183,
+        "recall": 0.825136612021858,
+        "uncredited": 65,
+        "uncredited_per100": 11.284722222222221,
+        "alerts": 239,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.15449947802482822,
+      "threshold": 0.3572362187116043
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 48,
+      "history": 8,
+      "features": "spf",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.17585494978386032,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.1283979813257854,
+          0.9853847357961867
+        ],
+        [
+          0.8384677668412527,
+          0.7716187834739685
+        ],
+        [
+          0.6522464205821356,
+          0.6788671745194329
+        ]
+      ],
+      "seconds": 0.6996861000079662,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 28,
+        "events": 193,
+        "recall": 0.14507772020725387,
+        "uncredited": 74,
+        "uncredited_per100": 12.847222222222221,
+        "alerts": 104,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.0
+      },
+      "shifted": {
+        "hits": 24,
+        "events": 183,
+        "recall": 0.13114754098360656,
+        "uncredited": 54,
+        "uncredited_per100": 9.375,
+        "alerts": 80,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 5.0
+      },
+      "brier": 0.1761960726283766,
+      "threshold": 0.3924791012704373
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 48,
+      "history": 12,
+      "features": "history",
+      "head": 17,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.7141654528765877,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.771697203318278,
+          2.650956710179647
+        ],
+        [
+          2.4895421067873635,
+          2.3031430509355335
+        ],
+        [
+          1.9146873255570729,
+          1.6930214564005535
+        ]
+      ],
+      "seconds": 0.9892992999812122,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 115,
+        "events": 193,
+        "recall": 0.5958549222797928,
+        "uncredited": 237,
+        "uncredited_per100": 41.145833333333336,
+        "alerts": 367,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 50,
+        "events": 183,
+        "recall": 0.273224043715847,
+        "uncredited": 72,
+        "uncredited_per100": 12.5,
+        "alerts": 128,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.2170894265899964,
+      "threshold": 0.40204566814005377
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 64,
+      "history": 16,
+      "features": "spf",
+      "head": 17,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.019299698440559135,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.415615518887838,
+          2.203366279602051
+        ],
+        [
+          1.889919509490331,
+          1.631071964899699
+        ],
+        [
+          1.3132300277551014,
+          1.487798121240404
+        ]
+      ],
+      "seconds": 1.7881221999996342,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 0,
+        "events": 193,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.19299698440559135,
+      "threshold": "inf"
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 12,
+      "history": 8,
+      "features": "spf",
+      "head": 17,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.2882454488289333,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.541818122069041,
+          2.4006455739339194
+        ],
+        [
+          2.2700360814730325,
+          2.158141983879937
+        ],
+        [
+          2.0164071520169577,
+          1.9369930426279705
+        ]
+      ],
+      "seconds": 0.4302231000037864,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 66,
+        "events": 193,
+        "recall": 0.34196891191709844,
+        "uncredited": 23,
+        "uncredited_per100": 3.9930555555555554,
+        "alerts": 99,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "shifted": {
+        "hits": 51,
+        "events": 183,
+        "recall": 0.2786885245901639,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 76,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.3157532752373806,
+      "threshold": 0.7628017564117908
+    }
+  },
+  {
+    "family": "random_discrete",
+    "cfg": {
+      "width": 24,
+      "history": 12,
+      "features": "spf",
+      "head": 17,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.7116482311257781,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.44119801123937,
+          2.2693571779463024
+        ],
+        [
+          2.133762627840042,
+          1.9897779491212633
+        ],
+        [
+          1.8256695469220479,
+          1.7086035278108385
+        ]
+      ],
+      "seconds": 0.7476731000060681,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 179,
+        "events": 193,
+        "recall": 0.927461139896373,
+        "uncredited": 31,
+        "uncredited_per100": 5.381944444444445,
+        "alerts": 234,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 9.0
+      },
+      "shifted": {
+        "hits": 154,
+        "events": 183,
+        "recall": 0.8415300546448088,
+        "uncredited": 83,
+        "uncredited_per100": 14.409722222222221,
+        "alerts": 259,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 9.0
+      },
+      "brier": 0.2636202893254731,
+      "threshold": 0.7648493647575378
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 24,
+      "history": 8,
+      "features": "direct",
+      "head": 17,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.6743345007060979,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.5137048761049905,
+          2.3291038142310247
+        ],
+        [
+          2.188035170237223,
+          2.0323411491182117
+        ],
+        [
+          1.8630458116531372,
+          1.7380125390158758
+        ]
+      ],
+      "seconds": 0.5206339000142179,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 175,
+        "events": 193,
+        "recall": 0.9067357512953368,
+        "uncredited": 30,
+        "uncredited_per100": 5.208333333333333,
+        "alerts": 227,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 9.0
+      },
+      "shifted": {
+        "hits": 145,
+        "events": 183,
+        "recall": 0.7923497267759563,
+        "uncredited": 87,
+        "uncredited_per100": 15.104166666666666,
+        "alerts": 249,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 9.0
+      },
+      "brier": 0.27131767007455704,
+      "threshold": 0.7708278477191925
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 24,
+      "history": 16,
+      "features": "cheb",
+      "head": 17,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.6828290418304784,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.5136581659317017,
+          2.3285212781694202
+        ],
+        [
+          2.186261475086212,
+          2.029582222302755
+        ],
+        [
+          1.8571442266305287,
+          1.7276855044894748
+        ]
+      ],
+      "seconds": 0.9192074000020511,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 175,
+        "events": 193,
+        "recall": 0.9067357512953368,
+        "uncredited": 32,
+        "uncredited_per100": 5.555555555555555,
+        "alerts": 230,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 9.0
+      },
+      "shifted": {
+        "hits": 146,
+        "events": 183,
+        "recall": 0.7978142076502732,
+        "uncredited": 81,
+        "uncredited_per100": 14.0625,
+        "alerts": 245,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 9.0
+      },
+      "brier": 0.26799794189086207,
+      "threshold": 0.769171235114336
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 48,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.0168279257490652,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0828025092681248,
+          0.9515998231040107
+        ],
+        [
+          0.8084520101547241,
+          0.7475681172476875
+        ],
+        [
+          0.6427117685476939,
+          0.6479117009374831
+        ]
+      ],
+      "seconds": 0.6499177000077907,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 0,
+        "events": 193,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.16827925749065198,
+      "threshold": "inf"
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 32,
+      "history": 16,
+      "features": "direct",
+      "head": 17,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.03682078740427452,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.490955034891764,
+          2.3495017687479653
+        ],
+        [
+          2.120322128136953,
+          2.0012065966924033
+        ],
+        [
+          1.7192721366882324,
+          1.6146745814217462
+        ]
+      ],
+      "seconds": 0.9475363999954425,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 10,
+        "events": 193,
+        "recall": 0.05181347150259067,
+        "uncredited": 41,
+        "uncredited_per100": 7.118055555555555,
+        "alerts": 54,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 5.0
+      },
+      "shifted": {
+        "hits": 6,
+        "events": 183,
+        "recall": 0.03278688524590164,
+        "uncredited": 24,
+        "uncredited_per100": 4.166666666666667,
+        "alerts": 32,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.5
+      },
+      "brier": 0.20021828717024043,
+      "threshold": 0.7547461251914501
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 24,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.052699298830802294,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.2493205964565277,
+          1.13068687915802
+        ],
+        [
+          1.0072307387987773,
+          0.9203074508243136
+        ],
+        [
+          0.8102093189954758,
+          0.7541550132963393
+        ]
+      ],
+      "seconds": 0.914343899989035,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 17,
+        "events": 193,
+        "recall": 0.08808290155440414,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 39,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "shifted": {
+        "hits": 8,
+        "events": 183,
+        "recall": 0.04371584699453552,
+        "uncredited": 14,
+        "uncredited_per100": 2.4305555555555554,
+        "alerts": 23,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "brier": 0.19855133627647828,
+      "threshold": 0.37918710738420575
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 64,
+      "history": 8,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.013833539307206606,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.032623142004013,
+          0.904699895117018
+        ],
+        [
+          0.7519969691832861,
+          0.6906701525052389
+        ],
+        [
+          0.5952825645605723,
+          0.5852550201945834
+        ]
+      ],
+      "seconds": 0.8871555000077933,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 65,
+        "events": 193,
+        "recall": 0.33678756476683935,
+        "uncredited": 62,
+        "uncredited_per100": 10.76388888888889,
+        "alerts": 134,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.0
+      },
+      "shifted": {
+        "hits": 40,
+        "events": 183,
+        "recall": 0.2185792349726776,
+        "uncredited": 75,
+        "uncredited_per100": 13.020833333333334,
+        "alerts": 117,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 6.0
+      },
+      "brier": 0.14326313646089334,
+      "threshold": 0.5158724373579028
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 24,
+      "history": 16,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": 0.024229264172144716,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.2553992172082264,
+          1.1301752858691745
+        ],
+        [
+          1.0067935138940811,
+          0.9190829594930013
+        ],
+        [
+          0.8029080082972845,
+          0.7541719608836703
+        ]
+      ],
+      "seconds": 0.9024057000060566,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 12,
+        "events": 193,
+        "recall": 0.06217616580310881,
+        "uncredited": 26,
+        "uncredited_per100": 4.513888888888889,
+        "alerts": 40,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "shifted": {
+        "hits": 2,
+        "events": 183,
+        "recall": 0.01092896174863388,
+        "uncredited": 16,
+        "uncredited_per100": 2.7777777777777777,
+        "alerts": 19,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 4.0
+      },
+      "brier": 0.20010380211897866,
+      "threshold": 0.371166776865721
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 64,
+      "history": 16,
+      "features": "cheb",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.013510272271574012,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.031525229414304,
+          0.9017870426177979
+        ],
+        [
+          0.7441562662521998,
+          0.6845501926210191
+        ],
+        [
+          0.591379851102829,
+          0.5812250110838149
+        ]
+      ],
+      "seconds": 1.6774505999928806,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 62,
+        "events": 193,
+        "recall": 0.32124352331606215,
+        "uncredited": 60,
+        "uncredited_per100": 10.416666666666666,
+        "alerts": 129,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.0
+      },
+      "shifted": {
+        "hits": 37,
+        "events": 183,
+        "recall": 0.20218579234972678,
+        "uncredited": 73,
+        "uncredited_per100": 12.67361111111111,
+        "alerts": 112,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 6.0
+      },
+      "brier": 0.13786714749418819,
+      "threshold": 0.5626291991770269
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 64,
+      "history": 8,
+      "features": "direct",
+      "head": 17,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.03375337634071968,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          2.429497241973877,
+          2.201229201422797
+        ],
+        [
+          1.9154824912548065,
+          1.6805338727103338
+        ],
+        [
+          1.3615615765253704,
+          1.4227018886142306
+        ]
+      ],
+      "seconds": 0.8770001000084449,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 0,
+        "events": 193,
+        "recall": 0.0,
+        "uncredited": 32,
+        "uncredited_per100": 5.555555555555555,
+        "alerts": 32,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "shifted": {
+        "hits": 0,
+        "events": 183,
+        "recall": 0.0,
+        "uncredited": 0,
+        "uncredited_per100": 0.0,
+        "alerts": 0,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": null
+      },
+      "brier": 0.1750337634071969,
+      "threshold": 0.5012724384665492
+    }
+  },
+  {
+    "family": "genetic",
+    "cfg": {
+      "width": 64,
+      "history": 16,
+      "features": "direct",
+      "head": 3,
+      "augmentation": true,
+      "log_lr": -3.0,
+      "log_wd": -7.0,
+      "log_positive_weight": 0.0
+    },
+    "objective": -0.01578970720288196,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0315368125836055,
+          0.9018136858940125
+        ],
+        [
+          0.744176596403122,
+          0.6845979425642226
+        ],
+        [
+          0.5913988798856735,
+          0.5812692311074998
+        ]
+      ],
+      "seconds": 1.7023499000060838,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 61,
+        "events": 193,
+        "recall": 0.3160621761658031,
+        "uncredited": 60,
+        "uncredited_per100": 10.416666666666666,
+        "alerts": 128,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 7.0
+      },
+      "shifted": {
+        "hits": 39,
+        "events": 183,
+        "recall": 0.21311475409836064,
+        "uncredited": 74,
+        "uncredited_per100": 12.847222222222221,
+        "alerts": 115,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 6.0
+      },
+      "brier": 0.13789035645080258,
+      "threshold": 0.5618970733880999
+    }
+  },
+  {
+    "family": "DE_random_shared_start",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.9014148920805254,
+      "log_wd": -4.0151619439679145,
+      "log_positive_weight": 0.07920315988532917
+    },
+    "objective": 0.7465135170366839,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0066751043001811,
+          0.8504690594143338
+        ],
+        [
+          0.7336405615011851,
+          0.6462418172094557
+        ],
+        [
+          0.5643363098303477,
+          0.5364895198080275
+        ]
+      ],
+      "seconds": 0.49032129999250174,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 176,
+        "events": 193,
+        "recall": 0.9119170984455959,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 226,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.5
+      },
+      "shifted": {
+        "hits": 151,
+        "events": 183,
+        "recall": 0.825136612021858,
+        "uncredited": 73,
+        "uncredited_per100": 12.67361111111111,
+        "alerts": 249,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.14171036160603828,
+      "threshold": 0.38530993694844456
+    }
+  },
+  {
+    "family": "DE_random_shared_start",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.357631725847632,
+      "log_wd": -5.481415749045934,
+      "log_positive_weight": 0.2636942508069041
+    },
+    "objective": 0.8073334988750803,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7590768386920294,
+          0.4815385043621063
+        ],
+        [
+          0.399351733426253,
+          0.38503625326686436
+        ],
+        [
+          0.3066161349415779,
+          0.29301351805528003
+        ]
+      ],
+      "seconds": 0.499026400008006,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 171,
+        "events": 193,
+        "recall": 0.8860103626943006,
+        "uncredited": 7,
+        "uncredited_per100": 1.2152777777777777,
+        "alerts": 205,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 151,
+        "events": 183,
+        "recall": 0.825136612021858,
+        "uncredited": 47,
+        "uncredited_per100": 8.159722222222221,
+        "alerts": 220,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.07605426083865326,
+      "threshold": 0.8348056316375733
+    }
+  },
+  {
+    "family": "DE_random_shared_start",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.9912784950637654,
+      "log_wd": -4.10707421326442,
+      "log_positive_weight": 0.023226802719777895
+    },
+    "objective": 0.738037899830407,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0386490523815155,
+          0.8993210130267673
+        ],
+        [
+          0.7914215326309204,
+          0.7101913425657485
+        ],
+        [
+          0.6161064753929774,
+          0.5913872586356269
+        ]
+      ],
+      "seconds": 0.4933673000195995,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 170,
+        "events": 193,
+        "recall": 0.8808290155440415,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 214,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 152,
+        "events": 183,
+        "recall": 0.8306010928961749,
+        "uncredited": 69,
+        "uncredited_per100": 11.979166666666666,
+        "alerts": 243,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.15289467786881192,
+      "threshold": 0.3615351047204889
+    }
+  },
+  {
+    "family": "DE_random_shared_start",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.953272989193251,
+      "log_wd": -6.285776001317324,
+      "log_positive_weight": 0.34146043301871287
+    },
+    "objective": 0.7563323337918704,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9969372302293777,
+          0.8962332937452528
+        ],
+        [
+          0.7875706007083257,
+          0.7027534445126852
+        ],
+        [
+          0.6327314774195353,
+          0.5739118523067899
+        ]
+      ],
+      "seconds": 0.49239030000171624,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 179,
+        "events": 193,
+        "recall": 0.927461139896373,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 227,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "shifted": {
+        "hits": 159,
+        "events": 183,
+        "recall": 0.8688524590163934,
+        "uncredited": 79,
+        "uncredited_per100": 13.715277777777779,
+        "alerts": 262,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.13350142796509706,
+      "threshold": 0.5125160740769428
+    }
+  },
+  {
+    "family": "DE_random_shared_start",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.8172686581305877,
+      "log_wd": -3.8310702602845184,
+      "log_positive_weight": 0.33754160325202387
+    },
+    "objective": 0.7523732923181228,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9595337162415186,
+          0.8164462910758125
+        ],
+        [
+          0.6995620181163152,
+          0.5981033245722452
+        ],
+        [
+          0.534799429277579,
+          0.48972735471195644
+        ]
+      ],
+      "seconds": 0.5498044999840204,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 170,
+        "events": 193,
+        "recall": 0.8808290155440415,
+        "uncredited": 21,
+        "uncredited_per100": 3.6458333333333335,
+        "alerts": 219,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 136,
+        "events": 183,
+        "recall": 0.7431693989071039,
+        "uncredited": 54,
+        "uncredited_per100": 9.375,
+        "alerts": 212,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.11368607402990616,
+      "threshold": 0.6165932238101959
+    }
+  },
+  {
+    "family": "DE_random_shared_start",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.450587171361702,
+      "log_wd": -4.958660300090234,
+      "log_positive_weight": 0.13916062723373535
+    },
+    "objective": 0.5336096446006202,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.107713262240092,
+          1.0606149037679036
+        ],
+        [
+          1.0146610488494237,
+          0.9728666808870103
+        ],
+        [
+          0.9296565254529318,
+          0.8941934506098429
+        ]
+      ],
+      "seconds": 0.5012811000051443,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 126,
+        "events": 193,
+        "recall": 0.6528497409326425,
+        "uncredited": 23,
+        "uncredited_per100": 3.9930555555555554,
+        "alerts": 169,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 16.0
+      },
+      "shifted": {
+        "hits": 104,
+        "events": 183,
+        "recall": 0.5683060109289617,
+        "uncredited": 54,
+        "uncredited_per100": 9.375,
+        "alerts": 174,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "brier": 0.20743540830733936,
+      "threshold": 0.4720989166200161
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.819064416197697,
+      "log_wd": -4.667767783751375,
+      "log_positive_weight": -0.034891302863969686
+    },
+    "objective": 0.6293602650277115,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9822532186905543,
+          0.7972717947430081
+        ],
+        [
+          0.651102880636851,
+          0.593172914452023
+        ],
+        [
+          0.4849652275443077,
+          0.5129092733065287
+        ]
+      ],
+      "seconds": 0.4857510000001639,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 150,
+        "events": 193,
+        "recall": 0.7772020725388601,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 193,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 130,
+        "events": 183,
+        "recall": 0.7103825136612022,
+        "uncredited": 69,
+        "uncredited_per100": 11.979166666666666,
+        "alerts": 221,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.14533086903968317,
+      "threshold": 0.3779442608356476
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.128812630788617,
+      "log_wd": -6.469315946467052,
+      "log_positive_weight": 0.17796586793707625
+    },
+    "objective": 0.6732465806073773,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.055530031522115,
+          0.9646659096082052
+        ],
+        [
+          0.8834324330091476,
+          0.8087582257058885
+        ],
+        [
+          0.7450591921806335,
+          0.6886917286449008
+        ]
+      ],
+      "seconds": 0.4945841000007931,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 156,
+        "events": 193,
+        "recall": 0.8082901554404145,
+        "uncredited": 11,
+        "uncredited_per100": 1.9097222222222223,
+        "alerts": 196,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "shifted": {
+        "hits": 132,
+        "events": 183,
+        "recall": 0.7213114754098361,
+        "uncredited": 61,
+        "uncredited_per100": 10.590277777777779,
+        "alerts": 215,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "brier": 0.16554161822334656,
+      "threshold": 0.411305663637493
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.500047618170831,
+      "log_wd": -2.7936727792887854,
+      "log_positive_weight": 0.32202417014161944
+    },
+    "objective": 0.5316553196040111,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0813990732034047,
+          1.0750303798251681
+        ],
+        [
+          1.0095625221729279,
+          0.9990880423121982
+        ],
+        [
+          0.9430101017157236,
+          0.9305384821361966
+        ]
+      ],
+      "seconds": 0.4985694000206422,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 125,
+        "events": 193,
+        "recall": 0.6476683937823834,
+        "uncredited": 23,
+        "uncredited_per100": 3.9930555555555554,
+        "alerts": 169,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 16.0
+      },
+      "shifted": {
+        "hits": 105,
+        "events": 183,
+        "recall": 0.5737704918032787,
+        "uncredited": 54,
+        "uncredited_per100": 9.375,
+        "alerts": 175,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "brier": 0.2124255848568557,
+      "threshold": 0.49737822882831095
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.6937321882897645,
+      "log_wd": -6.717668545285618,
+      "log_positive_weight": -0.11231038740781246
+    },
+    "objective": 0.7366980304433266,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9251680970191956,
+          0.7100259595447116
+        ],
+        [
+          0.5354579364260038,
+          0.548272666003969
+        ],
+        [
+          0.40655483057101566,
+          0.4555373622311486
+        ]
+      ],
+      "seconds": 0.49162519999663346,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 172,
+        "events": 193,
+        "recall": 0.8911917098445595,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 218,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "shifted": {
+        "hits": 138,
+        "events": 183,
+        "recall": 0.7540983606557377,
+        "uncredited": 63,
+        "uncredited_per100": 10.9375,
+        "alerts": 222,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.12995382185145266,
+      "threshold": 0.4509264498949051
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.824317562932295,
+      "log_wd": -5.562529433868519,
+      "log_positive_weight": 0.02566316632904131
+    },
+    "objective": 0.6450093559575558,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9820451041062673,
+          0.8014273179901971
+        ],
+        [
+          0.6668993979692459,
+          0.5944290227360196
+        ],
+        [
+          0.5033304865161577,
+          0.5034922427601285
+        ]
+      ],
+      "seconds": 0.49055449999286793,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 149,
+        "events": 193,
+        "recall": 0.772020725388601,
+        "uncredited": 18,
+        "uncredited_per100": 3.125,
+        "alerts": 193,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 131,
+        "events": 183,
+        "recall": 0.7158469945355191,
+        "uncredited": 63,
+        "uncredited_per100": 10.9375,
+        "alerts": 216,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.13834938632466579,
+      "threshold": 0.405918037891388
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.246856000899051,
+      "log_wd": -6.391740210276774,
+      "log_positive_weight": 0.2302380288582766
+    },
+    "objective": 0.6229874388655989,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0686301092306774,
+          1.0083307690090604
+        ],
+        [
+          0.9373131940762202,
+          0.8809197809961107
+        ],
+        [
+          0.8246998190879822,
+          0.7752366463343302
+        ]
+      ],
+      "seconds": 0.52713559998665,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 141,
+        "events": 193,
+        "recall": 0.7305699481865285,
+        "uncredited": 12,
+        "uncredited_per100": 2.0833333333333335,
+        "alerts": 176,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "shifted": {
+        "hits": 113,
+        "events": 183,
+        "recall": 0.6174863387978142,
+        "uncredited": 47,
+        "uncredited_per100": 8.159722222222221,
+        "alerts": 178,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "brier": 0.18237621034879628,
+      "threshold": 0.44859958291053775
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.4911818806363293,
+      "log_wd": -4.853791543799222,
+      "log_positive_weight": -0.16923455406930016
+    },
+    "objective": 0.7992460029497731,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.802205835779508,
+          0.5807315177387662
+        ],
+        [
+          0.40524402012427646,
+          0.4691380196147495
+        ],
+        [
+          0.3112964332103729,
+          0.35226720240381026
+        ]
+      ],
+      "seconds": 0.5864109999965876,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 175,
+        "events": 193,
+        "recall": 0.9067357512953368,
+        "uncredited": 14,
+        "uncredited_per100": 2.4305555555555554,
+        "alerts": 218,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "shifted": {
+        "hits": 155,
+        "events": 183,
+        "recall": 0.8469945355191257,
+        "uncredited": 57,
+        "uncredited_per100": 9.895833333333334,
+        "alerts": 235,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.09470947823889798,
+      "threshold": 0.6397359609603882
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.425957868488683,
+      "log_wd": -3.595944794231817,
+      "log_positive_weight": -0.19887800328830418
+    },
+    "objective": 0.8039973699132434,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7565721273422241,
+          0.5606849723392062
+        ],
+        [
+          0.3707603340347608,
+          0.42849506934483844
+        ],
+        [
+          0.28411265710989636,
+          0.33038215504752266
+        ]
+      ],
+      "seconds": 0.4921155999763869,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 173,
+        "events": 193,
+        "recall": 0.8963730569948186,
+        "uncredited": 13,
+        "uncredited_per100": 2.2569444444444446,
+        "alerts": 216,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 155,
+        "events": 183,
+        "recall": 0.8469945355191257,
+        "uncredited": 53,
+        "uncredited_per100": 9.20138888888889,
+        "alerts": 231,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.08921329565082771,
+      "threshold": 0.6707207381725311
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.9170479709248056,
+      "log_wd": -4.425979235744876,
+      "log_positive_weight": 0.1397670163506961
+    },
+    "objective": 0.7370008977615868,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0070384989182155,
+          0.8607379065619575
+        ],
+        [
+          0.7524433930714926,
+          0.6585662961006165
+        ],
+        [
+          0.587969164053599,
+          0.5414084394772848
+        ]
+      ],
+      "seconds": 0.4988644999975804,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 176,
+        "events": 193,
+        "recall": 0.9119170984455959,
+        "uncredited": 16,
+        "uncredited_per100": 2.7777777777777777,
+        "alerts": 220,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "shifted": {
+        "hits": 153,
+        "events": 183,
+        "recall": 0.8360655737704918,
+        "uncredited": 78,
+        "uncredited_per100": 13.541666666666666,
+        "alerts": 256,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.13836917047722722,
+      "threshold": 0.4095667455507362
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.4426038078354617,
+      "log_wd": -5.651913209057619,
+      "log_positive_weight": 0.06642712510856658
+    },
+    "objective": 0.805650474635599,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.792609969774882,
+          0.542788565158844
+        ],
+        [
+          0.430296150346597,
+          0.38347311483489144
+        ],
+        [
+          0.32620065410931903,
+          0.32536141408814323
+        ]
+      ],
+      "seconds": 0.5402120999933686,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 173,
+        "events": 193,
+        "recall": 0.8963730569948186,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 218,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "shifted": {
+        "hits": 157,
+        "events": 183,
+        "recall": 0.8579234972677595,
+        "uncredited": 54,
+        "uncredited_per100": 9.375,
+        "alerts": 234,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.0835898645474889,
+      "threshold": 0.7858204483985901
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.398053390823886,
+      "log_wd": -6.4133464157247095,
+      "log_positive_weight": -0.11142740186273056
+    },
+    "objective": 0.7907382944346855,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7477357486883799,
+          0.5455536411868201
+        ],
+        [
+          0.3780437285701434,
+          0.3841186927424537
+        ],
+        [
+          0.2886838416258494,
+          0.3126894136269887
+        ]
+      ],
+      "seconds": 0.5051305000088178,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 173,
+        "events": 193,
+        "recall": 0.8963730569948186,
+        "uncredited": 11,
+        "uncredited_per100": 1.9097222222222223,
+        "alerts": 214,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 152,
+        "events": 183,
+        "recall": 0.8306010928961749,
+        "uncredited": 56,
+        "uncredited_per100": 9.722222222222221,
+        "alerts": 231,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.08239575125607869,
+      "threshold": 0.7334697246551514
+    }
+  },
+  {
+    "family": "random_continuous",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.0099384822162008,
+      "log_wd": -5.863087634527115,
+      "log_positive_weight": -0.33372293980422085
+    },
+    "objective": 0.7317272431407927,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0678557654221852,
+          0.9078488416141934
+        ],
+        [
+          0.7762886881828308,
+          0.7222722967465719
+        ],
+        [
+          0.55629779646794,
+          0.6131031380759345
+        ]
+      ],
+      "seconds": 0.542256599990651,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 170,
+        "events": 193,
+        "recall": 0.8808290155440415,
+        "uncredited": 8,
+        "uncredited_per100": 1.3888888888888888,
+        "alerts": 208,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 145,
+        "events": 183,
+        "recall": 0.7923497267759563,
+        "uncredited": 66,
+        "uncredited_per100": 11.458333333333334,
+        "alerts": 235,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "brier": 0.1641527133441898,
+      "threshold": 0.31621181913044144
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.9014148920805254,
+      "log_wd": -4.0151619439679145,
+      "log_positive_weight": 0.07920315988532912
+    },
+    "objective": 0.7465135170366839,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0066751043001811,
+          0.8504690594143338
+        ],
+        [
+          0.7336405615011851,
+          0.6462418172094557
+        ],
+        [
+          0.5643363098303477,
+          0.5364895198080275
+        ]
+      ],
+      "seconds": 0.5333256000012625,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 176,
+        "events": 193,
+        "recall": 0.9119170984455959,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 226,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.5
+      },
+      "shifted": {
+        "hits": 151,
+        "events": 183,
+        "recall": 0.825136612021858,
+        "uncredited": 73,
+        "uncredited_per100": 12.67361111111111,
+        "alerts": 249,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.14171036160603828,
+      "threshold": 0.38530993694844456
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.9912784950637654,
+      "log_wd": -4.10707421326442,
+      "log_positive_weight": 0.023226802719777877
+    },
+    "objective": 0.738037899830407,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.0386490523815155,
+          0.8993210130267673
+        ],
+        [
+          0.7914215326309204,
+          0.7101913425657485
+        ],
+        [
+          0.6161064753929774,
+          0.5913872586356269
+        ]
+      ],
+      "seconds": 0.5046845999895595,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 170,
+        "events": 193,
+        "recall": 0.8808290155440415,
+        "uncredited": 17,
+        "uncredited_per100": 2.951388888888889,
+        "alerts": 214,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 14.0
+      },
+      "shifted": {
+        "hits": 152,
+        "events": 183,
+        "recall": 0.8306010928961749,
+        "uncredited": 69,
+        "uncredited_per100": 11.979166666666666,
+        "alerts": 243,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 13.0
+      },
+      "brier": 0.15289467786881192,
+      "threshold": 0.3615351047204889
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -3.450587171361702,
+      "log_wd": -4.958660300090234,
+      "log_positive_weight": 0.13916062723373532
+    },
+    "objective": 0.5336096446006202,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          1.107713262240092,
+          1.0606149037679036
+        ],
+        [
+          1.0146610488494237,
+          0.9728666808870103
+        ],
+        [
+          0.9296565254529318,
+          0.8941934506098429
+        ]
+      ],
+      "seconds": 0.49136760001420043,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 126,
+        "events": 193,
+        "recall": 0.6528497409326425,
+        "uncredited": 23,
+        "uncredited_per100": 3.9930555555555554,
+        "alerts": 169,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 16.0
+      },
+      "shifted": {
+        "hits": 104,
+        "events": 183,
+        "recall": 0.5683060109289617,
+        "uncredited": 54,
+        "uncredited_per100": 9.375,
+        "alerts": 174,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 15.0
+      },
+      "brier": 0.20743540830733936,
+      "threshold": 0.4720989166200161
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.357631725847632,
+      "log_wd": -4.9867129499645255,
+      "log_positive_weight": 0.19634605385708873
+    },
+    "objective": 0.8071060834243008,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7565113802750906,
+          0.4847975042131212
+        ],
+        [
+          0.39696307728687924,
+          0.3728860980934567
+        ],
+        [
+          0.3050033549467723,
+          0.29228706823454964
+        ]
+      ],
+      "seconds": 0.6226192000031006,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 172,
+        "events": 193,
+        "recall": 0.8911917098445595,
+        "uncredited": 8,
+        "uncredited_per100": 1.3888888888888888,
+        "alerts": 209,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 152,
+        "events": 183,
+        "recall": 0.8306010928961749,
+        "uncredited": 49,
+        "uncredited_per100": 8.506944444444445,
+        "alerts": 223,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.07644535488324236,
+      "threshold": 0.8183610022068024
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.7255386774199772,
+      "log_wd": -6.136454573115287,
+      "log_positive_weight": 0.07920315988532912
+    },
+    "objective": 0.7328179037183097,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9392733077208201,
+          0.7346501813994514
+        ],
+        [
+          0.6046693474054337,
+          0.5348033772574531
+        ],
+        [
+          0.4598696380853653,
+          0.44009124570422703
+        ]
+      ],
+      "seconds": 0.5849588999990374,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 171,
+        "events": 193,
+        "recall": 0.8860103626943006,
+        "uncredited": 16,
+        "uncredited_per100": 2.7777777777777777,
+        "alerts": 215,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 134,
+        "events": 183,
+        "recall": 0.73224043715847,
+        "uncredited": 61,
+        "uncredited_per100": 10.590277777777779,
+        "alerts": 217,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.5
+      },
+      "brier": 0.11326110038450134,
+      "threshold": 0.5373653113842012
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.6246436938438626,
+      "log_wd": -4.5226981920402824,
+      "log_positive_weight": 0.3065936035846397
+    },
+    "objective": 0.8078833581588225,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.8903650144735972,
+          0.6737776464886136
+        ],
+        [
+          0.5640485386053721,
+          0.4696643220053779
+        ],
+        [
+          0.4172209749619166,
+          0.426204373439153
+        ]
+      ],
+      "seconds": 0.5803778000117745,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 183,
+        "events": 193,
+        "recall": 0.9481865284974094,
+        "uncredited": 23,
+        "uncredited_per100": 3.9930555555555554,
+        "alerts": 235,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "shifted": {
+        "hits": 153,
+        "events": 183,
+        "recall": 0.8360655737704918,
+        "uncredited": 62,
+        "uncredited_per100": 10.76388888888889,
+        "alerts": 239,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.10279586184165569,
+      "threshold": 0.7974523842334748
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.4098352277825366,
+      "log_wd": -5.534809360795025,
+      "log_positive_weight": 0.34146043301871287
+    },
+    "objective": 0.8313846371822184,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7839193244775137,
+          0.517024020353953
+        ],
+        [
+          0.4249141067266464,
+          0.42386873563130695
+        ],
+        [
+          0.3266301949818929,
+          0.3175360792213016
+        ]
+      ],
+      "seconds": 0.5692325000127312,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 175,
+        "events": 193,
+        "recall": 0.9067357512953368,
+        "uncredited": 8,
+        "uncredited_per100": 1.3888888888888888,
+        "alerts": 209,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 154,
+        "events": 183,
+        "recall": 0.8415300546448088,
+        "uncredited": 45,
+        "uncredited_per100": 7.8125,
+        "alerts": 221,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.08232245285433407,
+      "threshold": 0.8453422605991363
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.4098352277825366,
+      "log_wd": -5.534809360795025,
+      "log_positive_weight": 0.2311765042154864
+    },
+    "objective": 0.8205487191039198,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7860689659913381,
+          0.5131815473238627
+        ],
+        [
+          0.4255172610282898,
+          0.394466800822152
+        ],
+        [
+          0.32571089019378024,
+          0.3128986656665802
+        ]
+      ],
+      "seconds": 0.5308741999906488,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 172,
+        "events": 193,
+        "recall": 0.8911917098445595,
+        "uncredited": 10,
+        "uncredited_per100": 1.7361111111111112,
+        "alerts": 210,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.5
+      },
+      "shifted": {
+        "hits": 155,
+        "events": 183,
+        "recall": 0.8469945355191257,
+        "uncredited": 46,
+        "uncredited_per100": 7.986111111111111,
+        "alerts": 223,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.08142729726737945,
+      "threshold": 0.8208598732948303
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.3087495539672123,
+      "log_wd": -5.374473335807079,
+      "log_positive_weight": 0.13916062723373532
+    },
+    "objective": 0.8211786694773235,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7254825755953789,
+          0.46636967526541817
+        ],
+        [
+          0.3703361675143242,
+          0.3460416826936934
+        ],
+        [
+          0.2854726699491342,
+          0.27670357790258193
+        ]
+      ],
+      "seconds": 0.546719200006919,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 172,
+        "events": 193,
+        "recall": 0.8911917098445595,
+        "uncredited": 8,
+        "uncredited_per100": 1.3888888888888888,
+        "alerts": 208,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 152,
+        "events": 183,
+        "recall": 0.8306010928961749,
+        "uncredited": 44,
+        "uncredited_per100": 7.638888888888889,
+        "alerts": 218,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.07243824435301456,
+      "threshold": 0.8150453388690948
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.556782502404955,
+      "log_wd": -5.007189070244482,
+      "log_positive_weight": 0.34146043301871287
+    },
+    "objective": 0.8206557381659747,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.8575326899687449,
+          0.6266036695904202
+        ],
+        [
+          0.5156713103254636,
+          0.44730979204177856
+        ],
+        [
+          0.3857969989379247,
+          0.39744289384947884
+        ]
+      ],
+      "seconds": 0.5752168000035454,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 183,
+        "events": 193,
+        "recall": 0.9481865284974094,
+        "uncredited": 21,
+        "uncredited_per100": 3.6458333333333335,
+        "alerts": 233,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "shifted": {
+        "hits": 158,
+        "events": 183,
+        "recall": 0.8633879781420765,
+        "uncredited": 61,
+        "uncredited_per100": 10.590277777777779,
+        "alerts": 242,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.09804422707068158,
+      "threshold": 0.8309178411960602
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.9014148920805254,
+      "log_wd": -4.977804448320391,
+      "log_positive_weight": 0.3222718341011762
+    },
+    "objective": 0.7540376715977728,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9859703481197357,
+          0.864763981766171
+        ],
+        [
+          0.7557342052459717,
+          0.6601498590575324
+        ],
+        [
+          0.5953070869048437,
+          0.5358281864060296
+        ]
+      ],
+      "seconds": 0.5673457000229973,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 181,
+        "events": 193,
+        "recall": 0.9378238341968912,
+        "uncredited": 22,
+        "uncredited_per100": 3.8194444444444446,
+        "alerts": 231,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "shifted": {
+        "hits": 161,
+        "events": 183,
+        "recall": 0.8797814207650273,
+        "uncredited": 84,
+        "uncredited_per100": 14.583333333333334,
+        "alerts": 271,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 12.0
+      },
+      "brier": 0.12533817897966196,
+      "threshold": 0.5244800671287205
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.6246436938438626,
+      "log_wd": -5.446570087954254,
+      "log_positive_weight": 0.29082044693145637
+    },
+    "objective": 0.8079784602242516,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.891159325838089,
+          0.6715333196851943
+        ],
+        [
+          0.5640510420004526,
+          0.4685230652491252
+        ],
+        [
+          0.41728346794843674,
+          0.4229668445057339
+        ]
+      ],
+      "seconds": 0.5480653999838978,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 183,
+        "events": 193,
+        "recall": 0.9481865284974094,
+        "uncredited": 22,
+        "uncredited_per100": 3.8194444444444446,
+        "alerts": 234,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "shifted": {
+        "hits": 153,
+        "events": 183,
+        "recall": 0.8360655737704918,
+        "uncredited": 62,
+        "uncredited_per100": 10.76388888888889,
+        "alerts": 239,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.10184484118736518,
+      "threshold": 0.7917743802070618
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.4098352277825366,
+      "log_wd": -5.534809360795025,
+      "log_positive_weight": 0.40215405246170255
+    },
+    "objective": 0.8225566053984398,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.7801618625720342,
+          0.5278046826521555
+        ],
+        [
+          0.4225223536292712,
+          0.4396959708796607
+        ],
+        [
+          0.32542818039655685,
+          0.3247213330533769
+        ]
+      ],
+      "seconds": 0.5583231000055093,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 173,
+        "events": 193,
+        "recall": 0.8963730569948186,
+        "uncredited": 8,
+        "uncredited_per100": 1.3888888888888888,
+        "alerts": 207,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 153,
+        "events": 183,
+        "recall": 0.8360655737704918,
+        "uncredited": 45,
+        "uncredited_per100": 7.8125,
+        "alerts": 220,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.08411957467864443,
+      "threshold": 0.861498361825943
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.6803710111426766,
+      "log_wd": -4.698487124134476,
+      "log_positive_weight": 0.19712985553163168
+    },
+    "objective": 0.783191557294506,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.9175425420204798,
+          0.705361094739702
+        ],
+        [
+          0.5956291755040487,
+          0.49979352619912887
+        ],
+        [
+          0.4460737854242325,
+          0.4207202262348599
+        ]
+      ],
+      "seconds": 0.566804999980377,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 179,
+        "events": 193,
+        "recall": 0.927461139896373,
+        "uncredited": 20,
+        "uncredited_per100": 3.4722222222222223,
+        "alerts": 228,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "shifted": {
+        "hits": 147,
+        "events": 183,
+        "recall": 0.8032786885245902,
+        "uncredited": 62,
+        "uncredited_per100": 10.76388888888889,
+        "alerts": 232,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 10.0
+      },
+      "brier": 0.10024474621742889,
+      "threshold": 0.68326935172081
+    }
+  },
+  {
+    "family": "differential_evolution",
+    "cfg": {
+      "width": 32,
+      "history": 8,
+      "features": "direct",
+      "head": 3,
+      "augmentation": false,
+      "log_lr": -2.2575170617465,
+      "log_wd": -5.81412668498094,
+      "log_positive_weight": 0.13916062723373532
+    },
+    "objective": 0.8148541096518036,
+    "training": {
+      "seed": 827201,
+      "trace": [
+        [
+          0.698092540105184,
+          0.43937353624237907
+        ],
+        [
+          0.34807736178239185,
+          0.3248555792702569
+        ],
+        [
+          0.2691969449321429,
+          0.2613494081629647
+        ]
+      ],
+      "seconds": 0.563092800002778,
+      "epoch": 3
+    },
+    "development": {
+      "nominal": {
+        "hits": 169,
+        "events": 193,
+        "recall": 0.8756476683937824,
+        "uncredited": 7,
+        "uncredited_per100": 1.2152777777777777,
+        "alerts": 200,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "shifted": {
+        "hits": 148,
+        "events": 183,
+        "recall": 0.8087431693989071,
+        "uncredited": 40,
+        "uncredited_per100": 6.944444444444445,
+        "alerts": 210,
+        "exposure_periods": 576.0,
+        "availability": 1.0,
+        "median_lead": 11.0
+      },
+      "brier": 0.06751984093772463,
+      "threshold": 0.829373598098755
+    }
+  }
+]

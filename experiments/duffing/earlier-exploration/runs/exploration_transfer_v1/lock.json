@@ -1,0 +1,22 @@
+{
+  "protocol_sha256": "e26b1597c7bb1e3f7db2ece0fc25bfa2d63037a47f4311ba7ade82e7a25ba49c",
+  "development_sha256": "8ae6bfbf7bce85ffaaef2c6b40f5916a7239e5a4623314f57335173de55c1286",
+  "weights_sha256": {
+    "feedforward16.pt": "25de2fd93cc21f7d32ef4771769417a60b99a19022ecc4fb6e0cd8b127b4c556",
+    "gru16.pt": "4635be8264c575c8a3d38b17748217f4845403829f8fb7e23de6f41593ef91e5",
+    "physics_features.pt": "e96f5d197b5db8fa7786ff6e8799648a78e30c0a0ada654ab471d56ea7d87c19"
+  },
+  "thresholds": {
+    "adaptive": 1.0,
+    "frozen_physics_features": 0.9300627994537354,
+    "frozen_feedforward16": 0.8894869762659073,
+    "frozen_gru16": 0.7674062466621399,
+    "recalibrated_physics_features": 0.9678115248680115,
+    "recalibrated_feedforward16": 0.9227069735527038,
+    "recalibrated_gru16": 0.7820627093315125,
+    "trained_physics_features": 0.9357739686965942,
+    "trained_feedforward16": 0.8571846306324005,
+    "trained_gru16": 0.7516288995742797
+  },
+  "choice": "recalibrated_gru16"
+}
