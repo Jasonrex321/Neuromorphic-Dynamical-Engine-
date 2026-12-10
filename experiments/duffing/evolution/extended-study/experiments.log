@@ -61,3 +61,6 @@ stage noise
   noise 0.9166 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 1.0} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [151s]
 stage range
   range 0.9154 spec={'pool': 'in', 'settings': 44, 'per': 32, 'high': 0.5} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [146s]
+  range 0.9163 spec={'pool': 'wide', 'settings': 44, 'per': 32, 'high': 0.5} cfg={'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} [252s]
+  range: in-range {'hits': 823, 'events': 859, 'recall': 0.9580908032596042, 'uncredited_per100': 3.9713541666666665, 'median_lead': 10.0} wide {'hits': 826, 'events': 859, 'recall': 0.9615832363213038, 'uncredited_per100': 3.2877604166666665, 'median_lead': 10.0}
+stage arch
