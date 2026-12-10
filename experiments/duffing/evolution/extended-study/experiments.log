@@ -151,3 +151,13 @@ arch generation 2: best 0.9191
   arch 0.835 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 118, 'history': 11, 'features': 'history', 'head': 3, 'layers': 2} [259s]
 /usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-8a5wuq4n', '/mp-emr4m4sc', '/mp-pigcj9k8', '/mp-cy9a0ibw', '/mp-digdxak4', '/mp-22aoaw9e'}
   warnings.warn(
+stage data
+stage noise
+stage range
+  range: in-range {'hits': 823, 'events': 859, 'recall': 0.9580908032596042, 'uncredited_per100': 3.9713541666666665, 'median_lead': 10.0} wide {'hits': 826, 'events': 859, 'recall': 0.9615832363213038, 'uncredited_per100': 3.2877604166666665, 'median_lead': 10.0}
+stage arch
+arch generation 0: best 0.9199
+arch generation 1: best 0.9165
+arch generation 2: best 0.9191
+  arch 0.909 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 27, 'history': 11, 'features': 'cheb', 'head': 17, 'layers': 1} [43s]
+  arch 0.9143 spec={'pool': 'in', 'settings': 11, 'per': 32, 'high': 0.5} cfg={'width': 18, 'history': 14, 'features': 'direct', 'head': 3, 'layers': 2} [65s]
