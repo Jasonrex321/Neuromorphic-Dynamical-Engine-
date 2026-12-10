@@ -53,3 +53,47 @@ promoted 0.9439 [0.9366, 0.9412, 0.9358, 0.9354] {'width': 32, 'history': 8, 'fe
 promoted 0.9413 [0.9281, 0.9392, 0.9388, 0.932] {'width': 50, 'history': 12, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.108441, 'log_lr': -2.394202, 'log_wd': -3.890989, 'log_positive_weight': 0.039783}
 promoted 0.9438 [0.9498, 0.9419, 0.9412, 0.9446] {'width': 37, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.075355, 'log_lr': -2.237654, 'log_wd': -3.535193, 'log_positive_weight': -0.037031}
 promoted 0.9463 [0.9405, 0.9444, 0.9463, 0.9406] {'width': 57, 'history': 9, 'features': 'direct', 'head': 3, 'augmentation': False, 'layers': 1, 'batch': 64, 'dropout': 0.102094, 'log_lr': -2.30639, 'log_wd': -4.175981, 'log_positive_weight': -0.085487}
+promoted 0.9339 [0.9309, 0.9409, 0.9286, 0.9339] {'width': 46, 'history': 15, 'features': 'cheb', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 64, 'dropout': 0.043073, 'log_lr': -2.913937, 'log_wd': -4.216832, 'log_positive_weight': 0.035003}
+promoted 0.9346 [0.9233, 0.923, 0.9431, 0.9341] {'width': 27, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.155786, 'log_lr': -2.52361, 'log_wd': -4.539031, 'log_positive_weight': 0.105896}
+promoted 0.9358 [0.9259, 0.9426, 0.941, 0.9324] {'width': 64, 'history': 7, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.099771, 'log_lr': -2.629289, 'log_wd': -4.097406, 'log_positive_weight': 0.109046}
+promoted 0.9374 [0.9261, 0.9387, 0.9262, 0.9282] {'width': 57, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.101909, 'log_lr': -2.575217, 'log_wd': -3.712302, 'log_positive_weight': 0.140112}
+promoted 0.9426 [0.9444, 0.9392, 0.9391, 0.9353] {'width': 39, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': False, 'layers': 1, 'batch': 128, 'dropout': 0.183523, 'log_lr': -2.278104, 'log_wd': -4.157311, 'log_positive_weight': 0.080879}
+/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-dsmphbc9', '/mp-t8l7vw11', '/mp-jqzfl4f4', '/mp-qd_fdot1', '/mp-u_rz4jif', '/mp-xemdok3t'}
+  warnings.warn(
+generation 0: 0 new trials in 0s, best this batch 0.9356, best so far 0.9531, 1584 screened
+generation 1: 0 new trials in 0s, best this batch 0.9412, best so far 0.9531, 1584 screened
+generation 2: 0 new trials in 0s, best this batch 0.9424, best so far 0.9531, 1584 screened
+generation 3: 0 new trials in 0s, best this batch 0.9394, best so far 0.9531, 1584 screened
+generation 4: 0 new trials in 0s, best this batch 0.9421, best so far 0.9531, 1584 screened
+generation 5: 0 new trials in 0s, best this batch 0.9429, best so far 0.9531, 1584 screened
+generation 6: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 7: 0 new trials in 0s, best this batch 0.9426, best so far 0.9531, 1584 screened
+generation 8: 0 new trials in 0s, best this batch 0.9460, best so far 0.9531, 1584 screened
+generation 9: 0 new trials in 0s, best this batch 0.9462, best so far 0.9531, 1584 screened
+generation 10: 0 new trials in 0s, best this batch 0.9512, best so far 0.9531, 1584 screened
+generation 11: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 12: 0 new trials in 0s, best this batch 0.9461, best so far 0.9531, 1584 screened
+generation 13: 0 new trials in 0s, best this batch 0.9492, best so far 0.9531, 1584 screened
+generation 14: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 15: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 16: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 17: 0 new trials in 0s, best this batch 0.9531, best so far 0.9531, 1584 screened
+generation 18: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 19: 0 new trials in 0s, best this batch 0.9531, best so far 0.9531, 1584 screened
+generation 20: 0 new trials in 0s, best this batch 0.9454, best so far 0.9531, 1584 screened
+generation 21: 0 new trials in 0s, best this batch 0.9462, best so far 0.9531, 1584 screened
+generation 22: 0 new trials in 0s, best this batch 0.9464, best so far 0.9531, 1584 screened
+generation 23: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 24: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 25: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 26: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 27: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 28: 0 new trials in 0s, best this batch 0.9464, best so far 0.9531, 1584 screened
+generation 29: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 30: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 31: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 32: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 33: 0 new trials in 0s, best this batch 0.9481, best so far 0.9531, 1584 screened
+generation 34: 0 new trials in 1s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 35: 0 new trials in 1s, best this batch 0.9497, best so far 0.9531, 1584 screened
+stage 1 done: 1584 trials, 21s
