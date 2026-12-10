@@ -465,23 +465,44 @@ def freeze(log, ensemble, size, rules, seconds):
         trajectories=trajectories,
         conditions=dict(nominal="sensor noise 10%", high_noise="sensor noise 25%",
                         bias="reported damping 5% high", drift="damping drifts from 90% to 110% over each trajectory"),
-        primary="gru_cap4 minus physics_cap4 on the nine in-range settings at nominal noise: timely recall "
-                "(percentage points) and uncredited alerts per 100 drive periods",
-        secondary=["The same difference at caps 2, 3 and 5, and for the lead-protected rules at cap 4",
-                   "combined_capC minus gru_capC and minus physics_capC at each cap",
-                   "Every comparison in each other condition and on the six out-of-range settings",
-                   "Earlier rules rescored unchanged: scaled search and fairness test",
-                   "Diagnostic, chosen on test data: recall against uncredited alerts as the threshold is swept "
-                   "with the cap-4 rule shape fixed, and recall at matched alert rates 2, 3, 4 and 5"],
+        primary=dict(comparison="gru_cap4 - physics_cap4", condition="nominal/in",
+                     description="gru_cap4 minus physics_cap4 on the nine in-range settings at nominal noise: timely "
+                                 "recall (percentage points) and uncredited alerts per 100 drive periods"),
+        criteria=["The GRU gives more timely warnings only if the whole recall interval of the primary comparison is "
+                  "above 0, and fewer only if the whole interval is below 0",
+                  "The GRU gives fewer uncredited alerts only if the whole alert-rate interval is below 0, and more "
+                  "only if the whole interval is above 0",
+                  "An interval containing 0 is reported as no clear difference, not as equivalence",
+                  "The conclusion rests on the primary comparison only"],
+        exploratory=["Every other comparison, condition and part is exploratory: the same difference at caps 2, 3 "
+                     "and 5; the lead-protected rules; combined minus GRU and minus physics at each cap; the "
+                     "high-noise, bias and drift conditions; the out-of-range settings; the earlier rules",
+                     "There are more than 100 exploratory intervals and none is adjusted for multiple comparisons, "
+                     "so some will exclude 0 by chance; they describe the results and do not support claims",
+                     "Diagnostic, chosen on test data: recall against uncredited alerts as the threshold is swept "
+                     "with the cap-4 rule shape fixed, and recall at matched alert rates 2, 2.5, 3, 4 and 5"],
+        review="run_all.sh stops after this freeze. final_test.py runs only with --confirm set to the SHA-256 of "
+               "this file, after a person has read it",
         interval="95% percentile, 10000 paired trajectory bootstrap draws stratified by setting, seed 20261211",
         cap_uncredited_per_100_periods=5,
         gru=dict(cfg=asdict(cfg), training=ensemble["spec"], ensemble=size, checkpoints=files),
         scaled_gru=dict(cfg=scaled["winner"]["cfg"], checkpoints=scaled["winner"]["checkpoints"]),
         rules=frozen,
         limits=["The nine in-range settings are the ones the earlier confirmation and fairness test used, with new seeds",
-                "Out-of-range settings put one coordinate at 1.3 spreads from nominal",
+                "The six out-of-range test settings are the same six settings as the development split dev_out "
+                "(data.out_of_range_points, one coordinate at 1.3 spreads from nominal), with new seeds. Results on "
+                "dev_out were seen during development (the range stage reported them), but the objective did not use them",
                 "The network search inside the arch stage ranked settings with the earlier start/stop grid; "
-                "its finalists and all other trained cells were re-ranked with the full rule family"],
+                "its finalists and all other trained cells were re-ranked with the full rule family",
+                "Development was adaptive: the code changed during the run after development results had been seen, "
+                "for example the fixed caps after a trial physics rule reached a higher objective at a cap of 5. "
+                "No change used test data",
+                "Tuning effort was unequal: the GRU had data size, noise mix, setting range, network and ensemble "
+                "searches; Direct Physics had only its forecast count, assumed sensor noise and the alert rule"],
+        planned_checks=["Retrain the frozen GRU's first seed from scratch in a new process and compare its development "
+                        "probabilities with the frozen checkpoint",
+                        "Rescore the final test from the saved scores with an independent implementation of the "
+                        "alert counting"],
         source_sha256={n: hashlib.sha256((HERE / n).read_bytes()).hexdigest()
                        for n in ("data.py", "experiments.py", "alerts.py")},
     )
