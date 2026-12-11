@@ -123,3 +123,43 @@ high_noise/in
   matched-rate diagnostic gru: 2: 4421, 2.5: 4608, 3: 4608, 4: 4920, 5: 5023
   matched-rate diagnostic physics: 2: 4437, 2.5: 4602, 3: 4602, 4: 4875, 5: 4987
   matched-rate diagnostic combined: 2: 4414, 2.5: 4606, 3: 4762, 4: 4908, 5: 5122
+high_noise/out
+  gru_cap2               1859/2139 recall 86.91% uncredited/100 7.50 lead 13.0 early 0.820 under cap 1/6
+  gru_cap3               1905/2139 recall 89.06% uncredited/100 6.41 lead 10.0 early 0.815 under cap 1/6
+  gru_cap4               1905/2139 recall 89.06% uncredited/100 6.41 lead 10.0 early 0.815 under cap 1/6
+  gru_cap5               1905/2139 recall 89.06% uncredited/100 6.41 lead 10.0 early 0.815 under cap 1/6
+  gru_cap4_lead10        1905/2139 recall 89.06% uncredited/100 6.41 lead 10.0 early 0.815 under cap 1/6
+  physics_cap2           1880/2139 recall 87.89% uncredited/100 5.30 lead 9.0 early 0.760 under cap 2/6
+  physics_cap3           1894/2139 recall 88.55% uncredited/100 6.22 lead 10.0 early 0.812 under cap 1/6
+  physics_cap4           1911/2139 recall 89.34% uncredited/100 7.01 lead 10.0 early 0.839 under cap 1/6
+  physics_cap5           1914/2139 recall 89.48% uncredited/100 6.81 lead 9.0 early 0.826 under cap 1/6
+  physics_cap4_lead10    1911/2139 recall 89.34% uncredited/100 7.01 lead 10.0 early 0.839 under cap 1/6
+  combined_cap2          1879/2139 recall 87.84% uncredited/100 5.44 lead 9.0 early 0.761 under cap 2/6
+  combined_cap3          1905/2139 recall 89.06% uncredited/100 6.41 lead 10.0 early 0.815 under cap 1/6
+  combined_cap4          1900/2139 recall 88.83% uncredited/100 6.04 lead 8.0 early 0.702 under cap 1/6
+  combined_cap5          1902/2139 recall 88.92% uncredited/100 6.05 lead 8.0 early 0.702 under cap 1/6
+  combined_cap4_lead10   1903/2139 recall 88.97% uncredited/100 6.61 lead 10.0 early 0.820 under cap 1/6
+  scaled_gru             1853/2139 recall 86.63% uncredited/100 5.82 lead 10.0 early 0.800 under cap 3/6
+  physics_scaled         1846/2139 recall 86.30% uncredited/100 5.16 lead 9.0 early 0.765 under cap 2/6
+  gru_tuned              1885/2139 recall 88.13% uncredited/100 7.80 lead 12.0 early 0.840 under cap 0/6
+  physics_tuned          1840/2139 recall 86.02% uncredited/100 10.09 lead 14.0 early 0.823 under cap 0/6
+  gru_cap2 - physics_cap2                  recall -0.98 [-2.21  0.24] alerts +2.20 [1.76 2.64]
+  gru_cap3 - physics_cap3                  recall +0.51 [-0.23  1.26] alerts +0.18 [-0.12  0.48]
+  gru_cap4 - physics_cap4                  recall -0.28 [-1.07  0.52] alerts -0.60 [-0.92 -0.29]
+  gru_cap5 - physics_cap5                  recall -0.42 [-1.39  0.53] alerts -0.40 [-0.78 -0.01]
+  combined_cap2 - gru_cap2                 recall +0.94 [-0.28  2.15] alerts -2.06 [-2.5  -1.61]
+  combined_cap2 - physics_cap2             recall -0.05 [-0.62  0.52] alerts +0.14 [-0.08  0.38]
+  combined_cap3 - gru_cap3                 recall +0.00 [0. 0.] alerts +0.00 [0. 0.]
+  combined_cap3 - physics_cap3             recall +0.51 [-0.23  1.26] alerts +0.18 [-0.12  0.48]
+  combined_cap4 - gru_cap4                 recall -0.23 [-1.2   0.74] alerts -0.36 [-0.73  0.  ]
+  combined_cap4 - physics_cap4             recall -0.51 [-1.48  0.43] alerts -0.96 [-1.32 -0.6 ]
+  combined_cap5 - gru_cap5                 recall -0.14 [-1.09  0.82] alerts -0.35 [-0.72  0.01]
+  combined_cap5 - physics_cap5             recall -0.56 [-1.55  0.43] alerts -0.76 [-1.12 -0.39]
+  gru_cap4_lead10 - physics_cap4_lead10    recall -0.28 [-1.07  0.52] alerts -0.60 [-0.92 -0.29]
+  gru_cap4 - gru_tuned                     recall +0.94 [-0.19  2.08] alerts -1.39 [-1.9  -0.89]
+  physics_cap4 - physics_tuned             recall +3.32 [2.11 4.55] alerts -3.09 [-3.65 -2.53]
+  scaled_gru - physics_scaled              recall +0.33 [-0.56  1.25] alerts +0.66 [0.33 1.02]
+  gru_tuned - physics_tuned                recall +2.10 [1.03 3.2 ] alerts -2.29 [-2.79 -1.81]
+  matched-rate diagnostic gru: 2: 1619, 2.5: 1688, 3: 1688, 4: 1744, 5: 1842
+  matched-rate diagnostic physics: 2: 1641, 2.5: 1689, 3: 1689, 4: 1787, 5: 1836
+  matched-rate diagnostic combined: 2: 1627, 2.5: 1683, 3: 1737, 4: 1794, 5: 1883
