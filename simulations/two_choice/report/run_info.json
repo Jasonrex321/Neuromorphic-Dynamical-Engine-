@@ -1,0 +1,84 @@
+{
+  "code_version": "3eeccb888f8d",
+  "code_version_meaning": "first 12 hex digits of SHA-256 over model.py, measure.py, run_all.py",
+  "git": {
+    "commit": "8d258a6fa0673075727fb4ede9dfa77e0c90aa56",
+    "code_files_differ_from_commit": false
+  },
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "random_generator": "numpy.random.default_rng(seed).standard_normal",
+  "data_version": "none (the model generates its own data)",
+  "starter_settings": {
+    "dt": 0.005,
+    "total_time": 200.0,
+    "fast_time": 0.05,
+    "tired_time": 4.0,
+    "noise_time": 0.08,
+    "slope": 0.12,
+    "base_input": 0.7,
+    "inhibition": 2.0,
+    "tiredness": 1.5,
+    "noise_size": 0.08,
+    "bias": 0.0,
+    "seed": 7,
+    "v1_start": 0.1,
+    "v2_start": -0.1,
+    "a1_start": 0.0,
+    "a2_start": 0.0,
+    "n1_start": 0.0,
+    "n2_start": 0.0,
+    "save_every": 10
+  },
+  "win_margin": 0.2,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "seed_shown_in_time_plots": 7,
+  "biases": [
+    -0.1,
+    -0.05,
+    0.0,
+    0.05,
+    0.1
+  ],
+  "one_at_a_time": {
+    "base_input": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "inhibition": [
+      1.5,
+      2.0,
+      2.5,
+      3.0
+    ],
+    "tiredness": [
+      1.0,
+      1.5,
+      2.0,
+      2.5
+    ],
+    "noise_size": [
+      0.02,
+      0.05,
+      0.08,
+      0.12,
+      0.2
+    ]
+  },
+  "number_of_runs": 274,
+  "command": "python run_all.py"
+}

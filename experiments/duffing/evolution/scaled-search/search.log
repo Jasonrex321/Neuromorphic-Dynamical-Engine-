@@ -1,0 +1,113 @@
+generation 0: 44 new trials in 155s, best this batch 0.9356, best so far 0.9356, 44 screened
+generation 1: 44 new trials in 137s, best this batch 0.9412, best so far 0.9412, 88 screened
+generation 2: 44 new trials in 170s, best this batch 0.9424, best so far 0.9424, 132 screened
+generation 3: 44 new trials in 154s, best this batch 0.9394, best so far 0.9424, 176 screened
+generation 4: 44 new trials in 168s, best this batch 0.9421, best so far 0.9424, 220 screened
+generation 5: 44 new trials in 148s, best this batch 0.9429, best so far 0.9429, 264 screened
+generation 6: 44 new trials in 122s, best this batch 0.9497, best so far 0.9497, 308 screened
+/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-exajcses', '/mp-tdhchicz', '/mp-8zjrm0a9', '/mp-odzxnaih', '/mp-ln35okm_', '/mp-orudp2rm'}
+  warnings.warn(
+--- restarted after container restart ---
+generation 0: 0 new trials in 0s, best this batch 0.9356, best so far 0.9497, 309 screened
+generation 1: 0 new trials in 0s, best this batch 0.9412, best so far 0.9497, 309 screened
+generation 2: 0 new trials in 0s, best this batch 0.9424, best so far 0.9497, 309 screened
+generation 3: 0 new trials in 0s, best this batch 0.9394, best so far 0.9497, 309 screened
+generation 4: 0 new trials in 0s, best this batch 0.9421, best so far 0.9497, 309 screened
+generation 5: 0 new trials in 0s, best this batch 0.9429, best so far 0.9497, 309 screened
+generation 6: 0 new trials in 0s, best this batch 0.9497, best so far 0.9497, 309 screened
+generation 7: 43 new trials in 164s, best this batch 0.9426, best so far 0.9497, 352 screened
+generation 8: 44 new trials in 224s, best this batch 0.9460, best so far 0.9497, 396 screened
+generation 9: 44 new trials in 165s, best this batch 0.9462, best so far 0.9497, 440 screened
+generation 10: 44 new trials in 134s, best this batch 0.9512, best so far 0.9512, 484 screened
+generation 11: 44 new trials in 145s, best this batch 0.9482, best so far 0.9512, 528 screened
+generation 12: 44 new trials in 128s, best this batch 0.9461, best so far 0.9512, 572 screened
+generation 13: 44 new trials in 132s, best this batch 0.9492, best so far 0.9512, 616 screened
+generation 14: 44 new trials in 120s, best this batch 0.9463, best so far 0.9512, 660 screened
+generation 15: 44 new trials in 134s, best this batch 0.9497, best so far 0.9512, 704 screened
+generation 16: 44 new trials in 144s, best this batch 0.9497, best so far 0.9512, 748 screened
+generation 17: 44 new trials in 152s, best this batch 0.9531, best so far 0.9531, 792 screened
+generation 18: 44 new trials in 127s, best this batch 0.9497, best so far 0.9531, 836 screened
+generation 19: 44 new trials in 128s, best this batch 0.9531, best so far 0.9531, 880 screened
+generation 20: 44 new trials in 125s, best this batch 0.9454, best so far 0.9531, 924 screened
+generation 21: 44 new trials in 138s, best this batch 0.9462, best so far 0.9531, 968 screened
+generation 22: 44 new trials in 125s, best this batch 0.9464, best so far 0.9531, 1012 screened
+generation 23: 44 new trials in 121s, best this batch 0.9463, best so far 0.9531, 1056 screened
+generation 24: 44 new trials in 132s, best this batch 0.9463, best so far 0.9531, 1100 screened
+generation 25: 44 new trials in 132s, best this batch 0.9482, best so far 0.9531, 1144 screened
+generation 26: 44 new trials in 106s, best this batch 0.9463, best so far 0.9531, 1188 screened
+generation 27: 44 new trials in 118s, best this batch 0.9497, best so far 0.9531, 1232 screened
+generation 28: 44 new trials in 129s, best this batch 0.9464, best so far 0.9531, 1276 screened
+generation 29: 44 new trials in 138s, best this batch 0.9497, best so far 0.9531, 1320 screened
+generation 30: 44 new trials in 114s, best this batch 0.9497, best so far 0.9531, 1364 screened
+generation 31: 44 new trials in 112s, best this batch 0.9482, best so far 0.9531, 1408 screened
+generation 32: 44 new trials in 142s, best this batch 0.9482, best so far 0.9531, 1452 screened
+generation 33: 44 new trials in 112s, best this batch 0.9481, best so far 0.9531, 1496 screened
+generation 34: 44 new trials in 120s, best this batch 0.9463, best so far 0.9531, 1540 screened
+generation 35: 44 new trials in 110s, best this batch 0.9497, best so far 0.9531, 1584 screened
+stage 1 done: 1584 trials, 3880s
+promoted 0.9319 [0.9218, 0.9367, 0.9377, 0.942] {'width': 42, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.140419, 'log_lr': -2.53906, 'log_wd': -3.807455, 'log_positive_weight': 0.080879}
+promoted 0.9344 [0.9153, 0.931, 0.9223, 0.9339] {'width': 46, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.065754, 'log_lr': -2.596475, 'log_wd': -4.21917, 'log_positive_weight': 0.02111}
+promoted 0.942 [0.9194, 0.9315, 0.9312, 0.9473] {'width': 53, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.009533, 'log_lr': -2.508331, 'log_wd': -3.698358, 'log_positive_weight': -0.093296}
+promoted 0.9306 [0.9292, 0.9353, 0.9286, 0.9354] {'width': 60, 'history': 13, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.078034, 'log_lr': -2.564491, 'log_wd': -3.754731, 'log_positive_weight': -0.058019}
+promoted 0.9439 [0.9366, 0.9412, 0.9358, 0.9354] {'width': 32, 'history': 8, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.051989, 'log_lr': -2.527064, 'log_wd': -3.890989, 'log_positive_weight': 0.011068}
+promoted 0.9413 [0.9281, 0.9392, 0.9388, 0.932] {'width': 50, 'history': 12, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.108441, 'log_lr': -2.394202, 'log_wd': -3.890989, 'log_positive_weight': 0.039783}
+promoted 0.9438 [0.9498, 0.9419, 0.9412, 0.9446] {'width': 37, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.075355, 'log_lr': -2.237654, 'log_wd': -3.535193, 'log_positive_weight': -0.037031}
+promoted 0.9463 [0.9405, 0.9444, 0.9463, 0.9406] {'width': 57, 'history': 9, 'features': 'direct', 'head': 3, 'augmentation': False, 'layers': 1, 'batch': 64, 'dropout': 0.102094, 'log_lr': -2.30639, 'log_wd': -4.175981, 'log_positive_weight': -0.085487}
+promoted 0.9339 [0.9309, 0.9409, 0.9286, 0.9339] {'width': 46, 'history': 15, 'features': 'cheb', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 64, 'dropout': 0.043073, 'log_lr': -2.913937, 'log_wd': -4.216832, 'log_positive_weight': 0.035003}
+promoted 0.9346 [0.9233, 0.923, 0.9431, 0.9341] {'width': 27, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.155786, 'log_lr': -2.52361, 'log_wd': -4.539031, 'log_positive_weight': 0.105896}
+promoted 0.9358 [0.9259, 0.9426, 0.941, 0.9324] {'width': 64, 'history': 7, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.099771, 'log_lr': -2.629289, 'log_wd': -4.097406, 'log_positive_weight': 0.109046}
+promoted 0.9374 [0.9261, 0.9387, 0.9262, 0.9282] {'width': 57, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.101909, 'log_lr': -2.575217, 'log_wd': -3.712302, 'log_positive_weight': 0.140112}
+promoted 0.9426 [0.9444, 0.9392, 0.9391, 0.9353] {'width': 39, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': False, 'layers': 1, 'batch': 128, 'dropout': 0.183523, 'log_lr': -2.278104, 'log_wd': -4.157311, 'log_positive_weight': 0.080879}
+/usr/local/lib/python3.13/multiprocessing/resource_tracker.py:479: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-dsmphbc9', '/mp-t8l7vw11', '/mp-jqzfl4f4', '/mp-qd_fdot1', '/mp-u_rz4jif', '/mp-xemdok3t'}
+  warnings.warn(
+generation 0: 0 new trials in 0s, best this batch 0.9356, best so far 0.9531, 1584 screened
+generation 1: 0 new trials in 0s, best this batch 0.9412, best so far 0.9531, 1584 screened
+generation 2: 0 new trials in 0s, best this batch 0.9424, best so far 0.9531, 1584 screened
+generation 3: 0 new trials in 0s, best this batch 0.9394, best so far 0.9531, 1584 screened
+generation 4: 0 new trials in 0s, best this batch 0.9421, best so far 0.9531, 1584 screened
+generation 5: 0 new trials in 0s, best this batch 0.9429, best so far 0.9531, 1584 screened
+generation 6: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 7: 0 new trials in 0s, best this batch 0.9426, best so far 0.9531, 1584 screened
+generation 8: 0 new trials in 0s, best this batch 0.9460, best so far 0.9531, 1584 screened
+generation 9: 0 new trials in 0s, best this batch 0.9462, best so far 0.9531, 1584 screened
+generation 10: 0 new trials in 0s, best this batch 0.9512, best so far 0.9531, 1584 screened
+generation 11: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 12: 0 new trials in 0s, best this batch 0.9461, best so far 0.9531, 1584 screened
+generation 13: 0 new trials in 0s, best this batch 0.9492, best so far 0.9531, 1584 screened
+generation 14: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 15: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 16: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 17: 0 new trials in 0s, best this batch 0.9531, best so far 0.9531, 1584 screened
+generation 18: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 19: 0 new trials in 0s, best this batch 0.9531, best so far 0.9531, 1584 screened
+generation 20: 0 new trials in 0s, best this batch 0.9454, best so far 0.9531, 1584 screened
+generation 21: 0 new trials in 0s, best this batch 0.9462, best so far 0.9531, 1584 screened
+generation 22: 0 new trials in 0s, best this batch 0.9464, best so far 0.9531, 1584 screened
+generation 23: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 24: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 25: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 26: 0 new trials in 0s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 27: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 28: 0 new trials in 0s, best this batch 0.9464, best so far 0.9531, 1584 screened
+generation 29: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 30: 0 new trials in 0s, best this batch 0.9497, best so far 0.9531, 1584 screened
+generation 31: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 32: 0 new trials in 0s, best this batch 0.9482, best so far 0.9531, 1584 screened
+generation 33: 0 new trials in 0s, best this batch 0.9481, best so far 0.9531, 1584 screened
+generation 34: 0 new trials in 1s, best this batch 0.9463, best so far 0.9531, 1584 screened
+generation 35: 0 new trials in 1s, best this batch 0.9497, best so far 0.9531, 1584 screened
+stage 1 done: 1584 trials, 21s
+promoted 0.9443 [0.9448, 0.9372, 0.9443, 0.9353] {'width': 32, 'history': 10, 'features': 'cheb', 'head': 3, 'augmentation': False, 'layers': 1, 'batch': 64, 'dropout': 0.051989, 'log_lr': -2.324128, 'log_wd': -3.890989, 'log_positive_weight': 0.011068}
+promoted 0.9378 [0.9141, 0.9358, 0.9335, 0.9396] {'width': 34, 'history': 15, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.043073, 'log_lr': -2.547547, 'log_wd': -4.216832, 'log_positive_weight': 0.035003}
+promoted 0.9349 [0.9228, 0.9111, 0.9391, 0.9335] {'width': 51, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.038864, 'log_lr': -2.479971, 'log_wd': -3.999176, 'log_positive_weight': 0.24178}
+promoted 0.942 [0.9339, 0.9391, 0.9345, 0.9425] {'width': 53, 'history': 11, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 64, 'dropout': 0.019244, 'log_lr': -2.745937, 'log_wd': -3.735009, 'log_positive_weight': -0.126525}
+promoted 0.9472 [0.9399, 0.9322, 0.9456, 0.9406] {'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.155898, 'log_lr': -2.61266, 'log_wd': -3.933285, 'log_positive_weight': -0.279929}
+promoted 0.929 [0.9169, 0.9282, 0.9304, 0.9251] {'width': 42, 'history': 15, 'features': 'cheb', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.038864, 'log_lr': -2.479971, 'log_wd': -4.131265, 'log_positive_weight': 0.053706}
+promoted 0.931 [0.9184, 0.9217, 0.9141, 0.9313] {'width': 41, 'history': 15, 'features': 'cheb', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.133369, 'log_lr': -2.592034, 'log_wd': -4.50769, 'log_positive_weight': 0.014685}
+promoted 0.9326 [0.9392, 0.9329, 0.9363, 0.9366] {'width': 59, 'history': 14, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.0651, 'log_lr': -2.503322, 'log_wd': -3.931472, 'log_positive_weight': -0.003298}
+promoted 0.9378 [0.9194, 0.9286, 0.9315, 0.9392] {'width': 65, 'history': 15, 'features': 'cheb', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.179153, 'log_lr': -2.5576, 'log_wd': -4.075069, 'log_positive_weight': 0.042621}
+promoted 0.943 [0.9074, 0.9361, 0.9396, 0.9342] {'width': 35, 'history': 13, 'features': 'cheb', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 64, 'dropout': 0.058381, 'log_lr': -2.706972, 'log_wd': -5.653448, 'log_positive_weight': 0.124515}
+promoted 0.9464 [0.9406, 0.9463, 0.9376, 0.9444] {'width': 37, 'history': 16, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.075355, 'log_lr': -2.657294, 'log_wd': -3.991307, 'log_positive_weight': -0.206589}
+winner 0.9472 {'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'augmentation': True, 'layers': 1, 'batch': 128, 'dropout': 0.155898, 'log_lr': -2.61266, 'log_wd': -3.933285, 'log_positive_weight': -0.279929} {'threshold': 0.1036260726254272, 'gap': 0.0, 'persistence': 7}
+physics 0.9393 {'threshold': 0.171875, 'gap': 0.0, 'persistence': 8}
+protocol sha256 c7b5d8c36e77e9cffab9b422885dcecae46051a786684851e8d9e7c7e18d3667

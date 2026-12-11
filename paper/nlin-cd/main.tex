@@ -1,0 +1,243 @@
+\documentclass[aip,cha,reprint,amsmath,amssymb,floatfix]{revtex4-2}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+\title{Short-horizon warnings of interwell switches in a driven Duffing oscillator}
+\author{Amruth N. Valath, Jack Barton, Owen Walker, Bryson Weber, Pranav Gunasekharan}
+\affiliation{Wilfrid Laurier University, Waterloo, Ontario, Canada}
+\date{Draft of 10 December 2026}
+
+\begin{abstract}
+We compare two ways to warn of an interwell switch in a simulated, periodically driven, damped Duffing oscillator observed through noisy displacement readings with known oscillator parameters. One method is a gated recurrent unit (GRU) that receives a single physics forecast. The other is the fraction of 64 physics forecasts that first enter the opposite well between 4 and 16 samples ahead, which is one quarter to one drive period. Alert thresholds were calibrated under the same limit on uncredited alerts and fixed before the test data were generated. On 720 test trajectories at nine parameter settings, the GRU and the ensemble gave timely warnings for 1406 and 1397 of 1466 eligible switches. The paired recall difference was 0.61 percentage points (95\% bootstrap interval $-0.40$ to $1.63$); the test does not resolve its sign. The GRU issued 2.19 uncredited alerts per 100 drive periods and the ensemble 2.88 (difference $-0.69$, interval $-1.06$ to $-0.35$). The median lead of credited warnings was 12 samples for the GRU and 14 for the ensemble. Largest Lyapunov exponents computed after long transients show that four settings are chaotic, one has a cross-well period-10 orbit, and four have attractors confined to a single well, so every switch scored at those four settings occurred during the transient. In a post hoc grouping by long-run regime, the GRU had the higher recall at the chaotic and cross-well settings and the lower recall at the in-well settings (interval including zero), where it issued fewer uncredited alerts.
+\end{abstract}
+\maketitle
+
+\begin{quotation}
+A switch of a bistable driven oscillator from one potential well to the other can be predicted from noisy position readings, but a warning is only useful if it starts early enough and if false alarms are rare. We count a warning only if it starts between a quarter of a drive period and one full period before the switch, and we compare a recurrent network with a 64-member physics ensemble under the same false-alarm limit. Both methods gave timely warnings for about 95\% of the switches. The recurrent network issued fewer uncredited alerts, and the ensemble warned two samples earlier at the median. At four of the nine parameter settings the long-run motion stays in one well, so the switches scored there belong to transients.
+\end{quotation}
+
+\section{Introduction}
+\label{sec:intro}
+A harmonically driven Duffing oscillator with a double-well potential can move between its two wells on a chaotic attractor, on a periodic orbit that crosses the barrier, or only during a transient before it settles into one well. In each case an observer who sees noisy displacement readings may want to know, before it happens, that the next switch is close. This paper treats that question as an event-forecasting problem. A method issues an alert, and the alert is credited only if it starts within a fixed lead window before a switch.
+
+Agarwal, Wang, and Balachandran trained a deep recurrent network on chaotic responses of a harmonically forced Duffing oscillator, in simulation and on an experimental bistable prototype, and used it to forecast the response.~\cite{Agarwal2021} Two studies look for precursors. Miao et al.\ approximated the Koopman operator with extended dynamic mode decomposition and reported that, for a chaotic Duffing oscillator and for X-ray binary light curves, the slowest-varying eigenfunction changed sign before transitions between states.~\cite{Miao2026} Feng proposed a coupled backward stochastic differential equation framework for precursors of metastable transitions in a stochastically forced Duffing oscillator.~\cite{Feng2026} Two others compute exit or uncertainty measures directly. Qian, Chen, and Sun computed first-passage probabilities of nonlinear stochastic systems with a radial basis function network that builds in the safe-domain boundary.~\cite{Qian2024} Zhang et al.\ propagated interval uncertainty through nonlinear dynamics with a linearization accelerated by Chebyshev polynomials and tested it on Duffing oscillators.~\cite{Zhang2023}
+
+We did not find a study that scores individual alerts for interwell switches against a lead window and an alert-rate limit, or that compares a learned and a physics-based alert score under a common calibration.
+
+We report a paired comparison of a GRU score and a 64-member physics ensemble score, with both alert rules calibrated by the same criterion and fixed before the 720 test trajectories were generated. We also characterize the long-run dynamics at each of the nine test settings by largest Lyapunov exponents, stroboscopic periods, and long-run switch rates, and we use this to separate switches on chaotic or cross-well attractors from switches that occur only during transients.
+
+\section{Model}
+\label{sec:model}
+\subsection{Equations of motion}
+The nondimensional state is $(x,v)\in\mathbb{R}^2$, where $x$ is displacement and $v=dx/dt$ is velocity in nondimensional time $t$. The equations are
+\begin{align}
+ \dot{x} &= v, \label{eq:xdot}\\
+ \dot{v} &= x-x^3-\gamma v+A\cos(\omega t+\phi),
+ \label{eq:duffing}
+\end{align}
+where $\gamma>0$ is the damping coefficient, $A>0$ is the drive amplitude, $\omega>0$ is the drive angular frequency, and $\phi\in[0,2\pi)$ is the initial drive phase in radians.
+
+Equations~(\ref{eq:xdot})--(\ref{eq:duffing}) follow from the dimensional oscillator $m\ddot X+c\dot X-k_1X+k_3X^3=F\cos(\Omega T+\phi)$, with displacement $X$ in m, time $T$ in s, mass $m$ in kg, damping constant $c$ in kg\,s$^{-1}$, stiffnesses $k_1$ in N\,m$^{-1}$ and $k_3$ in N\,m$^{-3}$, force amplitude $F$ in N, and drive frequency $\Omega$ in rad\,s$^{-1}$. With the length $L=(k_1/k_3)^{1/2}$ and rate $\omega_0=(k_1/m)^{1/2}$, the substitutions $x=X/L$ and $t=\omega_0T$ give $\gamma=c/(mk_1)^{1/2}$, $A=Fk_3^{1/2}/k_1^{3/2}$, and $\omega=\Omega/\omega_0$. Each of these groups is dimensionless. A drive period lasts $2\pi/\omega$ in $t$, or $2\pi/(\omega\omega_0)$ seconds, and a Lyapunov exponent $\lambda$ in units of $t^{-1}$ corresponds to $\lambda\omega_0$ in s$^{-1}$.
+
+\subsection{Properties of the flow}
+The potential is $V(x)=x^4/4-x^2/2$, with minima at $x=\pm1$ and barrier height $V(0)-V(\pm1)=1/4$. The energy $E=v^2/2+V(x)$ satisfies
+\begin{equation}
+\dot E=-\gamma v^2+Av\cos(\omega t+\phi)\le \frac{A^2}{4\gamma},
+\label{eq:energy}
+\end{equation}
+where the bound is the maximum of the right-hand side over $v$ and the drive phase. The vector field is smooth, so solutions exist and are unique locally. Equation~(\ref{eq:energy}) gives $E(t)\le E(0)+A^2t/(4\gamma)$, and $E$ bounds $|x|$ and $|v|$, so solutions remain bounded on every finite interval and extend to all $t\ge0$.
+
+The divergence of the vector field is $-\gamma$. Phase-space area therefore contracts by the factor $e^{-2\pi\gamma/\omega}$ per drive period, which lies between 0.27 and 0.41 at the test settings, and the two Lyapunov exponents satisfy $\lambda_1+\lambda_2=-\gamma$. In particular $\lambda_1\ge-\gamma/2$, with equality for a periodic orbit whose Floquet multipliers form a complex pair. The equations are invariant under $(x,v,t)\mapsto(-x,-v,t+\pi/\omega)$, which maps an orbit in one well to an orbit in the other.
+
+Without forcing ($A=0$), the equilibria are a saddle at the origin and two stable foci at $(\pm1,0)$. The saddle eigenvalues are $\mu_\pm=(-\gamma\pm\sqrt{\gamma^2+4})/2$ and the foci have eigenvalues $(-\gamma\pm\sqrt{\gamma^2-8})/2$. At the test settings $\mu_+$ lies between 0.888 and 0.918, so a small departure from the saddle grows by a factor $e$ in 3.2 to 3.9 samples of the measurement grid defined below. This growth time is comparable to the shortest credited lead of 4 samples.
+
+\subsection{Parameter settings}
+The nine test triples $(\gamma,A,\omega)$ are listed in Table~\ref{tab:settings}. They were reused from an earlier confirmation experiment. The predictors were trained on other settings of the form $(\gamma,A,\omega)=(0.20,0.30,1.20)+(0.03,0.05,0.12)\odot a$, where $\odot$ is the elementwise product. The training anchors $a$ were the eight corners of $[-0.9,0.9]^3$ and three interior points. Table~\ref{tab:settings} gives each test setting in the same normalized coordinates $a$. Settings 5 and 6 lie farthest outside the training range, at $a_2=-1.56$ and $a_3=1.48$.
+
+\subsection{Measurements and switch labels}
+Each record contains 161 samples at times $t_i=i\Delta t$, with $i=0,\ldots,160$ and $\Delta t=2\pi/(16\omega)$, so 16 samples span one drive period. The initial displacement, velocity, and phase are drawn independently and uniformly from $[-1.5,1.5]$, $[-1,1]$, and $[0,2\pi)$. The observed displacement is $y_i=x(t_i)+\sigma\epsilon_i$, with $\sigma=0.10s_x$, where $s_x=0.86886$ is the displacement standard deviation recorded with the training data and $\epsilon_i$ are independent standard normal draws.
+
+A well label is computed from a displacement sequence $z_0,z_1,\ldots$ as follows. The label is $+1$ if $z_i\ge0.4$ and $-1$ if $z_i\le-0.4$. Between the thresholds it keeps its previous value, and it is $0$ before either threshold has been reached. A switch at sample $i$ is a change of label between $i-1$ and $i$ from one nonzero value to the other. Two labels are used. The reference label $r_i$ is computed from $z_i=x(t_i)$, and it defines the switches that are scored. The observed label $w_i$ is computed from $z_i=y_i$, and it is the only label available to the predictors. At a forecast origin $i$, the target well is $-w_i$.
+
+The lead of origin $i$ is the number of samples $\ell\in\{1,\ldots,16\}$ to the first reference switch into the target well $-w_i$, or $\ell=0$ if there is none within 16 samples. A lead $4\le\ell\le16$ is timely. The window of 4 to 16 samples corresponds to one quarter to one drive period. The target therefore depends on the noisy history, while credit depends only on the reference switches. When $w_i=-r_i\ne0$, the target is the well that the reference trajectory already occupies, and a timely event then requires the trajectory to leave that well and return within 16 samples. Figure~\ref{fig:example} shows one record with its switches and the credit window of one switch.
+
+\begin{figure*}
+\includegraphics[width=\textwidth]{figures/fig1_trajectory.pdf}
+\caption{\label{fig:example}(a) Potential $V(x)=x^4/4-x^2/2$ with the well thresholds $x=\pm0.4$ (dashed). (b) First test record at setting 8 ($\gamma=0.188$, $A=0.345$, $\omega=1.145$, seed 913107): reference displacement $x(t_i)$ from DOP853 (line) and noisy readings $y_i$ with $\sigma=0.10s_x$ (open circles). Vertical lines mark reference switches; solid lines are eligible switches (samples 32 to 147) and the dotted line is outside that range. The gray band marks the monitored origins (samples 16 to 143), and the hatched band the origins whose alerts would be credited to the first eligible switch (4 to 16 samples before it).}
+\end{figure*}
+
+\section{Methods}
+\label{sec:methods}
+The scaling, energy bound, divergence, symmetry, and equilibrium eigenvalues of Sec.~\ref{sec:model} were checked symbolically in Wolfram Mathematica.
+
+\subsection{Reference trajectories}
+Reference trajectories were integrated with the explicit Runge--Kutta method DOP853 of Dormand and Prince~\cite{Hairer1993} as implemented in SciPy, with relative and absolute tolerances $2\times10^{-13}$ and $2\times10^{-15}$ and output at the sample times. Each trajectory was integrated a second time with tolerances $2\times10^{-12}$ and $2\times10^{-14}$. Over the nine test settings, the largest absolute difference in any state component between the two runs was $1.175\times10^{-5}$, at setting 1. The reference labels of the two runs agreed at every sample. An independent check in Mathematica solved one trajectory per setting, the one with the most switches, with 40-digit working precision and precision and accuracy goals of 14. Its switch samples matched those of the reference run at all nine settings.
+
+\subsection{Long-run regime diagnostics}
+\label{sec:regime}
+The regime at each setting was characterized from the 80 test initial states, which we regenerated from the archived seeds. Each state and a tangent vector were integrated with the classical fourth-order Runge--Kutta method at step $h=\Delta t/16$ for 1010 drive periods. The tangent vector was renormalized once per drive period, and the largest Lyapunov exponent $\lambda_1$ was estimated from the accumulated logarithms of the norms over the last 200 periods, following Benettin et al.~\cite{Benettin1980} A finite-time exponent $\lambda_{\rm rec}$ was computed in the same way over the first 10 drive periods, which is the length of one record. The stroboscopic period $p$ of the long-run motion was the smallest $p\le100$ for which the stroboscopic points over the last 200 periods agreed with their $p$-period shift to within $10^{-5}$ in both components. The long-run switch rate was the number of reference switches per drive period over the last 200 periods, using 16 samples per period. We classify a setting as chaotic if $\lambda_1>0.02$ for every initial state, as having an in-well attractor if no initial state switched during the last 200 periods, and as cross-well periodic otherwise.
+
+We checked these diagnostics for numerical artifacts. The same calculation with $h=\Delta t/8$ and 610 periods gave the same regime class at every setting, and its exponents differed from those at $h=\Delta t/16$ by less than the spread over initial states. The integrator at $h=\Delta t/16$ reproduced the number of eligible reference switches of the DOP853 records at every setting, while at $h=\Delta t/8$ the counts differed by one switch at settings 1 and 8, both chaotic. We also repeated the calculation in Mathematica with NDSolve for two test initial states per setting, with 300 discarded and 300 measured drive periods and precision and accuracy goals of 12. The periods and long-run switch rates agreed with Table~\ref{tab:settings}, and the exponents fell within the ranges given there. One Mathematica run at setting 2 stopped early because the unnormalized tangent vector grew too large, and we did not use it.
+
+\subsection{State estimate}
+Both predictors receive the drive phase and the values of $(\gamma,A,\omega)$ used to simulate the trajectory. At each forecast origin, an extended Kalman filter~\cite{Kalman1960,Simon2006} processes the last 16 readings, starting from a fixed Gaussian prior with mean $(0.0161,0.0053)$ and covariance with diagonal $(0.7567,0.1970)$ and off-diagonal $9.5\times10^{-4}$. These values are recorded in the \href{https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/blob/8f7cbad9b135db33e258c0c2cd9142e100c4f7c7/experiments/duffing/evolution/release/DuffingPairedWarning/runs/upgrade_first_entry_v1/lock.json}{archived model lock}. Each reading updates the estimate with measurement variance $\sigma^2$ and the Joseph form of the covariance update. Between readings, the mean and the state Jacobian are propagated with fourth-order Runge--Kutta at step $\Delta t/4$, and the covariance is mapped by the Jacobian with no process noise. The final covariance is symmetrized.
+
+\subsection{Direct ensemble score}
+The direct score is the fraction of 64 forecast trajectories whose first sampled entry into the target well occurs at a lead of 4 to 16 samples. The starting states are $\hat m+Lz^{(k)}$, $k=1,\ldots,64$, where $\hat m$ is the filtered mean, $L$ is the Cholesky factor of the filtered covariance with $10^{-10}$ added to its diagonal, and $z^{(k)}$ are the points of a fixed, scrambled two-dimensional Sobol sequence~\cite{JoeKuo2008} mapped by the standard normal quantile function. Each trajectory is propagated with fourth-order Runge--Kutta at step $\Delta t/4$. Its well label starts from the label of its initial displacement, with $w_i$ used inside the gap, and is updated at sample times with the thresholds above. The score therefore takes values $k/64$.
+
+\subsection{Recurrent score}
+The gated recurrent unit (GRU)~\cite{Cho2014} has 32 hidden units. At each step of the 16-reading window it receives the standardized displacement $(y_i-c_x)/s_x$ with $c_x=0.00708$, the cosine and sine of the drive phase, a reading-availability flag, the observed well label, and the scaled parameters $a$ defined above. The final hidden state is concatenated with 19 further inputs: the 16 displacements of a single forecast from the filtered mean, signed toward the target well and divided by $s_x$, and three auxiliary inputs that are zero for the single-forecast model. A linear layer maps these to three classes: first entry into the target well in 1--3 samples, first entry in 4--16 samples, and no entry within 16 samples. The score is the softmax probability of the timely class, averaged over two archived checkpoints trained with initialization seeds 6261011 and 6261012 for 12 epochs on 176 training trajectories.
+
+\subsection{Selective Chebyshev rule}
+A secondary rule blends the GRU score with the score of a GRU variant whose auxiliary inputs are Chebyshev forecast fractions. The Chebyshev forecast integrates 16 paths from a $4\times4$ tensor grid of Chebyshev nodes with radius 2.5 in the standardized state coordinates, evaluates first and second derivatives at the center, and forms a quadratic displacement approximation about the forecast from the filtered mean. The blend $(1-b)p_{\rm single}+bp_{\rm Cheb}$, with $b=0.449$, is used at origins where $|p_{\rm single}-0.644|\le0.061$ or where the smallest distance of the central forecast from the opposite threshold is at most 0.0041. These values were chosen earlier by differential evolution on selection data. The control applies the same alert rule to $p_{\rm single}$ at every origin.
+
+\subsection{Alert rule}
+An alert starts at an origin where the score has been at or above the start threshold $\theta$ for $q$ consecutive available origins. It ends when the score falls below $\theta-g$ or becomes unavailable, and a new alert can start only after the previous one has ended. Here $g\ge0$ is a hysteresis gap and $q$ is the persistence. A score is available when $w_i\ne0$ and all 16 readings in the window are present. For the two primary rules, $g$ and $q=3$ were chosen earlier on selection data from a common grid, and $\theta$ was then chosen on a calibration split of 144 trajectories at four other settings (1152 drive periods, 359 eligible switches) as the value that gave the most timely warnings with at most 4 uncredited alerts per 100 drive periods. The calibrated values were $\theta=0.74174$ and $g=0.10$ for the GRU, and $\theta=0.65625$ and $g=0.20$ for the direct ensemble. The two rules as originally published used $g=0$, $q=1$, and thresholds of 0.91710 (GRU) and 0.98438 (ensemble).
+
+\subsection{Scoring}
+Forecast origins run from sample 16 through sample 143, which is 128 origins or 8 drive periods per record. An alert that starts at origin $i$ with timely lead $\ell$ is assigned to the reference switch at $i+\ell$, provided that switch has not already been assigned. The recall denominator contains the reference switches at samples 32 through 147, for which the whole window of 4 to 16 samples lies within the monitored origins. An assignment to a switch outside this range carries no credit and no penalty. Every other alert start counts as uncredited: an alert with no target switch within 16 samples, one whose first target switch is 1 to 3 samples ahead, and a second alert for an already assigned switch. The uncredited rate is the number of uncredited alerts per 100 monitored drive periods. Median lead is computed over credited warnings for each rule, so two rules can be summarized over different switches.
+
+\subsection{Test protocol}
+The test used 80 new trajectories at each of the nine settings, with seeds 913100 to 913108. The rules and analysis plan were fixed before the new trajectories were generated. The analysis plan required the whole 95\% interval to lie on one side of zero before a difference in either recall or uncredited rate would be called. Paired differences were estimated from 10{,}000 bootstrap resamples of trajectories~\cite{Efron1979}, drawn within each setting with seed 20261205, and reported as 95\% percentile intervals. All rules were also checked against a reporting limit of 5 uncredited alerts per 100 drive periods at each setting.
+
+We re-implemented the alert and scoring logic independently of the archived code and applied it to the archived per-origin scores. It reproduced the archived per-trajectory counts of all six rules exactly.
+
+\section{Results}
+\label{sec:results}
+\subsection{Dynamical regime at each setting}
+\begin{table*}
+\caption{\label{tab:settings}Test settings and their long-run dynamics. $(\gamma,A,\omega)$ are the dimensionless parameters of Eq.~(\ref{eq:duffing}); $a$ gives the same setting in the normalized training coordinates of Sec.~\ref{sec:model}. Each setting used 80 initial states drawn with the listed seed. $\lambda_1$ is the median largest Lyapunov exponent (units of $t^{-1}$) over the 80 initial states, measured over drive periods 811 to 1010; the range is over initial states. $p$ is the stroboscopic period of the long-run motion (C: no period up to 100). Rate is the long-run number of switches per drive period over the same 200 periods. $\lambda_{\rm rec}$ is the median finite-time exponent over the first 10 drive periods. Eligible switches are reference switches at samples 32 to 147.}
+\begin{ruledtabular}
+\begin{tabular}{crrrrcrrcrrr}
+Setting & $\gamma$ & $A$ & $\omega$ & Seed & $a$ & $\lambda_1$ & $\lambda_1$ range & $p$ & Rate & $\lambda_{\rm rec}$ & Eligible\\
+\hline
+1 & 0.172 & 0.291 & 1.216 & 913100 & $(-0.93,-0.18,0.13)$ & 0.092 & 0.057 to 0.134 & C & 0.38 & 0.110 & 206\\
+2 & 0.233 & 0.340 & 1.109 & 913101 & $(1.10,0.80,-0.76)$ & 0.123 & 0.087 to 0.147 & C & 0.44 & 0.117 & 269\\
+3 & 0.198 & 0.251 & 1.274 & 913102 & $(-0.07,-0.98,0.62)$ & $-0.020$ & single value & 1 & 0 & 0.110 & 67\\
+4 & 0.223 & 0.304 & 1.313 & 913103 & $(0.77,0.08,0.94)$ & $-0.112$ & $-0.114$ to $-0.109$ & 2 & 0 & 0.095 & 136\\
+5 & 0.184 & 0.222 & 1.197 & 913104 & $(-0.53,-1.56,-0.02)$ & $-0.067$ & single value & 2 & 0 & 0.098 & 119\\
+6 & 0.203 & 0.285 & 1.377 & 913105 & $(0.10,-0.30,1.48)$ & $-0.101$ & $-0.103$ to $-0.010$ & 1 or 6 & 0 & 0.053 & 52\\
+7 & 0.238 & 0.287 & 1.187 & 913106 & $(1.27,-0.26,-0.11)$ & 0.147 & 0.126 to 0.180 & C & 0.25 & 0.136 & 135\\
+8 & 0.188 & 0.345 & 1.145 & 913107 & $(-0.40,0.90,-0.46)$ & 0.160 & 0.136 to 0.201 & C & 0.48 & 0.150 & 287\\
+9 & 0.213 & 0.293 & 1.153 & 913108 & $(0.43,-0.14,-0.39)$ & $-0.017$ & single value & 10 & 0.40 & 0.145 & 195\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+Table~\ref{tab:settings} lists the long-run behavior at each setting. Settings 1, 2, 7, and 8 are chaotic, with median $\lambda_1$ from 0.092 to 0.160 and long-run switch rates from 0.25 to 0.48 per drive period. In units of drive periods the Lyapunov times $1/(\lambda_1\cdot2\pi/\omega)$ are 2.1, 1.4, 1.3, and 1.1, so the credited lead window of at most one period is shorter than one Lyapunov time at every chaotic setting. Setting 9 has a period-10 orbit that crosses the barrier 0.40 times per drive period. At settings 3, 4, and 5 all 80 initial states reached a periodic orbit of period 1 or 2 confined to one well. Setting 6 has two coexisting in-well attractors, a period-1 orbit reached by 44 initial states and a period-6 orbit reached by 36. With $h=\Delta t/8$ the split was 42 and 38, which indicates initial states near a basin boundary. At settings 4 and 6 the period-1 or period-2 exponents equal $-\gamma/2$ to within the spread, as expected for complex Floquet multipliers.
+
+At settings 3 to 6, then, the long-run motion makes no switches, and all 374 eligible switches at these settings occurred during the transient within the first 10 drive periods. The finite-time exponents over the record are positive at all nine settings (medians 0.053 to 0.150), so the scored part of each record is a transient with local divergence even where the attractor is stable.
+
+For comparison, at the center of the training range, $(\gamma,A,\omega)=(0.2,0.3,1.2)$, five initial states all reached a cross-well period-5 orbit with $\lambda_1=-0.037$.
+
+\subsection{Primary comparison}
+\begin{table*}
+\caption{\label{tab:primary}Alert outcomes on the 720 test trajectories of Table~\ref{tab:settings}, with measurement noise $\sigma=0.10s_x$. All rows share the same 1466 eligible switches and 5760 monitored drive periods. A timely warning starts 4 to 16 samples before its switch. Lead is the median over warnings credited to each rule, in samples of $\Delta t=2\pi/(16\omega)$. $\theta$, $g$, and $q$ are the start threshold, hysteresis gap, and persistence.}
+\begin{ruledtabular}
+\begin{tabular}{lrrrrrr}
+Alert rule & $(\theta,g,q)$ & Timely & Recall (\%) & Uncredited & Per 100 periods & Lead\\
+\hline
+GRU with single forecast, tuned & (0.74174, 0.10, 3) & 1406 & 95.9 & 126 & 2.19 & 12\\
+Direct ensemble (64), tuned & (0.65625, 0.20, 3) & 1397 & 95.3 & 166 & 2.88 & 14\\
+GRU, original rule & (0.91710, 0, 1) & 1353 & 92.3 & 155 & 2.69 & 12\\
+Direct ensemble, published rule & (0.98438, 0, 1) & 1191 & 81.2 & 91 & 1.58 & 15\\
+Selective rule, control & (0.74573, 0.0213, 3) & 1407 & 96.0 & 133 & 2.31 & 12\\
+Selective rule, Chebyshev blend & (0.74573, 0.0213, 3) & 1408 & 96.0 & 135 & 2.34 & 12\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+\begin{table*}
+\caption{\label{tab:paired}Paired differences on the test set (first rule minus second; GRU and ensemble rows use the tuned rules, publ.\ is the published ensemble rule and orig.\ the original GRU rule), with 95\% percentile intervals from 10{,}000 bootstrap resamples of trajectories within each setting. Recall in percentage points; uncredited alerts per 100 drive periods.}
+\begin{ruledtabular}
+\begin{tabular}{lrcrc}
+Comparison & \multicolumn{2}{c}{Recall} & \multicolumn{2}{c}{Uncredited rate}\\
+\hline
+GRU $-$ ensemble & $+0.61$ & $[-0.40,1.63]$ & $-0.69$ & $[-1.06,-0.35]$\\
+Ens.\ tuned $-$ publ. & $+14.05$ & $[12.29,15.80]$ & $+1.30$ & $[0.78,1.82]$\\
+GRU tuned $-$ orig. & $+3.62$ & $[2.43,4.87]$ & $-0.50$ & $[-0.95,-0.05]$\\
+Chebyshev $-$ control & $+0.07$ & $[-0.14,0.28]$ & $+0.03$ & $[-0.05,0.12]$\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+The tuned GRU and the tuned direct ensemble gave 1406 and 1397 timely warnings (Table~\ref{tab:primary}). The paired recall difference was $+0.61$ percentage points with interval $[-0.40,1.63]$ (Table~\ref{tab:paired}), which includes zero. Under the pre-specified criterion the test therefore shows no difference in recall. The uncredited-alert difference was $-0.69$ per 100 drive periods with interval $[-1.06,-0.35]$: the GRU issued fewer uncredited alerts. All six rules stayed at or below 5 uncredited alerts per 100 periods at every setting; the tuned ensemble reached the limit exactly at setting 7.
+
+Tuning the alert rule changed the ensemble more than it changed the GRU. With its published rule the ensemble credited 1191 switches; with the tuned rule it credited 1397, at the cost of 1.30 more uncredited alerts per 100 periods. The GRU gained 3.62 percentage points of recall and issued 0.50 fewer uncredited alerts per 100 periods relative to its original rule.
+
+\subsection{Per-setting outcomes}
+\begin{figure}
+\includegraphics[width=\columnwidth]{figures/fig2_per_setting.pdf}
+\caption{\label{fig:setting}Timely recall (top) and uncredited alerts per 100 drive periods (bottom) of the two tuned rules at each test setting of Table~\ref{tab:settings}. Letters give the long-run regime: C chaotic, P cross-well periodic (period 10), I attractor confined to one well. The dotted line marks the calibration limit of 4 per 100 periods. 80 trajectories per setting, $\sigma=0.10s_x$.}
+\end{figure}
+
+\begin{table}
+\caption{\label{tab:persetting}Timely warnings out of eligible switches, and uncredited alerts per 100 drive periods (640 periods per setting), for the two tuned rules at each setting. Regime codes as in Fig.~\ref{fig:setting}.}
+\begin{ruledtabular}
+\begin{tabular}{ccrrrr}
+ & & \multicolumn{2}{c}{GRU, tuned} & \multicolumn{2}{c}{Ensemble, tuned}\\
+Setting & Regime & Timely & Uncr. & Timely & Uncr.\\
+\hline
+1 & C & 200/206 & 3.91 & 195/206 & 4.38\\
+2 & C & 262/269 & 2.03 & 261/269 & 1.56\\
+3 & I & 62/67 & 2.19 & 58/67 & 3.28\\
+4 & I & 128/136 & 2.03 & 126/136 & 3.13\\
+5 & I & 108/119 & 1.56 & 115/119 & 2.50\\
+6 & I & 44/52 & 1.25 & 50/52 & 2.34\\
+7 & C & 130/135 & 3.28 & 128/135 & 5.00\\
+8 & C & 283/287 & 1.41 & 279/287 & 1.41\\
+9 & P & 189/195 & 2.03 & 185/195 & 2.34\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+Figure~\ref{fig:setting} and Table~\ref{tab:persetting} give the outcomes by setting. The GRU had the higher recall at seven settings and the ensemble at settings 5 and 6. At those two settings the GRU recall was 90.8\% and 84.6\%, against 96.6\% and 96.2\% for the ensemble. The GRU issued fewer or equal uncredited alerts at eight settings; at setting 2 it issued more. The number of eligible switches ranged from 52 at setting 6 to 287 at setting 8, so per-setting recall is much less precise at the in-well settings.
+
+As a post hoc analysis that was not in the pre-specified plan, we pooled the settings by regime and applied the same stratified bootstrap. At the four chaotic settings, the GRU warned in time for 875 of 897 switches and the ensemble for 863 (difference $+1.34$ percentage points, interval $[0.23,2.47]$), with uncredited rates of 2.66 and 3.09 per 100 periods (difference $-0.43$, $[-0.94,0.08]$). At the cross-well periodic setting 9 the recall difference was $+2.05$ ($[0.50,4.17]$) and the rate difference $-0.31$ ($[-1.25,0.63]$). At the four in-well settings, the GRU warned in time for 342 of 374 switches and the ensemble for 349 (difference $-1.87$, $[-4.45,0.84]$), with uncredited rates of 1.76 and 2.81 (difference $-1.05$, $[-1.64,-0.47]$). These three groups were defined after the results were known, and the intervals are not adjusted for the number of comparisons.
+
+\subsection{Threshold scan and lead times}
+\begin{figure}
+\includegraphics[width=\columnwidth]{figures/fig3_tradeoff.pdf}
+\caption{\label{fig:tradeoff}Timely recall against uncredited alerts per 100 drive periods on the test set when the start threshold is swept with $g$ and $q$ held at their calibrated values (lines), and the calibrated operating points ($+$, GRU; $\times$, direct ensemble). The scan selects thresholds on test data and is a diagnostic only. Only thresholds at or above the value that maximizes recall are shown. 720 trajectories, 1466 eligible switches.}
+\end{figure}
+
+Figure~\ref{fig:tradeoff} shows the recall of each score as its start threshold is varied on the test data. At the largest recall achievable with at most 2, 2.5, and 3 uncredited alerts per 100 periods, the GRU warned in time for 1400, 1410, and 1418 switches and the ensemble 1374, 1384, and 1397.
+
+\begin{figure}
+\includegraphics[width=\columnwidth]{figures/fig4_leads.pdf}
+\caption{\label{fig:leads}Leads of credited warnings for the two tuned rules on the test set, in samples ($\Delta t=2\pi/(16\omega)$, 16 samples per drive period). Only leads of 4 to 16 samples are credited.}
+\end{figure}
+
+The lead distributions differ in shape (Fig.~\ref{fig:leads}). Of the ensemble's credited warnings, 688 of 1397 had a lead of exactly 14 samples, and 859 had a lead of 14 to 16. The GRU's credited warnings had a mode at 12 samples (513 of 1406), and 80 had a lead of 14 to 16. This peak is consistent with the alert logic. A forecast with a 16-sample horizon first sees a switch at lead 16, and with persistence $q=3$ the alert starts two origins later, at lead 14, if the score stays above threshold.
+
+\subsection{Selective Chebyshev rule}
+The Chebyshev blend was used at 4.20\% of available origins. The selective rule and its single-forecast control gave 1408 and 1407 timely warnings, a paired recall difference of $+0.07$ percentage points ($[-0.14,0.28]$) and an uncredited-rate difference of $+0.03$ per 100 periods ($[-0.05,0.12]$). The test does not resolve the direction of either effect.
+
+\section{Discussion}
+\label{sec:limits}
+\subsection{Interpretation}
+At the calibrated thresholds the GRU issued fewer uncredited alerts than the direct ensemble, and the recall interval includes zero. The ensemble's credited warnings arrived about two samples earlier at the median, but the two medians summarize different sets of credited switches. The threshold scan in Fig.~\ref{fig:tradeoff} places the GRU curve above the ensemble curve over the range of alert rates shown, which is consistent with the result at the calibrated thresholds.
+
+The regime analysis shows that the test mixes two kinds of switches. At the chaotic settings and at setting 9, switches recur on the attractor. At settings 3 to 6, every scored switch is a transient switch before the motion settles into one well. The post hoc grouping suggests that the ordering of the two methods in recall may differ between these groups, but the in-well interval includes zero and the groups were chosen after inspection. Settings 5 and 6, where the ensemble had the higher recall, are also the two settings whose normalized parameters lie farthest outside the training range of the GRU, while the ensemble uses the model equations directly. The present data cannot separate the effect of the in-well regime from the effect of parameter extrapolation, because both apply to these two settings. A test with in-well settings inside the training range, and chaotic settings outside it, would separate them.
+
+At the chaotic settings, the Lyapunov time is 1.1 to 2.1 drive periods, longer than the one-period credit window. Over the window, a small error in the initial state therefore grows on average by less than a factor of $e$. The high recall of the ensemble at these settings agrees with this. The unstable eigenvalue of the saddle gives an e-folding time of 3.2 to 3.9 samples, close to the minimum credited lead of 4 samples, so escape over the barrier is fast on the scale of the window.
+
+\subsection{Relation to prior work}
+Agarwal et al.\ forecast trajectories of a forced Duffing oscillator with a recurrent network~\cite{Agarwal2021}, and Miao et al.\ identified a Koopman eigenfunction whose sign change preceded transitions.~\cite{Miao2026} The present study differs in its output, which is a timed alert scored against a lead window and an alert-rate limit, and in the comparison of a learned score with a physics ensemble under one calibration criterion. Feng~\cite{Feng2026} and Qian et al.~\cite{Qian2024} study transitions or exits driven by noise in the dynamics. Here the dynamics are deterministic and the noise enters only through the measurements.
+
+\subsection{Limitations}
+All data are simulated, with one degree of freedom, Gaussian measurement noise of a single level ($\sigma=0.10s_x$), and oscillator parameters known exactly to both predictors. The test reused the nine settings of the earlier confirmation experiment, and the idea for the comparison came from inspection of those results, so the test is not independent of them in design. We did not test the tuned ensemble rule at higher noise. In an earlier experiment on different trajectories at $\sigma=0.25s_x$, the selective rule and its single-forecast control both issued 7.29 uncredited alerts per 100 periods, above the reporting limit of 5.
+
+The scores and labels are defined at sample times. A passage across a threshold and back between two samples is not counted as a switch, and the scores depend on $\Delta t$, the thresholds $\pm0.4$, and the window of 4 to 16 samples. We did not vary these choices. The records are 10 drive periods long, and at four settings the scored switches are all transient, so recall at those settings depends on the distribution of initial states. At setting 6 two in-well attractors coexist and the basin assignment of a few initial states changed with the integration step of the regime diagnostic; this affects only the regime labels, not the reference trajectories, which passed the two-tolerance check. At the chaotic settings, a change of integrator step shifted one eligible switch at two settings, which shows that individual switch times near a threshold are sensitive to integration error even though the DOP853 labels agreed at both tolerances.
+
+The optimizer settings used to train the GRU checkpoints are not reported, because the training script is not in the repository.
+
+\section{Conclusion}
+In a pre-specified test on 720 simulated trajectories at nine settings of a driven, damped double-well Duffing oscillator, a GRU score and a 64-member physics ensemble, each with a calibrated alert rule, gave warnings 4 to 16 samples ahead for 95.9\% and 95.3\% of 1466 switches. The recall difference was not resolved. The GRU issued fewer uncredited alerts (2.19 against 2.88 per 100 drive periods), and the ensemble warned earlier at the median (14 against 12 samples). Tuning the alert rule raised the ensemble's recall by 14 percentage points. Four of the nine settings are chaotic, one has a cross-well periodic orbit, and four have only in-well attractors. The 374 switches at the in-well settings, a quarter of those eligible, were all transient. The two settings where the ensemble had the higher recall are in-well settings that also lie outside the GRU training range.
+
+\section*{Data availability}
+The calibrated rules, trajectory seeds, per-origin scores, per-trajectory counts, bootstrap results, and tolerance checks are in the project repository under \texttt{experiments/duffing/evolution/fairness-test}, together with the scripts that generate and score the test and the Mathematica switch check. The scripts used for this paper are in \texttt{paper/nlin-cd/scripts}: \texttt{test\_trajectories.py} computes the regime diagnostics of Table~\ref{tab:settings}, \texttt{rescore.py} re-implements the alert and scoring logic and computes the post hoc regime groups, and \texttt{make\_figures.py} draws the figures. Package versions for the archived run are recorded in \texttt{results.json}.
+
+\bibliography{references}
+\end{document}

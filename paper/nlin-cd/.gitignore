@@ -1,0 +1,8 @@
+*.aux
+*.log
+*.out
+*.blg
+*.bbl
+*.synctex.gz
+*Notes.bib
+__pycache__/

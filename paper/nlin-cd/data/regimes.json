@@ -1,0 +1,228 @@
+{
+ "fair_0": {
+  "config": [
+   0.172,
+   0.291,
+   1.216
+  ],
+  "eligible_switches": 206,
+  "ftle_median": 0.10992315264270064,
+  "ftle_q": [
+   0.053510038450015916,
+   0.21116118907431267
+  ],
+  "long_lambda_median": 0.09166195452539179,
+  "long_lambda_range": [
+   0.05659011116362287,
+   0.13354127967057328
+  ],
+  "frac_chaotic": 1.0,
+  "periods": {
+   "0": 80
+  },
+  "long_switch_rate_per_period": 0.378625,
+  "frac_no_long_switch": 0.0,
+  "record_switches": 267
+ },
+ "fair_1": {
+  "config": [
+   0.233,
+   0.34,
+   1.109
+  ],
+  "eligible_switches": 269,
+  "ftle_median": 0.11699646609667647,
+  "ftle_q": [
+   0.07037708722951738,
+   0.18764810563409967
+  ],
+  "long_lambda_median": 0.12275976715714333,
+  "long_lambda_range": [
+   0.08687522088824891,
+   0.1472864201240347
+  ],
+  "frac_chaotic": 1.0,
+  "periods": {
+   "0": 80
+  },
+  "long_switch_rate_per_period": 0.4416874999999999,
+  "frac_no_long_switch": 0.0,
+  "record_switches": 353
+ },
+ "fair_2": {
+  "config": [
+   0.198,
+   0.251,
+   1.274
+  ],
+  "eligible_switches": 67,
+  "ftle_median": 0.10992464338466285,
+  "ftle_q": [
+   -0.004409238046727125,
+   0.18501020930081968
+  ],
+  "long_lambda_median": -0.01958048940506192,
+  "long_lambda_range": [
+   -0.019580489422421805,
+   -0.019580489381324073
+  ],
+  "frac_chaotic": 0.0,
+  "periods": {
+   "1": 80
+  },
+  "long_switch_rate_per_period": 0.0,
+  "frac_no_long_switch": 1.0,
+  "record_switches": 112
+ },
+ "fair_3": {
+  "config": [
+   0.223,
+   0.304,
+   1.313
+  ],
+  "eligible_switches": 136,
+  "ftle_median": 0.0948225268557871,
+  "ftle_q": [
+   0.0031217111455314733,
+   0.16992384270300737
+  ],
+  "long_lambda_median": -0.11155391414005848,
+  "long_lambda_range": [
+   -0.11412641325554576,
+   -0.10906912201776707
+  ],
+  "frac_chaotic": 0.0,
+  "periods": {
+   "2": 80
+  },
+  "long_switch_rate_per_period": 0.0,
+  "frac_no_long_switch": 1.0,
+  "record_switches": 180
+ },
+ "fair_4": {
+  "config": [
+   0.184,
+   0.222,
+   1.197
+  ],
+  "eligible_switches": 119,
+  "ftle_median": 0.0981741065724711,
+  "ftle_q": [
+   0.01925333467030994,
+   0.1857836422306809
+  ],
+  "long_lambda_median": -0.06662901043767117,
+  "long_lambda_range": [
+   -0.06662901045587281,
+   -0.06662901041565555
+  ],
+  "frac_chaotic": 0.0,
+  "periods": {
+   "2": 80
+  },
+  "long_switch_rate_per_period": 0.0,
+  "frac_no_long_switch": 1.0,
+  "record_switches": 150
+ },
+ "fair_5": {
+  "config": [
+   0.203,
+   0.285,
+   1.377
+  ],
+  "eligible_switches": 52,
+  "ftle_median": 0.05319076278025675,
+  "ftle_q": [
+   -0.05229312497024233,
+   0.1756342842736909
+  ],
+  "long_lambda_median": -0.10071523658610033,
+  "long_lambda_range": [
+   -0.1034244454143483,
+   -0.01033610469483435
+  ],
+  "frac_chaotic": 0.0,
+  "periods": {
+   "1": 44,
+   "6": 36
+  },
+  "long_switch_rate_per_period": 0.0,
+  "frac_no_long_switch": 1.0,
+  "record_switches": 92
+ },
+ "fair_6": {
+  "config": [
+   0.238,
+   0.287,
+   1.187
+  ],
+  "eligible_switches": 135,
+  "ftle_median": 0.1357065750288855,
+  "ftle_q": [
+   0.043490476498886654,
+   0.21412740655819518
+  ],
+  "long_lambda_median": 0.14726330177008412,
+  "long_lambda_range": [
+   0.12596224463850306,
+   0.17978512511196595
+  ],
+  "frac_chaotic": 1.0,
+  "periods": {
+   "0": 80
+  },
+  "long_switch_rate_per_period": 0.254375,
+  "frac_no_long_switch": 0.0,
+  "record_switches": 198
+ },
+ "fair_7": {
+  "config": [
+   0.188,
+   0.345,
+   1.145
+  ],
+  "eligible_switches": 287,
+  "ftle_median": 0.1498411808526641,
+  "ftle_q": [
+   0.08330248469144634,
+   0.21401635668701052
+  ],
+  "long_lambda_median": 0.15945166661661458,
+  "long_lambda_range": [
+   0.13553886049071107,
+   0.20066690563793727
+  ],
+  "frac_chaotic": 1.0,
+  "periods": {
+   "0": 80
+  },
+  "long_switch_rate_per_period": 0.47924999999999995,
+  "frac_no_long_switch": 0.0,
+  "record_switches": 394
+ },
+ "fair_8": {
+  "config": [
+   0.213,
+   0.293,
+   1.153
+  ],
+  "eligible_switches": 195,
+  "ftle_median": 0.14508786019219835,
+  "ftle_q": [
+   0.021062027224373402,
+   0.22571980970046612
+  ],
+  "long_lambda_median": -0.017121239060704396,
+  "long_lambda_range": [
+   -0.01712123906363397,
+   -0.017121239056503954
+  ],
+  "frac_chaotic": 0.0,
+  "periods": {
+   "10": 80
+  },
+  "long_switch_rate_per_period": 0.39999999999999997,
+  "frac_no_long_switch": 0.0,
+  "record_switches": 258
+ }
+}

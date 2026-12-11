@@ -10,6 +10,8 @@ Use the [original annotated guide](https://github.com/Jasonrex321/Neuromorphic-D
 | References for LaTeX | [BibTeX file](phase0_references.bib) |
 | References for citation software | [Research Information Systems file](phase0_papers.ris) |
 
+The Phase 0 files record the initial catalog. Use the [shared Zotero collection](https://www.zotero.org/groups/6702333/collections/37TUR7NF) for later additions to that collection.
+
 See the [project bibliography](BIBLIOGRAPHY.md) for the later work and the combined BibTeX file.
 
 See the [current study](../../experiments/duffing/README.md) for the Duffing experiment and its results.

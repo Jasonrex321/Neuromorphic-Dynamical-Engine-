@@ -1,0 +1,3 @@
+# Results in report/ were made with numpy 2.5.3 and matplotlib 3.11.2 on Python 3.13.18.
+numpy>=1.26
+matplotlib>=3.8

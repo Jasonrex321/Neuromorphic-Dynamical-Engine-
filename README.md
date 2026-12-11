@@ -93,6 +93,7 @@ These times come from one central processing unit thread on one computer.
 | Technical terms, units, and result fields | [Terms and measurements](experiments/duffing/TERMS.md) |
 | Reference solver, reference data, and clean switch test | [Duffing team handoff release](https://github.com/Jasonrex321/Neuromorphic-Dynamical-Engine-/releases/tag/duffing-team-handoff-v1) |
 | Project sources and citation file | [Bibliography](docs/literature/BIBLIOGRAPHY.md) |
+| Earlier two-choice simulation | [Two-choice competition model](simulations/two_choice/README.md) |
 | Open questions and earlier research | [Research roadmap](ROADMAP.md) |
 
 The repository name comes from an earlier research plan about neuromorphic models. The current study is the Duffing study above.
