@@ -4,3 +4,4 @@ stage screen
   baseline physics256_est25: 0.9154
 screen generation 0: best this batch 0.9237, best so far 0.9237, 60 screened [346s]
 screen generation 1: best this batch 0.9358, best so far 0.9358, 120 screened [389s]
+screen generation 2: best this batch 0.9305, best so far 0.9358, 180 screened [373s]
