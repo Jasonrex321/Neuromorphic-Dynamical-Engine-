@@ -1,0 +1,9 @@
+=== 2026-12-11T21:41:37Z inputs
+development rows match the extended study
+=== 2026-12-11T21:41:40Z tuning
+stage screen
+  baseline physics64_est10: 0.9152
+  baseline physics16_est17: 0.9192
+  baseline physics256_est25: 0.9154
+screen generation 0: best this batch 0.9237, best so far 0.9237, 60 screened [346s]
+screen generation 1: best this batch 0.9358, best so far 0.9358, 120 screened [389s]
