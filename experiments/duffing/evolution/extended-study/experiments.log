@@ -428,3 +428,24 @@ stage alerts
   alerts combined cap 2: 11596 rules, chosen 0.9183 (nudged q25 0.9037; wins 1/50 resamples) select 1409/1453 alerts 1.30 lead 9.0 [719s]
   alerts combined cap 3: 11587 rules, chosen 0.9275 (nudged q25 0.9176; wins 0/50 resamples) select 1417/1453 alerts 1.91 lead 10.0 [722s]
   alerts combined cap 5: 11571 rules, chosen 0.9301 (nudged q25 0.9185; wins 1/50 resamples) select 1414/1453 alerts 3.02 lead 8.0 [713s]
+  alerts combined cap 4: 11593 rules, chosen 0.9298 (nudged q25 0.9210; wins 0/50 resamples) select 1414/1453 alerts 3.02 lead 8.0 [774s]
+frozen 2 {'width': 37, 'history': 13, 'features': 'direct', 'head': 3, 'layers': 1} {'pool': 'in', 'settings': 88, 'per': 8, 'high': 0.0}
+  gru_cap2: {'method': 'gru', 'alpha': 0.8117, 'k': 4, 'n': 8, 'gap': 0.0613, 'cooldown': 7, 'cap': 2.0, 'threshold': 0.5207464868699002}
+  gru_cap3: {'method': 'gru', 'alpha': 1.0, 'k': 7, 'n': 14, 'gap': 0.0019, 'cooldown': 2, 'cap': 3.0, 'threshold': 0.14348585903644562}
+  gru_cap4: {'method': 'gru', 'alpha': 1.0, 'k': 7, 'n': 14, 'gap': 0.0017, 'cooldown': 2, 'cap': 4.0, 'threshold': 0.14348585903644562}
+  gru_cap5: {'method': 'gru', 'alpha': 1.0, 'k': 7, 'n': 14, 'gap': 0.0014, 'cooldown': 2, 'cap': 5.0, 'threshold': 0.14348585903644562}
+  gru_cap4_lead10: {'method': 'gru', 'alpha': 1.0, 'k': 7, 'n': 14, 'gap': 0.0027, 'cooldown': 2, 'cap': 4.0, 'threshold': 0.14348585903644562}
+  physics_cap2: {'method': 'physics', 'variant': 'physics256_est17', 'alpha': 0.7871, 'k': 8, 'n': 15, 'gap': 0.0069, 'cooldown': 0, 'cap': 2.0, 'threshold': 0.40148452493810416}
+  physics_cap3: {'method': 'physics', 'variant': 'physics16_est17', 'alpha': 0.7126, 'k': 7, 'n': 14, 'gap': 0.002, 'cooldown': 3, 'cap': 3.0, 'threshold': 0.4027826692126889}
+  physics_cap4: {'method': 'physics', 'variant': 'physics16_est17', 'alpha': 1.0, 'k': 7, 'n': 10, 'gap': 0.048, 'cooldown': 2, 'cap': 4.0, 'threshold': 0.375}
+  physics_cap5: {'method': 'physics', 'variant': 'physics16_est25', 'alpha': 1.0, 'k': 8, 'n': 13, 'gap': 0.0, 'cooldown': 1, 'cap': 5.0, 'threshold': 0.375}
+  physics_cap4_lead10: {'method': 'physics', 'variant': 'physics16_est17', 'alpha': 1.0, 'k': 7, 'n': 10, 'gap': 0.0284, 'cooldown': 2, 'cap': 4.0, 'threshold': 0.375}
+  combined_cap2: {'method': 'combined', 'variant': 'physics64_est17', 'w': 0.6272, 'mode': 'mean', 'alpha': 0.8987, 'k': 8, 'n': 16, 'gap': 0.0071, 'cooldown': 1, 'cap': 2.0, 'threshold': 0.24947611734725547}
+  combined_cap3: {'method': 'combined', 'variant': 'physics16_est17', 'w': 0.9974, 'mode': 'mean', 'alpha': 1.0, 'k': 7, 'n': 14, 'gap': 0.0016, 'cooldown': 2, 'cap': 3.0, 'threshold': 0.14418967964425686}
+  combined_cap4: {'method': 'combined', 'variant': 'physics16_est17', 'w': 0.3363, 'mode': 'mean', 'alpha': 1.0, 'k': 9, 'n': 13, 'gap': 0.0204, 'cooldown': 0, 'cap': 4.0, 'threshold': 0.2123245585175231}
+  combined_cap5: {'method': 'combined', 'variant': 'physics16_est17', 'w': 0.3536, 'mode': 'mean', 'alpha': 1.0, 'k': 9, 'n': 13, 'gap': 0.0003, 'cooldown': 1, 'cap': 5.0, 'threshold': 0.20717851003184912}
+  combined_cap4_lead10: {'method': 'combined', 'variant': 'physics64_est17', 'w': 0.2582, 'mode': 'logit', 'alpha': 1.0, 'k': 7, 'n': 15, 'gap': 0.0322, 'cooldown': 2, 'cap': 4.0, 'threshold': 0.31550308907762187}
+  scaled_gru: {'source': 'scaled_gru', 'threshold': 0.1036260726254272, 'gap': 0.0, 'persistence': 7}
+  physics_scaled: {'source': 'physics64_est10', 'threshold': 0.171875, 'gap': 0.0, 'persistence': 8}
+  gru_tuned: {'source': 'archived_gru', 'threshold': 0.7417398820752684, 'gap': 0.1, 'persistence': 3}
+  physics_tuned: {'source': 'physics64_est10', 'threshold': 0.65625, 'gap': 0.2, 'persistence': 3}

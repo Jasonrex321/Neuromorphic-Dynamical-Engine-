@@ -9,3 +9,5 @@
 === extended experiments Thu Dec 10 22:19:05 UTC 2026
 --- restarted with decision criteria and the review stop Thu Dec 10 22:39:26 UTC 2026
 === extended experiments Thu Dec 10 22:39:26 UTC 2026
+=== frozen Fri Dec 11 00:11:21 UTC 2026; protocol.json sha256 dd143ad4436d289114b5e524f652df98226800b037bb409fad9d4c2fbc6c7343
+Stopping here. Read protocol.json, then run: python3 -B final_test.py --confirm <sha256> >> final_test.log 2>&1
