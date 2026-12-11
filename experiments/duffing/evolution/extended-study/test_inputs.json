@@ -1,0 +1,36 @@
+{
+  "note": "Save the test inputs that scores.npz lacks, so the final test can be rescored without the data cache.\n\nfinal_test.py saved the GRU scores, Direct Physics 64 with the 0.10 estimator, and the per-trajectory counts.\nThe frozen physics and combined rules use other Direct Physics variants, and rescoring also needs the\navailability, lead and switch arrays. This script copies them from the cached test data into test_inputs.npz.\nIt was run once, after the final test. It changes no result.",
+  "physics_variants": [
+    "physics16_est17",
+    "physics16_est25",
+    "physics256_est17",
+    "physics64_est10",
+    "physics64_est17"
+  ],
+  "cache_sha256": {
+    "final_in_nominal_est10": "618225f79a24700d706219809666281396bba1e82bf3339b63bc962d748a3a3d",
+    "final_in_nominal_est17": "0ecc739882dfd206626df1378b15e72df676aa22fae7e488e2a0f482fbbd3aca",
+    "final_in_nominal_est25": "5cf3ee69e2d61013ce003bb9378b974c22973f84d521d34e672de99b268dd8d7",
+    "final_out_nominal_est10": "684db19b4b889da221a6e9eee328263abb1eeb8ab666b8690690950f09630796",
+    "final_out_nominal_est17": "7f637338a378352c64f9667c2544a86bc38c80eb086465c11fb40b1f0d84610d",
+    "final_out_nominal_est25": "9796fc6e9991db9fef0515a3c7d970d4bcbf52947a37286caec9a96e18f923df",
+    "final_in_high_noise_est10": "2852a770044e5b2fd6534952125ee6754e944a9e221418d78d415e7baa5e731f",
+    "final_in_high_noise_est17": "cb5eb9f3c0302a17082e267ea881dfc654aa25050fba9c0c1af0887a3886b27b",
+    "final_in_high_noise_est25": "322af6624f129a61e08032ee619e07fdc1211ef2a8dc90e3cedf36a2da24c265",
+    "final_out_high_noise_est10": "f3198297dfbfa4255ef5e7db1e902245f95d4bf1566fa1c41b7996bdbf8bfd01",
+    "final_out_high_noise_est17": "9e504772ed3a6ce72bb49f2cb24f569691d9c2d8c5d2ec5acd61afa5bf5e15f9",
+    "final_out_high_noise_est25": "ed2e1187499cafaed68c9a2ce570f614f44c50218e617440b0c735cec7645d59",
+    "final_in_bias_est10": "f894488a57e1023c215f9d6aaa5976b4180ae07deda5e512ff08abc1c7a38641",
+    "final_in_bias_est17": "729bcdb0cb320adda4eec5e0c9f65e0c4f8a30c1aec642d55ac1c2734426cf6e",
+    "final_in_bias_est25": "f72cdbb96058be403993bb622a830540d7b53ed4649a56b59f61fba7814116e4",
+    "final_out_bias_est10": "d23a3ac6783e5afe6035f1fd29a181eb06be865329a6a1386ddfd5be3bc3f8f3",
+    "final_out_bias_est17": "1740d0d859a744a6b6dcaf86f41ad0615834a327ea14c5fed6b261d26a161232",
+    "final_out_bias_est25": "24415c25d4b28d6735fe9bb9569d4d9b36c519f4a8b675265c3a8b18e67360f8",
+    "final_in_drift_drift_est10": "9754f067e56fa7430b6d5f853bf0d07e18ac0872c61ababc548aa1096fd4c4b4",
+    "final_in_drift_drift_est17": "3d0ce950188cd699974b45e4111f0d3f70ac8570bedc1361c156409f56dbb4cf",
+    "final_in_drift_drift_est25": "c6a9bb84f56135e4232ff2257205fc439c275332bb5b911a2ddcaed42681a28c",
+    "final_out_drift_drift_est10": "a3e1d37cd9187d95815ca522d46e5fa0872809ff5d2fb02f165cf7237e6d4f36",
+    "final_out_drift_drift_est17": "3417d9165ce05e95d004f75915e9ebc3797fa2cbb87fbce57f9543c9522095c7",
+    "final_out_drift_drift_est25": "a6e3a50bcaf7b9056819db2a177cae8fb60bc66d974a847612441328813f37f0"
+  }
+}

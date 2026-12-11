@@ -1,0 +1,28 @@
+{
+  "checkpoint": "checkpoints/587a67ffb51cb39a_941001.pt",
+  "seed": 941001,
+  "epochs": 14,
+  "training": {
+    "pool": "in",
+    "settings": 88,
+    "per": 8,
+    "high": 0.0
+  },
+  "train_trajectories": 704,
+  "best_epoch": 12,
+  "seconds": 43.4,
+  "weights_identical": true,
+  "max_weight_difference": 0.0,
+  "max_probability_difference": {
+    "calibrate": 0.0,
+    "select": 0.0,
+    "shift": 0.0,
+    "high": 0.0,
+    "out": 0.0
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.3.5",
+    "torch": "2.14.0+cu130"
+  }
+}

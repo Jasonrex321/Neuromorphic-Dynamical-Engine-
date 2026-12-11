@@ -1,0 +1,35 @@
+{
+  "rules": 19,
+  "cells": 152,
+  "counts_identical": 152,
+  "totals_identical": 152,
+  "differences": [],
+  "primary": {
+    "rescored": {
+      "recall_pp": 0.45863767623577356,
+      "recall_pp_ci": [
+        0.10167295215439187,
+        0.8182817810593983
+      ],
+      "uncredited_per100": -1.2239583333333335,
+      "uncredited_per100_ci": [
+        -1.3845486111111112,
+        -1.067708333333333
+      ]
+    },
+    "reported": {
+      "recall_pp": 0.45863767623577356,
+      "recall_pp_ci": [
+        0.10167295215439187,
+        0.8182817810593983
+      ],
+      "uncredited_per100": -1.2239583333333335,
+      "uncredited_per100_ci": [
+        -1.3845486111111112,
+        -1.067708333333333
+      ]
+    },
+    "identical": true
+  },
+  "passed": true
+}
