@@ -4,7 +4,9 @@ This experiment uses simulated position readings to predict entry into the oppos
 
 ## Main result
 
-With a tuned alert rule for each method, the neural network and Direct Physics 64 gave timely warnings for 1,406 and 1,397 of 1,466 switches. The test showed no clear difference in recall. The network gave fewer uncredited alerts. Direct Physics 64 warned two samples earlier at the median. See the [fairness test](evolution/fairness-test/README.md).
+In the [extended study](evolution/extended-study/README.md), every tunable part of both methods was searched on development data. Both alert rules were held to the same cap of four uncredited alerts per 100 drive periods on calibration data. On 2,880 new trajectories with 5,887 eligible switches at nominal noise, the neural network gave 5,745 timely warnings and Direct Physics with 16 forecasts gave 5,718. The recall difference was +0.46 percentage points (95 percent interval +0.10 to +0.82). The network gave 2.24 uncredited alerts per 100 drive periods, against 3.46 (difference -1.22, interval -1.38 to -1.07). By the criteria stated before the test, the network gave more timely warnings and fewer uncredited alerts. The recall difference is small, and the development was adaptive.
+
+In the earlier [fairness test](evolution/fairness-test/README.md), each method had a tuned threshold, gap and persistence. The neural network and Direct Physics 64 gave timely warnings for 1,406 and 1,397 of 1,466 switches. That test showed no clear difference in recall. The network gave fewer uncredited alerts. Direct Physics 64 warned two samples earlier at the median.
 
 The other tests on this page were made during development. In most of them, Direct Physics 64 had a single alert threshold and no persistence or hysteresis. Do not use those tests to rank the network against Direct Physics 64.
 

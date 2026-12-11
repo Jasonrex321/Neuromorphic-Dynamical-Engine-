@@ -14,7 +14,7 @@ The selected rule starts an alert after three consecutive scores reach the start
 
 ## Main result
 
-The [fairness test](#fairness-test) is the direct comparison of the network and Direct Physics 64. The other tests are development tests.
+The [extended study](#extended-study) is the largest direct comparison of the network and Direct Physics. It searched every tunable part of both methods on development data and tested the frozen choices once. The [fairness test](#fairness-test) is the earlier direct comparison. The other tests are development tests.
 
 ## Results from the second nominal-noise test
 
@@ -34,6 +34,19 @@ Direct Physics 64 did not have a tuned alert rule in this test. Do not use the d
 Selective Chebyshev used the Chebyshev score at 4.25 percent of the available forecast origins. The paired 95 percent interval for the increase in timely warning recall was 0.00 to 0.65 percentage points.
 
 The high-noise test used the same trajectories. Both tuned rules gave 679 timely warnings and 7.29 uncredited alerts per 100 drive periods. This rate is above the limit of five. Only two of the nine settings met the limit. See the [test results and paired intervals](evidence/confirmation_results.json).
+
+## Extended study
+
+The [extended study](extended-study/README.md) searched the network's training data, noise mix, setting range, network settings and seeds, and the number of Direct Physics forecasts and its assumed sensor noise. It searched a wider family of alert rules for both methods and for a combined score, at caps of 2, 3, 4 and 5 uncredited alerts per 100 drive periods. The frozen rules were scored once on 3,840 new trajectories. The [scaled search](scaled-search/README.md) of 1,584 network settings gave its starting network settings.
+
+The primary comparison used the cap of four, nominal noise and the nine in-range settings: 2,880 trajectories with 5,887 eligible switches.
+
+| Method with the cap-four rule | Timely warnings | Uncredited alerts per 100 drive periods | Median lead in samples |
+| --- | ---: | ---: | ---: |
+| Network | 5,745 | 2.24 | 10 |
+| Direct Physics, 16 forecasts | 5,718 | 3.46 | 10 |
+
+The recall difference was +0.46 percentage points (95 percent interval +0.10 to +0.82). The alert difference was -1.22 per 100 drive periods (-1.38 to -1.07). By the frozen criteria, the network gave more timely warnings and fewer uncredited alerts. The recall difference is small. In the exploratory conditions, the network gave fewer uncredited alerts in all eight, but lower recall with a damping bias. No method met the limit of five at high noise. The development was adaptive and the tuning effort was unequal. See the [limits](extended-study/README.md#limits).
 
 ## Fairness test
 
@@ -102,6 +115,7 @@ Each run calculates one score from a prepared measurement window. The time inclu
 | Trained network weights | [Checkpoint directory](evidence/checkpoints/) |
 | Reference source and network weights | [Reference directory](release/DuffingPairedWarning/) |
 | File checksums | [Checksum list](SHA256SUMS.txt) |
+| Extended study and scaled search | [Extended study](extended-study/README.md), [Scaled search](scaled-search/README.md) |
 
 ## Reproduce a test
 
@@ -122,5 +136,6 @@ Use Python 3.13 and the packages in [requirements.txt](requirements.txt). The te
 | Repeat the second nominal-noise test and its high-noise test | `python -B confirm.py` |
 | Repeat calibration at two sensor noise levels | `python -B noise_policy.py` |
 | Repeat the later alert and state estimator tests | `python -B followup.py --observer` |
+| Check the extended study and replay its final test | `python -B extended-study/verify.py` |
 
 A repeat run can replace files in the working copy. The computer and its workload can change the measured times.

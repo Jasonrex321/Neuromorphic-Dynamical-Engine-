@@ -10,17 +10,33 @@ The predictor uses position readings up to the current sample. It gives a warnin
 
 ## Answer
 
-Yes, for this simulated system at the nominal sensor noise. With a tuned alert rule, both methods gave a timely warning for 95 to 96 percent of switches.
+Yes, for this simulated system at the nominal sensor noise. With a tuned alert rule, both methods gave a timely warning for 95 to 98 percent of switches.
 
-- The test showed no clear difference in timely warnings between the neural network and the direct physics forecast.
-- The neural network gave fewer uncredited alerts.
-- The direct physics forecast warned earlier and used less computation time.
+- In the largest test, with every tunable part of both methods searched, the neural network gave slightly more timely warnings (+0.46 percentage points) and fewer uncredited alerts than the direct physics forecast.
+- The earlier fairness test showed no clear difference in timely warnings. The neural network gave fewer uncredited alerts there too.
+- The direct physics forecast used less computation time. In the fairness test, it also warned earlier.
 - The Chebyshev forecasts gave no measurable gain over a single physics forecast.
 - At the higher sensor noise, the selective Chebyshev rule and its single-forecast version gave more uncredited alerts than the limit of five.
 
 ## Main result
 
-The [fairness test](experiments/duffing/evolution/fairness-test/README.md) tuned the alert rule for both methods. It then scored both on 720 new trajectories with 1,466 eligible switches. The sensor noise was nominal.
+The [extended study](experiments/duffing/evolution/extended-study/README.md) searched every tunable part of both methods on development data: for the network, its training data, noise mix, setting range, settings and seeds; for Direct Physics, the number of forecasts and the sensor noise its state estimator assumes. It searched a wider family of alert rules for both, at the same cap of four uncredited alerts per 100 drive periods on calibration data. A person read the frozen protocol before the test ran once. The test used 2,880 new trajectories with 5,887 eligible switches at nominal noise.
+
+| Method with the frozen rule | Timely warnings out of 5,887 | Share | Uncredited alerts per 100 drive periods | Median lead in samples |
+| --- | ---: | ---: | ---: | ---: |
+| Gated recurrent unit with direct forecast inputs | 5,745 | 97.6% | 2.24 | 10 |
+| Direct Physics with 16 forecasts | 5,718 | 97.1% | 3.46 | 10 |
+
+| Network minus Direct Physics | Difference | 95 percent interval |
+| --- | ---: | --- |
+| Timely recall, percentage points | +0.46 | +0.10 to +0.82 |
+| Uncredited alerts per 100 drive periods | -1.22 | -1.38 to -1.07 |
+
+By the criteria stated before the test, the network gave more timely warnings and fewer uncredited alerts. The recall difference is small: 27 timely warnings out of 5,887. The development was adaptive, and the network had more tuning. All other comparisons in that study are exploratory. With a damping bias, the network had lower recall. At high noise, neither method met the limit of five uncredited alerts.
+
+### Earlier fairness test
+
+The [fairness test](experiments/duffing/evolution/fairness-test/README.md) tuned the alert threshold, gap and persistence for both methods. It then scored both on 720 new trajectories with 1,466 eligible switches. The sensor noise was nominal.
 
 | Method with tuned alert rule | Timely warnings out of 1,466 | Share | Uncredited alerts per 100 drive periods | Median lead in samples |
 | --- | ---: | ---: | ---: | ---: |
@@ -48,7 +64,7 @@ Direct Physics 64 makes forecasts from 64 possible starting states. A gated recu
 
 ### Correction to the earlier comparison
 
-An earlier test with 768 eligible switches compared a tuned network rule (746 timely warnings) with the published Direct Physics 64 rule (614). That comparison was not fair, because only the network had a tuned alert rule. Use the fairness test to compare the two methods.
+An earlier test with 768 eligible switches compared a tuned network rule (746 timely warnings) with the published Direct Physics 64 rule (614). That comparison was not fair, because only the network had a tuned alert rule. Use the extended study or the fairness test to compare the two methods.
 
 On the earlier test, the original network with Chebyshev forecasts gave 702 timely warnings with 2.99 uncredited alerts per 100 drive periods. With only a tuned alert rule, it gave 743 with 2.15. The selective Chebyshev rule gave 746 with 2.57.
 
@@ -62,7 +78,7 @@ Nominal noise has a standard deviation of 10 percent of the reference position s
 | Tuned rule with a single forecast, earlier trajectories | 679 / 768 | 88.4% | 7.29 |
 | Single forecast with a smoothed score, follow-up trajectories | 450 / 571 | 78.8% | 2.99 |
 
-The two parts of this table use different trajectories. We did not test the tuned Direct Physics 64 rule at high noise.
+The two parts of this table use different trajectories. In the extended study, both tuned methods were scored at high noise as an exploratory condition. Neither met the limit of five: the network gave 6.23 and Direct Physics 6.95 uncredited alerts per 100 drive periods.
 
 ## Computation time
 
@@ -82,12 +98,14 @@ These times come from one central processing unit thread on one computer.
 - The idea for the fairness test came from a look at the earlier test set.
 - The fairness test used the same nine oscillator settings as the earlier test, with new random seeds.
 - The fairness test used only the nominal sensor noise.
+- The extended study also used the nine settings of the earlier tests, with new seeds. Its development code changed after development results had been seen, and the network had far more tuning than Direct Physics. See its [limits](experiments/duffing/evolution/extended-study/README.md#limits).
 
 ## Experiment files
 
 | Item | Location |
 | --- | --- |
 | Methods, equations, comparisons, and test limits | [Experiment guide](experiments/duffing/README.md) |
+| Test that searched every tunable part of both methods | [Extended study](experiments/duffing/evolution/extended-study/README.md) |
 | Test that tuned both alert rules | [Fairness test](experiments/duffing/evolution/fairness-test/README.md) |
 | Code, saved results, and test commands | [Evolution study](experiments/duffing/evolution/README.md) |
 | Technical terms, units, and result fields | [Terms and measurements](experiments/duffing/TERMS.md) |
