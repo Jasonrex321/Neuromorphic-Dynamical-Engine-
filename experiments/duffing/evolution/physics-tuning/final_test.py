@@ -185,9 +185,11 @@ def main():
             output["results"][label] = dict(metrics=table, paired=comparisons, diagnostic_curves=curves)
             prefix = f"{condition}_{part}"
             saved.update({f"{prefix}_counts_{k}": v for k, v in counts.items()})
-            saved.update({f"{prefix}_p_{k}": v.astype(np.float32) for k, v in scores.items()})
+            # float64 for the continuous physics scores (tuned, hybrid); float32 for the GRU, as in the extended
+            # study, and for ext, whose values are multiples of 1/16 and so exact in float32
+            saved.update({f"{prefix}_p_{k}": v.astype(np.float64 if k in ("tuned", "hybrid") else np.float32)
+                          for k, v in scores.items()})
             saved.update({f"{prefix}_rows_{k}": rec[k] for k in I.ROW_KEYS})
-            saved[f"{prefix}_features"] = extra.astype(np.float32)
             print(label, flush=True)
             for name, m in table.items():
                 print(f"  {name:22s} {m['hits']}/{m['events']} recall {100 * m['recall']:.2f}% uncredited/100 "
