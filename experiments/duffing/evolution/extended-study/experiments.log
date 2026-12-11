@@ -425,3 +425,4 @@ stage alerts
   alerts physics cap 4: 11841 rules, chosen 0.9298 (nudged q25 0.9023; wins 0/50 resamples) select 1411/1453 alerts 3.17 lead 10.0 [438s]
   alerts physics cap 2: 11893 rules, chosen 0.9220 (nudged q25 0.9034; wins 1/50 resamples) select 1412/1453 alerts 1.39 lead 9.0 [569s]
   alerts physics cap 3: 11859 rules, chosen 0.9272 (nudged q25 0.9161; wins 0/50 resamples) select 1410/1453 alerts 2.11 lead 10.0 [578s]
+  alerts combined cap 2: 11596 rules, chosen 0.9183 (nudged q25 0.9037; wins 1/50 resamples) select 1409/1453 alerts 1.30 lead 9.0 [719s]
