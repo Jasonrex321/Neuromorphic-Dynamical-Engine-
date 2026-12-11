@@ -283,3 +283,66 @@ drift/in
   matched-rate diagnostic gru: 2: 5610, 2.5: 5610, 3: 5658, 4: 5670, 5: 5670
   matched-rate diagnostic physics: 2: 5477, 2.5: 5613, 3: 5613, 4: 5646, 5: 5646
   matched-rate diagnostic combined: 2: 5573, 2.5: 5655, 3: 5655, 4: 5676, 5: 5676
+drift/out
+  gru_cap2               1999/2121 recall 94.25% uncredited/100 2.27 lead 13.0 early 0.862 under cap 6/6
+  gru_cap3               2042/2121 recall 96.28% uncredited/100 2.63 lead 10.0 early 0.884 under cap 6/6
+  gru_cap4               2042/2121 recall 96.28% uncredited/100 2.63 lead 10.0 early 0.884 under cap 6/6
+  gru_cap5               2042/2121 recall 96.28% uncredited/100 2.63 lead 10.0 early 0.884 under cap 6/6
+  gru_cap4_lead10        2042/2121 recall 96.28% uncredited/100 2.63 lead 10.0 early 0.884 under cap 6/6
+  physics_cap2           2026/2121 recall 95.52% uncredited/100 2.25 lead 9.0 early 0.858 under cap 6/6
+  physics_cap3           2030/2121 recall 95.71% uncredited/100 2.98 lead 10.0 early 0.888 under cap 6/6
+  physics_cap4           2031/2121 recall 95.76% uncredited/100 4.06 lead 10.0 early 0.897 under cap 6/6
+  physics_cap5           2027/2121 recall 95.57% uncredited/100 4.23 lead 9.0 early 0.896 under cap 5/6
+  physics_cap4_lead10    2031/2121 recall 95.76% uncredited/100 4.06 lead 10.0 early 0.897 under cap 6/6
+  combined_cap2          2027/2121 recall 95.57% uncredited/100 2.04 lead 9.0 early 0.849 under cap 6/6
+  combined_cap3          2042/2121 recall 96.28% uncredited/100 2.63 lead 10.0 early 0.884 under cap 6/6
+  combined_cap4          2051/2121 recall 96.70% uncredited/100 3.68 lead 8.0 early 0.835 under cap 6/6
+  combined_cap5          2051/2121 recall 96.70% uncredited/100 3.72 lead 8.0 early 0.835 under cap 6/6
+  combined_cap4_lead10   2037/2121 recall 96.04% uncredited/100 2.85 lead 10.0 early 0.889 under cap 6/6
+  scaled_gru             2002/2121 recall 94.39% uncredited/100 3.53 lead 10.0 early 0.869 under cap 5/6
+  physics_scaled         2024/2121 recall 95.43% uncredited/100 3.39 lead 9.0 early 0.871 under cap 6/6
+  gru_tuned              2009/2121 recall 94.72% uncredited/100 2.90 lead 12.0 early 0.896 under cap 6/6
+  physics_tuned          2005/2121 recall 94.53% uncredited/100 3.26 lead 14.0 early 0.891 under cap 6/6
+  gru_cap2 - physics_cap2                  recall -1.27 [-2.18 -0.33] alerts +0.01 [-0.31  0.33]
+  gru_cap3 - physics_cap3                  recall +0.57 [0.05 1.12] alerts -0.35 [-0.61 -0.09]
+  gru_cap4 - physics_cap4                  recall +0.52 [-0.15  1.18] alerts -1.43 [-1.74 -1.12]
+  gru_cap5 - physics_cap5                  recall +0.71 [-0.09  1.54] alerts -1.60 [-1.99 -1.22]
+  combined_cap2 - gru_cap2                 recall +1.32 [0.43 2.22] alerts -0.22 [-0.53  0.09]
+  combined_cap2 - physics_cap2             recall +0.05 [-0.38  0.51] alerts -0.21 [-0.39 -0.03]
+  combined_cap3 - gru_cap3                 recall +0.00 [0. 0.] alerts +0.00 [0. 0.]
+  combined_cap3 - physics_cap3             recall +0.57 [0.05 1.12] alerts -0.35 [-0.61 -0.09]
+  combined_cap4 - gru_cap4                 recall +0.42 [-0.37  1.21] alerts +1.05 [0.7  1.42]
+  combined_cap4 - physics_cap4             recall +0.94 [0.23 1.68] alerts -0.38 [-0.7  -0.05]
+  combined_cap5 - gru_cap5                 recall +0.42 [-0.37  1.21] alerts +1.09 [0.74 1.46]
+  combined_cap5 - physics_cap5             recall +1.13 [0.34 1.93] alerts -0.51 [-0.83 -0.18]
+  gru_cap4_lead10 - physics_cap4_lead10    recall +0.52 [-0.15  1.18] alerts -1.43 [-1.74 -1.12]
+  gru_cap4 - gru_tuned                     recall +1.56 [0.61 2.5 ] alerts -0.27 [-0.64  0.09]
+  physics_cap4 - physics_tuned             recall +1.23 [0.19 2.24] alerts +0.81 [0.39 1.21]
+  scaled_gru - physics_scaled              recall -1.04 [-1.85 -0.23] alerts +0.14 [-0.21  0.51]
+  gru_tuned - physics_tuned                recall +0.19 [-0.76  1.12] alerts -0.35 [-0.66 -0.03]
+  matched-rate diagnostic gru: 2: 2014, 2.5: 2014, 3: 2034, 4: 2050, 5: 2050
+  matched-rate diagnostic physics: 2: 1971, 2.5: 1971, 3: 2026, 4: 2026, 5: 2031
+  matched-rate diagnostic combined: 2: 1990, 2.5: 2025, 3: 2038, 4: 2051, 5: 2051
+primary {
+ "comparison": "gru_cap4 - physics_cap4",
+ "condition": "nominal/in",
+ "description": "gru_cap4 minus physics_cap4 on the nine in-range settings at nominal noise: timely recall (percentage points) and uncredited alerts per 100 drive periods",
+ "result": {
+  "recall_pp": 0.45863767623577356,
+  "recall_pp_ci": [
+   0.10167295215439187,
+   0.8182817810593983
+  ],
+  "uncredited_per100": -1.2239583333333335,
+  "uncredited_per100_ci": [
+   -1.3845486111111112,
+   -1.067708333333333
+  ],
+  "role": "primary"
+ },
+ "conclusion": {
+  "recall": "the GRU gives more timely warnings",
+  "alerts": "the GRU gives fewer uncredited alerts",
+  "note": "an interval containing 0 is no clear difference, not equivalence"
+ }
+}
