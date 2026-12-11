@@ -20827,5 +20827,2146 @@
    "distinct_winners": 11
   },
   "seconds": 722.3238532770001
+ },
+ "combined_cap5": {
+  "method": "combined",
+  "cap": 5.0,
+  "evaluated": 11571,
+  "best": {
+   "objective": 0.9305464114982832,
+   "rule": {
+    "method": "combined",
+    "variant": "physics16_est17",
+    "w": 0.3876,
+    "mode": "mean",
+    "alpha": 1.0,
+    "k": 9,
+    "n": 13,
+    "gap": 0.0,
+    "cooldown": 1,
+    "cap": 5.0,
+    "threshold": 0.19708720206897706,
+    "select": {
+     "hits": 1415,
+     "events": 1453,
+     "recall": 0.973847212663455,
+     "uncredited_per100": 3.0164930555555554,
+     "median_lead": 8.0,
+     "mean_lead": 8.756183745583039,
+     "early_recall": 0.8637302133516862
+    },
+    "shift": {
+     "hits": 1250,
+     "events": 1453,
+     "recall": 0.8602890571231934,
+     "uncredited_per100": 4.6875,
+     "median_lead": 8.0,
+     "mean_lead": 8.5104,
+     "early_recall": 0.6262904335856848
+    },
+    "high": {
+     "hits": 1283,
+     "events": 1453,
+     "recall": 0.8830006882312457,
+     "uncredited_per100": 5.794270833333333,
+     "median_lead": 8.0,
+     "mean_lead": 8.858924395947,
+     "early_recall": 0.7164487267721955
+    },
+    "out": {
+     "hits": 836,
+     "events": 859,
+     "recall": 0.9732246798603027,
+     "uncredited_per100": 2.9296875,
+     "median_lead": 8.0,
+     "mean_lead": 8.857655502392344,
+     "early_recall": 0.8777648428405123
+    }
+   },
+   "family": "evolution",
+   "nudged": {
+    "settings_q25": 0.9159629241176995,
+    "settings_median": 0.918161657826506,
+    "threshold_q25": 0.9252814424686892,
+    "threshold_median": 0.9265760498005028,
+    "q05": 0.9126034390244723,
+    "q25": 0.9168455621054923,
+    "median": 0.9247736165266728
+   }
+  },
+  "best_by_family": {
+   "grid": {
+    "objective": 0.9208422826607687,
+    "rule": {
+     "method": "combined",
+     "variant": "physics64_est10",
+     "w": 0.5,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 7,
+     "n": 7,
+     "gap": 0.0,
+     "cooldown": 0,
+     "cap": 5.0,
+     "threshold": 0.0827997833257541,
+     "select": {
+      "hits": 1401,
+      "events": 1453,
+      "recall": 0.9642119752236752,
+      "uncredited_per100": 3.6241319444444446,
+      "median_lead": 10.0,
+      "mean_lead": 10.540328336902213,
+      "early_recall": 0.925671025464556
+     },
+     "shift": {
+      "hits": 1235,
+      "events": 1453,
+      "recall": 0.8499655884377151,
+      "uncredited_per100": 4.427083333333333,
+      "median_lead": 10.0,
+      "mean_lead": 9.901214574898786,
+      "early_recall": 0.7770130763936682
+     },
+     "high": {
+      "hits": 1263,
+      "events": 1453,
+      "recall": 0.8692360633172747,
+      "uncredited_per100": 5.902777777777778,
+      "median_lead": 10.0,
+      "mean_lead": 10.23040380047506,
+      "early_recall": 0.8128011011699932
+     },
+     "out": {
+      "hits": 827,
+      "events": 859,
+      "recall": 0.9627473806752037,
+      "uncredited_per100": 4.00390625,
+      "median_lead": 10.0,
+      "mean_lead": 10.523579201934703,
+      "early_recall": 0.9173457508731082
+     }
+    },
+    "family": "grid"
+   },
+   "fuzz": {
+    "objective": 0.9203854558479121,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est25",
+     "w": 0.4434,
+     "mode": "mean",
+     "alpha": 0.8557,
+     "k": 7,
+     "n": 13,
+     "gap": 0.0383,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.3031054454651415,
+     "select": {
+      "hits": 1401,
+      "events": 1453,
+      "recall": 0.9642119752236752,
+      "uncredited_per100": 1.9748263888888888,
+      "median_lead": 10.0,
+      "mean_lead": 10.147751605995717,
+      "early_recall": 0.918100481761872
+     },
+     "shift": {
+      "hits": 1235,
+      "events": 1453,
+      "recall": 0.8499655884377151,
+      "uncredited_per100": 4.774305555555555,
+      "median_lead": 10.0,
+      "mean_lead": 9.873684210526315,
+      "early_recall": 0.7687543014452857
+     },
+     "high": {
+      "hits": 1273,
+      "events": 1453,
+      "recall": 0.8761183757742601,
+      "uncredited_per100": 6.119791666666667,
+      "median_lead": 10.0,
+      "mean_lead": 10.280439905734486,
+      "early_recall": 0.8210598761183757
+     },
+     "out": {
+      "hits": 827,
+      "events": 859,
+      "recall": 0.9627473806752037,
+      "uncredited_per100": 2.24609375,
+      "median_lead": 10.0,
+      "mean_lead": 10.105199516324063,
+      "early_recall": 0.9080325960419092
+     }
+    },
+    "family": "fuzz"
+   },
+   "evolution": {
+    "objective": 0.9305464114982832,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3876,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19708720206897706,
+     "select": {
+      "hits": 1415,
+      "events": 1453,
+      "recall": 0.973847212663455,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.756183745583039,
+      "early_recall": 0.8637302133516862
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5104,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.857655502392344,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "family": "evolution",
+    "nudged": {
+     "settings_q25": 0.9159629241176995,
+     "settings_median": 0.918161657826506,
+     "threshold_q25": 0.9252814424686892,
+     "threshold_median": 0.9265760498005028,
+     "q05": 0.9126034390244723,
+     "q25": 0.9168455621054923,
+     "median": 0.9247736165266728
+    }
+   }
+  },
+  "chosen": {
+   "objective": 0.9300782520270525,
+   "rule": {
+    "method": "combined",
+    "variant": "physics16_est17",
+    "w": 0.3536,
+    "mode": "mean",
+    "alpha": 1.0,
+    "k": 9,
+    "n": 13,
+    "gap": 0.0003,
+    "cooldown": 1,
+    "cap": 5.0,
+    "threshold": 0.20717851003184912,
+    "select": {
+     "hits": 1414,
+     "events": 1453,
+     "recall": 0.9731589814177564,
+     "uncredited_per100": 3.0164930555555554,
+     "median_lead": 8.0,
+     "mean_lead": 8.752475247524753,
+     "early_recall": 0.8630419821059876
+    },
+    "shift": {
+     "hits": 1250,
+     "events": 1453,
+     "recall": 0.8602890571231934,
+     "uncredited_per100": 4.6875,
+     "median_lead": 8.0,
+     "mean_lead": 8.5096,
+     "early_recall": 0.6262904335856848
+    },
+    "high": {
+     "hits": 1283,
+     "events": 1453,
+     "recall": 0.8830006882312457,
+     "uncredited_per100": 5.772569444444445,
+     "median_lead": 8.0,
+     "mean_lead": 8.858924395947,
+     "early_recall": 0.7164487267721955
+    },
+    "out": {
+     "hits": 836,
+     "events": 859,
+     "recall": 0.9732246798603027,
+     "uncredited_per100": 2.9296875,
+     "median_lead": 8.0,
+     "mean_lead": 8.86244019138756,
+     "early_recall": 0.8777648428405123
+    }
+   },
+   "family": "evolution",
+   "nudged": {
+    "settings_q25": 0.9159986095093231,
+    "settings_median": 0.9182576856575284,
+    "threshold_q25": 0.9245481005758525,
+    "threshold_median": 0.9262413628322831,
+    "q05": 0.9122858081626157,
+    "q25": 0.9184749876299785,
+    "median": 0.9248690740870147
+   }
+  },
+  "candidates": [
+   {
+    "objective": 0.9305464114982832,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3876,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19708720206897706,
+     "select": {
+      "hits": 1415,
+      "events": 1453,
+      "recall": 0.973847212663455,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.756183745583039,
+      "early_recall": 0.8637302133516862
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5104,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.857655502392344,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9159629241176995,
+     "settings_median": 0.918161657826506,
+     "threshold_q25": 0.9252814424686892,
+     "threshold_median": 0.9265760498005028,
+     "q05": 0.9126034390244723,
+     "q25": 0.9168455621054923,
+     "median": 0.9247736165266728
+    }
+   },
+   {
+    "objective": 0.9301064388802964,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.4008,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0001,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.193194571821019,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0381944444444446,
+      "median_lead": 8.0,
+      "mean_lead": 8.756011315417256,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5096,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.861934477379096,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.85645933014354,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9159671359181587,
+     "settings_median": 0.9185709261242175,
+     "threshold_q25": 0.9228056445243304,
+     "threshold_median": 0.9260198104606474,
+     "q05": 0.9130693715858671,
+     "q25": 0.917751560654668,
+     "median": 0.923505025018801
+    }
+   },
+   {
+    "objective": 0.9301038014587899,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.396,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0003,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19461416349187494,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5096,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.861934477379096,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.857655502392344,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9150528483021348,
+     "settings_median": 0.9170525077966005,
+     "threshold_q25": 0.9246747742978514,
+     "threshold_median": 0.9277638152234149,
+     "q05": 0.9125133323600962,
+     "q25": 0.9172411595864142,
+     "median": 0.9252861827389
+    }
+   },
+   {
+    "objective": 0.93009980518912,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3889,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0006,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19670011064144782,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5104,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.855027279812939,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.915197356779461,
+     "settings_median": 0.9169701495988956,
+     "threshold_q25": 0.9223532601234155,
+     "threshold_median": 0.9256786150598616,
+     "q05": 0.9116270533569555,
+     "q25": 0.9171117655570807,
+     "median": 0.923946897438473
+    }
+   },
+   {
+    "objective": 0.9300990611885791,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3876,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0004,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19708720206897706,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5104,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.857655502392344,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9146932151165845,
+     "settings_median": 0.9167689516113398,
+     "threshold_q25": 0.9244524111407256,
+     "threshold_median": 0.9276386344852068,
+     "q05": 0.912240700542534,
+     "q25": 0.9168293413678789,
+     "median": 0.9240550297772263
+    }
+   },
+   {
+    "objective": 0.930097909144828,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3856,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0006,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19767851069122555,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5104,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.855027279812939,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9149653035250442,
+     "settings_median": 0.9163673001099921,
+     "threshold_q25": 0.9247724644829217,
+     "threshold_median": 0.9276374824414557,
+     "q05": 0.9118952724146571,
+     "q25": 0.9163848110588406,
+     "median": 0.9243447618320872
+    }
+   },
+   {
+    "objective": 0.9300948716966995,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3804,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0004,
+     "cooldown": 0,
+     "cap": 5.0,
+     "threshold": 0.19922211394961922,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5104,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.916177706476009,
+     "settings_median": 0.9180936385297384,
+     "threshold_q25": 0.9233735324282678,
+     "threshold_median": 0.9262277446857738,
+     "q05": 0.9149637921722296,
+     "q25": 0.9182286307480246,
+     "median": 0.9241477001658152
+    }
+   },
+   {
+    "objective": 0.9300782520270525,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3536,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0003,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.20717851003184912,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5096,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.86244019138756,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9159986095093231,
+     "settings_median": 0.9182576856575284,
+     "threshold_q25": 0.9245481005758525,
+     "threshold_median": 0.9262413628322831,
+     "q05": 0.9122858081626157,
+     "q25": 0.9184749876299785,
+     "median": 0.9248690740870147
+    }
+   },
+   {
+    "objective": 0.9300765536466914,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.351,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0003,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.20795168744865805,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5096,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.86244019138756,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.913940744494524,
+     "settings_median": 0.9163509991458799,
+     "threshold_q25": 0.925296476798683,
+     "threshold_median": 0.9278742136604561,
+     "q05": 0.9112654933094148,
+     "q25": 0.9163485164010926,
+     "median": 0.9247771730548126
+    }
+   },
+   {
+    "objective": 0.9300725092609476,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3449,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0003,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.20976862393459306,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.5128,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.86244019138756,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9160199666922856,
+     "settings_median": 0.9174340900580007,
+     "threshold_q25": 0.9246520849905804,
+     "threshold_median": 0.9273539958404383,
+     "q05": 0.9112339298646992,
+     "q25": 0.9174635361189092,
+     "median": 0.9248449661658427
+    }
+   },
+   {
+    "objective": 0.9300622078660761,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3299,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0004,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.21423096002060915,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.512,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.855027279812939,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.85645933014354,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9149395186351934,
+     "settings_median": 0.9169819373769501,
+     "threshold_q25": 0.9242911754788814,
+     "threshold_median": 0.9264187560100025,
+     "q05": 0.9126636311243511,
+     "q25": 0.9169988994764325,
+     "median": 0.924163639306415
+    }
+   },
+   {
+    "objective": 0.9300622078660761,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3299,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0004,
+     "cooldown": 0,
+     "cap": 5.0,
+     "threshold": 0.21423096002060915,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.512,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.855027279812939,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.85645933014354,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9159799717093626,
+     "settings_median": 0.9177411546629403,
+     "threshold_q25": 0.9250983400064753,
+     "threshold_median": 0.9281007488158353,
+     "q05": 0.9133627493051182,
+     "q25": 0.9177609689014375,
+     "median": 0.9248690763332561
+    }
+   },
+   {
+    "objective": 0.930058590028709,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3248,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0004,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.21574145674817266,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.512,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.855027279812939,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.85645933014354,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9143030671972388,
+     "settings_median": 0.9166339109487566,
+     "threshold_q25": 0.9247334007651166,
+     "threshold_median": 0.9263463150480655,
+     "q05": 0.9112765139177403,
+     "q25": 0.9166660934302644,
+     "median": 0.9247420036556877
+    }
+   },
+   {
+    "objective": 0.930058590028709,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3248,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0003,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.21574145674817266,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.512,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.85645933014354,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9143534786486122,
+     "settings_median": 0.9170641190969261,
+     "threshold_q25": 0.9247652381812383,
+     "threshold_median": 0.9279938962916134,
+     "q05": 0.912297004925946,
+     "q25": 0.917066846192766,
+     "median": 0.9246957194323137
+    }
+   },
+   {
+    "objective": 0.930053748210684,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3181,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0002,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.2177316901290789,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.665798611111111,
+      "median_lead": 8.0,
+      "mean_lead": 8.5112,
+      "early_recall": 0.6262904335856848
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.858924395947,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.86244019138756,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9157176740926176,
+     "settings_median": 0.9175695010576488,
+     "threshold_q25": 0.9250296601170845,
+     "threshold_median": 0.9269911191673255,
+     "q05": 0.9133205505825825,
+     "q25": 0.9175303520461318,
+     "median": 0.9255300190189255
+    }
+   },
+   {
+    "objective": 0.930018610331577,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.2731,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0002,
+     "cooldown": 0,
+     "cap": 5.0,
+     "threshold": 0.2310652492753696,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.755304101838755,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1250,
+      "events": 1453,
+      "recall": 0.8602890571231934,
+      "uncredited_per100": 4.665798611111111,
+      "median_lead": 8.0,
+      "mean_lead": 8.5128,
+      "early_recall": 0.6269786648313833
+     },
+     "high": {
+      "hits": 1283,
+      "events": 1453,
+      "recall": 0.8830006882312457,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.861262665627436,
+      "early_recall": 0.7185134205092911
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.861244019138756,
+      "early_recall": 0.8777648428405123
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9172500007730514,
+     "settings_median": 0.9183449529833763,
+     "threshold_q25": 0.9258421270722643,
+     "threshold_median": 0.9280571512813361,
+     "q05": 0.9128835880203858,
+     "q25": 0.9183297007000168,
+     "median": 0.9259064286385281
+    }
+   },
+   {
+    "objective": 0.9298634189894256,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3969,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.016,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19434624113617466,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.857254290171607,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.8971354166666665,
+      "median_lead": 8.0,
+      "mean_lead": 8.849282296650717,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9155333863891038,
+     "settings_median": 0.9167849627844159,
+     "threshold_q25": 0.9227533500453229,
+     "threshold_median": 0.9260313991651398,
+     "q05": 0.9124782892027474,
+     "q25": 0.9167985785606483,
+     "median": 0.9230357382480716
+    }
+   },
+   {
+    "objective": 0.9298634189894256,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3969,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0015,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19434624113617466,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.510008006405124,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9153109938013507,
+     "settings_median": 0.9173685159791586,
+     "threshold_q25": 0.9241668906590317,
+     "threshold_median": 0.9254931505792399,
+     "q05": 0.9108749918316088,
+     "q25": 0.917132632971906,
+     "median": 0.9234026596336031
+    }
+   },
+   {
+    "objective": 0.9298632530364513,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3966,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0107,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.1944355485880747,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9152475245979144,
+     "settings_median": 0.9177095807107509,
+     "threshold_q25": 0.922952557761589,
+     "threshold_median": 0.9259119521180929,
+     "q05": 0.9084235729314664,
+     "q25": 0.9174667550241331,
+     "median": 0.9233507467385833
+    }
+   },
+   {
+    "objective": 0.9298632530364513,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3966,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0103,
+     "cooldown": 0,
+     "cap": 5.0,
+     "threshold": 0.1944355485880747,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9146918197021389,
+     "settings_median": 0.9162461902941998,
+     "threshold_q25": 0.922781659324089,
+     "threshold_median": 0.9258229088401765,
+     "q05": 0.9128727249906182,
+     "q25": 0.9161409216273058,
+     "median": 0.9223818062891762
+    }
+   },
+   {
+    "objective": 0.9298632530364513,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3966,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0103,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.1944355485880747,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.915038460461055,
+     "settings_median": 0.9174230089342414,
+     "threshold_q25": 0.9242138204911787,
+     "threshold_median": 0.927179151178227,
+     "q05": 0.9111825943263236,
+     "q25": 0.9172831216902414,
+     "median": 0.924136742288215
+    }
+   },
+   {
+    "objective": 0.9298628650250759,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3959,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0092,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.1946439326425083,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9152471153296998,
+     "settings_median": 0.9170584501292238,
+     "threshold_q25": 0.9231966447453744,
+     "threshold_median": 0.9257709034853736,
+     "q05": 0.9121493768526947,
+     "q25": 0.9171619999880278,
+     "median": 0.923206267548949
+    }
+   },
+   {
+    "objective": 0.9298626983968712,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3956,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0062,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.1947332400944084,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9158194948380636,
+     "settings_median": 0.9177988398940906,
+     "threshold_q25": 0.9237523038199184,
+     "threshold_median": 0.9255654268573839,
+     "q05": 0.9133958290735683,
+     "q25": 0.9177333166205496,
+     "median": 0.9237636709401862
+    }
+   },
+   {
+    "objective": 0.9298619740005191,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3943,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0038,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19512023905264214,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9136022915501903,
+     "settings_median": 0.9163684644113623,
+     "threshold_q25": 0.9245302687194197,
+     "threshold_median": 0.9262487599606016,
+     "q05": 0.9111824425285183,
+     "q25": 0.9163689175199138,
+     "median": 0.922323925442794
+    }
+   },
+   {
+    "objective": 0.9298619740005191,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3943,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0038,
+     "cooldown": 0,
+     "cap": 5.0,
+     "threshold": 0.19512023905264214,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858034321372855,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9133745348620774,
+     "settings_median": 0.9163784823238894,
+     "threshold_q25": 0.9223848321496072,
+     "threshold_median": 0.9254442619930345,
+     "q05": 0.9124564309048352,
+     "q25": 0.9163145863894829,
+     "median": 0.922818205735211
+    }
+   },
+   {
+    "objective": 0.929861189627419,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3929,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0011,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19552473020085598,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.510008006405124,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858814352574102,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9150282237517691,
+     "settings_median": 0.9165657240720978,
+     "threshold_q25": 0.9243811483335445,
+     "threshold_median": 0.9261661204279179,
+     "q05": 0.9133654960881008,
+     "q25": 0.9165786446062867,
+     "median": 0.9242995015252168
+    }
+   },
+   {
+    "objective": 0.9298608521170584,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3923,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0029,
+     "cooldown": 0,
+     "cap": 5.0,
+     "threshold": 0.19570336385287812,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858814352574102,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.914997883945468,
+     "settings_median": 0.9172870407606553,
+     "threshold_q25": 0.9246021437066575,
+     "threshold_median": 0.9261657829175574,
+     "q05": 0.9111293576135449,
+     "q25": 0.9167990581809601,
+     "median": 0.9248498850782395
+    }
+   },
+   {
+    "objective": 0.9298603443322488,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3914,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0059,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19597131433091125,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858814352574102,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9158809240801874,
+     "settings_median": 0.9180692296253201,
+     "threshold_q25": 0.9234400138199468,
+     "threshold_median": 0.9261266898243342,
+     "q05": 0.9123307808225567,
+     "q25": 0.9171829066038282,
+     "median": 0.9236358029399088
+    }
+   },
+   {
+    "objective": 0.929860004796197,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3908,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.0152,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19614994798293336,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.752475247524753,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.509207365892713,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.772569444444445,
+      "median_lead": 8.0,
+      "mean_lead": 8.858814352574102,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.85047846889952,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.913924032220079,
+     "settings_median": 0.9161485340960647,
+     "threshold_q25": 0.9232403006146546,
+     "threshold_median": 0.9266099671585508,
+     "q05": 0.9079516482156951,
+     "q25": 0.9161555716551696,
+     "median": 0.9223747473278127
+    }
+   },
+   {
+    "objective": 0.929860004796197,
+    "rule": {
+     "method": "combined",
+     "variant": "physics16_est17",
+     "w": 0.3908,
+     "mode": "mean",
+     "alpha": 1.0,
+     "k": 9,
+     "n": 13,
+     "gap": 0.001,
+     "cooldown": 1,
+     "cap": 5.0,
+     "threshold": 0.19614994798293336,
+     "select": {
+      "hits": 1414,
+      "events": 1453,
+      "recall": 0.9731589814177564,
+      "uncredited_per100": 3.0164930555555554,
+      "median_lead": 8.0,
+      "mean_lead": 8.753182461103254,
+      "early_recall": 0.8630419821059876
+     },
+     "shift": {
+      "hits": 1249,
+      "events": 1453,
+      "recall": 0.8596008258774949,
+      "uncredited_per100": 4.6875,
+      "median_lead": 8.0,
+      "mean_lead": 8.510008006405124,
+      "early_recall": 0.6256022023399862
+     },
+     "high": {
+      "hits": 1282,
+      "events": 1453,
+      "recall": 0.8823124569855472,
+      "uncredited_per100": 5.794270833333333,
+      "median_lead": 8.0,
+      "mean_lead": 8.858814352574102,
+      "early_recall": 0.7164487267721955
+     },
+     "out": {
+      "hits": 836,
+      "events": 859,
+      "recall": 0.9732246798603027,
+      "uncredited_per100": 2.9296875,
+      "median_lead": 8.0,
+      "mean_lead": 8.851674641148325,
+      "early_recall": 0.8766006984866124
+     }
+    },
+    "nudged": {
+     "settings_q25": 0.9151170011310298,
+     "settings_median": 0.9175501868993193,
+     "threshold_q25": 0.9247691804510921,
+     "threshold_median": 0.9280392063673,
+     "q05": 0.9129018890574845,
+     "q25": 0.9175085865291307,
+     "median": 0.9248572962298688
+    }
+   }
+  ],
+  "resampling": {
+   "resamples": 50,
+   "chosen_wins": 1,
+   "chosen_rank_median": 11.0,
+   "chosen_in_top5": 3,
+   "chosen_objective_q05": 0.8994743336572678,
+   "chosen_objective_q95": 0.9381660354689514,
+   "distinct_winners": 11
+  },
+  "seconds": 712.7240742840004
  }
 }
