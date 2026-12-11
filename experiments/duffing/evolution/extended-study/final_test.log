@@ -203,3 +203,43 @@ bias/in
   matched-rate diagnostic gru: 2: 5692, 2.5: 5764, 3: 5764, 4: 5764, 5: 5764
   matched-rate diagnostic physics: 2: 5615, 2.5: 5724, 3: 5724, 4: 5731, 5: 5731
   matched-rate diagnostic combined: 2: 5652, 2.5: 5724, 3: 5733, 4: 5733, 5: 5733
+bias/out
+  gru_cap2               2039/2139 recall 95.32% uncredited/100 1.07 lead 12.0 early 0.850 under cap 6/6
+  gru_cap3               2065/2139 recall 96.54% uncredited/100 1.39 lead 10.0 early 0.863 under cap 6/6
+  gru_cap4               2065/2139 recall 96.54% uncredited/100 1.39 lead 10.0 early 0.863 under cap 6/6
+  gru_cap5               2065/2139 recall 96.54% uncredited/100 1.39 lead 10.0 early 0.863 under cap 6/6
+  gru_cap4_lead10        2065/2139 recall 96.54% uncredited/100 1.39 lead 10.0 early 0.863 under cap 6/6
+  physics_cap2           2053/2139 recall 95.98% uncredited/100 1.17 lead 9.0 early 0.815 under cap 6/6
+  physics_cap3           2056/2139 recall 96.12% uncredited/100 1.56 lead 10.0 early 0.866 under cap 6/6
+  physics_cap4           2076/2139 recall 97.05% uncredited/100 2.19 lead 10.0 early 0.899 under cap 6/6
+  physics_cap5           2067/2139 recall 96.63% uncredited/100 2.28 lead 9.0 early 0.901 under cap 6/6
+  physics_cap4_lead10    2076/2139 recall 97.05% uncredited/100 2.19 lead 10.0 early 0.899 under cap 6/6
+  combined_cap2          2042/2139 recall 95.47% uncredited/100 1.33 lead 9.0 early 0.802 under cap 6/6
+  combined_cap3          2065/2139 recall 96.54% uncredited/100 1.39 lead 10.0 early 0.863 under cap 6/6
+  combined_cap4          2075/2139 recall 97.01% uncredited/100 2.23 lead 8.0 early 0.756 under cap 6/6
+  combined_cap5          2076/2139 recall 97.05% uncredited/100 2.23 lead 8.0 early 0.757 under cap 6/6
+  combined_cap4_lead10   2063/2139 recall 96.45% uncredited/100 1.47 lead 10.0 early 0.876 under cap 6/6
+  scaled_gru             2040/2139 recall 95.37% uncredited/100 2.23 lead 10.0 early 0.869 under cap 6/6
+  physics_scaled         2062/2139 recall 96.40% uncredited/100 2.01 lead 9.0 early 0.867 under cap 6/6
+  gru_tuned              2009/2139 recall 93.92% uncredited/100 1.69 lead 12.0 early 0.876 under cap 6/6
+  physics_tuned          2051/2139 recall 95.89% uncredited/100 1.78 lead 13.0 early 0.896 under cap 6/6
+  gru_cap2 - physics_cap2                  recall -0.65 [-1.47  0.14] alerts -0.10 [-0.35  0.14]
+  gru_cap3 - physics_cap3                  recall +0.42 [-0.05  0.9 ] alerts -0.17 [-0.35  0.01]
+  gru_cap4 - physics_cap4                  recall -0.51 [-1.19  0.14] alerts -0.79 [-1.04 -0.56]
+  gru_cap5 - physics_cap5                  recall -0.09 [-0.83  0.64] alerts -0.89 [-1.2  -0.59]
+  combined_cap2 - gru_cap2                 recall +0.14 [-0.7   0.99] alerts +0.26 [0.   0.52]
+  combined_cap2 - physics_cap2             recall -0.51 [-1.03 -0.05] alerts +0.16 [0.   0.31]
+  combined_cap3 - gru_cap3                 recall +0.00 [0. 0.] alerts +0.00 [0. 0.]
+  combined_cap3 - physics_cap3             recall +0.42 [-0.05  0.9 ] alerts -0.17 [-0.35  0.01]
+  combined_cap4 - gru_cap4                 recall +0.47 [-0.33  1.25] alerts +0.83 [0.53 1.15]
+  combined_cap4 - physics_cap4             recall -0.05 [-0.76  0.66] alerts +0.04 [-0.23  0.31]
+  combined_cap5 - gru_cap5                 recall +0.51 [-0.28  1.29] alerts +0.83 [0.53 1.15]
+  combined_cap5 - physics_cap5             recall +0.42 [-0.29  1.15] alerts -0.05 [-0.33  0.22]
+  gru_cap4_lead10 - physics_cap4_lead10    recall -0.51 [-1.19  0.14] alerts -0.79 [-1.04 -0.56]
+  gru_cap4 - gru_tuned                     recall +2.62 [1.69 3.58] alerts -0.30 [-0.61  0.  ]
+  physics_cap4 - physics_tuned             recall +1.17 [0.37 1.98] alerts +0.40 [0.05 0.74]
+  scaled_gru - physics_scaled              recall -1.03 [-1.81 -0.28] alerts +0.22 [-0.07  0.51]
+  gru_tuned - physics_tuned                recall -1.96 [-2.84 -1.11] alerts -0.09 [-0.35  0.17]
+  matched-rate diagnostic gru: 2: 2077, 2.5: 2077, 3: 2084, 4: 2084, 5: 2084
+  matched-rate diagnostic physics: 2: 2045, 2.5: 2076, 3: 2076, 4: 2076, 5: 2076
+  matched-rate diagnostic combined: 2: 2060, 2.5: 2074, 3: 2074, 4: 2076, 5: 2076
