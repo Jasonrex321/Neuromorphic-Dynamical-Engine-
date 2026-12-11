@@ -3,3 +3,83 @@ built final_in ['nominal_est10', 'nominal_est17', 'nominal_est25', 'high_noise_e
 built final_in_drift ['drift_est10', 'drift_est17', 'drift_est25'] 9 trajectories
 built final_out ['nominal_est10', 'nominal_est17', 'nominal_est25', 'high_noise_est10', 'high_noise_est17', 'high_noise_est25', 'bias_est10', 'bias_est17', 'bias_est25'] 6 trajectories
 built final_out_drift ['drift_est10', 'drift_est17', 'drift_est25'] 6 trajectories
+nominal/in
+  gru_cap2               5648/5887 recall 95.94% uncredited/100 1.77 lead 13.0 early 0.885 under cap 9/9
+  gru_cap3               5745/5887 recall 97.59% uncredited/100 2.24 lead 10.0 early 0.912 under cap 9/9
+  gru_cap4               5745/5887 recall 97.59% uncredited/100 2.24 lead 10.0 early 0.912 under cap 9/9
+  gru_cap5               5745/5887 recall 97.59% uncredited/100 2.24 lead 10.0 early 0.912 under cap 9/9
+  gru_cap4_lead10        5745/5887 recall 97.59% uncredited/100 2.24 lead 10.0 early 0.912 under cap 9/9
+  physics_cap2           5728/5887 recall 97.30% uncredited/100 1.84 lead 9.0 early 0.890 under cap 9/9
+  physics_cap3           5717/5887 recall 97.11% uncredited/100 2.48 lead 10.0 early 0.909 under cap 9/9
+  physics_cap4           5718/5887 recall 97.13% uncredited/100 3.46 lead 10.0 early 0.925 under cap 8/9
+  physics_cap5           5699/5887 recall 96.81% uncredited/100 3.65 lead 9.0 early 0.927 under cap 8/9
+  physics_cap4_lead10    5718/5887 recall 97.13% uncredited/100 3.46 lead 10.0 early 0.925 under cap 8/9
+  combined_cap2          5733/5887 recall 97.38% uncredited/100 1.79 lead 9.0 early 0.880 under cap 9/9
+  combined_cap3          5745/5887 recall 97.59% uncredited/100 2.24 lead 10.0 early 0.912 under cap 9/9
+  combined_cap4          5730/5887 recall 97.33% uncredited/100 3.32 lead 8.0 early 0.882 under cap 9/9
+  combined_cap5          5732/5887 recall 97.37% uncredited/100 3.33 lead 8.0 early 0.882 under cap 9/9
+  combined_cap4_lead10   5734/5887 recall 97.40% uncredited/100 2.39 lead 10.0 early 0.915 under cap 9/9
+  scaled_gru             5651/5887 recall 95.99% uncredited/100 2.94 lead 10.0 early 0.906 under cap 9/9
+  physics_scaled         5694/5887 recall 96.72% uncredited/100 3.16 lead 9.0 early 0.906 under cap 9/9
+  gru_tuned              5602/5887 recall 95.16% uncredited/100 2.40 lead 12.0 early 0.908 under cap 9/9
+  physics_tuned          5652/5887 recall 96.01% uncredited/100 2.80 lead 14.0 early 0.911 under cap 9/9
+  gru_cap2 - physics_cap2                  recall -1.36 [-1.83 -0.9 ] alerts -0.07 [-0.23  0.08]
+  gru_cap3 - physics_cap3                  recall +0.48 [0.15 0.8 ] alerts -0.24 [-0.36 -0.12]
+  gru_cap4 - physics_cap4                  recall +0.46 [0.1  0.82] alerts -1.22 [-1.38 -1.07]
+  gru_cap5 - physics_cap5                  recall +0.78 [0.32 1.23] alerts -1.41 [-1.61 -1.22]
+  combined_cap2 - gru_cap2                 recall +1.44 [0.97 1.91] alerts +0.02 [-0.13  0.17]
+  combined_cap2 - physics_cap2             recall +0.08 [-0.17  0.34] alerts -0.06 [-0.15  0.03]
+  combined_cap3 - gru_cap3                 recall +0.00 [0. 0.] alerts +0.00 [0. 0.]
+  combined_cap3 - physics_cap3             recall +0.48 [0.15 0.8 ] alerts -0.24 [-0.36 -0.12]
+  combined_cap4 - gru_cap4                 recall -0.25 [-0.68  0.18] alerts +1.08 [0.9  1.27]
+  combined_cap4 - physics_cap4             recall +0.20 [-0.19  0.59] alerts -0.14 [-0.3   0.02]
+  combined_cap5 - gru_cap5                 recall -0.22 [-0.65  0.22] alerts +1.09 [0.91 1.28]
+  combined_cap5 - physics_cap5             recall +0.56 [0.12 1.  ] alerts -0.32 [-0.5  -0.14]
+  gru_cap4_lead10 - physics_cap4_lead10    recall +0.46 [0.1  0.82] alerts -1.22 [-1.38 -1.07]
+  gru_cap4 - gru_tuned                     recall +2.43 [1.88 2.99] alerts -0.17 [-0.35  0.  ]
+  physics_cap4 - physics_tuned             recall +1.12 [0.6  1.64] alerts +0.66 [0.44 0.89]
+  scaled_gru - physics_scaled              recall -0.73 [-1.17 -0.31] alerts -0.21 [-0.38 -0.04]
+  gru_tuned - physics_tuned                recall -0.85 [-1.39 -0.32] alerts -0.39 [-0.56 -0.22]
+  matched-rate diagnostic gru: 2: 5708, 2.5: 5749, 3: 5749, 4: 5755, 5: 5755
+  matched-rate diagnostic physics: 2: 5548, 2.5: 5704, 3: 5704, 4: 5718, 5: 5718
+  matched-rate diagnostic combined: 2: 5671, 2.5: 5733, 3: 5733, 4: 5733, 5: 5733
+nominal/out
+  gru_cap2               2054/2139 recall 96.03% uncredited/100 1.97 lead 13.0 early 0.895 under cap 6/6
+  gru_cap3               2084/2139 recall 97.43% uncredited/100 2.27 lead 10.0 early 0.910 under cap 6/6
+  gru_cap4               2084/2139 recall 97.43% uncredited/100 2.27 lead 10.0 early 0.910 under cap 6/6
+  gru_cap5               2084/2139 recall 97.43% uncredited/100 2.27 lead 10.0 early 0.910 under cap 6/6
+  gru_cap4_lead10        2083/2139 recall 97.38% uncredited/100 2.27 lead 10.0 early 0.910 under cap 6/6
+  physics_cap2           2083/2139 recall 97.38% uncredited/100 1.88 lead 9.0 early 0.897 under cap 6/6
+  physics_cap3           2073/2139 recall 96.91% uncredited/100 2.60 lead 10.0 early 0.912 under cap 6/6
+  physics_cap4           2055/2139 recall 96.07% uncredited/100 3.89 lead 10.0 early 0.916 under cap 5/6
+  physics_cap5           2079/2139 recall 97.19% uncredited/100 4.02 lead 9.0 early 0.933 under cap 5/6
+  physics_cap4_lead10    2055/2139 recall 96.07% uncredited/100 3.89 lead 10.0 early 0.916 under cap 5/6
+  combined_cap2          2078/2139 recall 97.15% uncredited/100 1.71 lead 9.0 early 0.887 under cap 6/6
+  combined_cap3          2084/2139 recall 97.43% uncredited/100 2.27 lead 10.0 early 0.910 under cap 6/6
+  combined_cap4          2077/2139 recall 97.10% uncredited/100 3.48 lead 8.0 early 0.876 under cap 5/6
+  combined_cap5          2080/2139 recall 97.24% uncredited/100 3.49 lead 8.0 early 0.878 under cap 5/6
+  combined_cap4_lead10   2079/2139 recall 97.19% uncredited/100 2.42 lead 10.0 early 0.916 under cap 6/6
+  scaled_gru             2046/2139 recall 95.65% uncredited/100 3.36 lead 10.0 early 0.900 under cap 5/6
+  physics_scaled         2064/2139 recall 96.49% uncredited/100 3.20 lead 9.0 early 0.904 under cap 6/6
+  gru_tuned              2048/2139 recall 95.75% uncredited/100 2.86 lead 12.0 early 0.923 under cap 6/6
+  physics_tuned          2041/2139 recall 95.42% uncredited/100 3.07 lead 14.0 early 0.917 under cap 6/6
+  gru_cap2 - physics_cap2                  recall -1.36 [-2.15 -0.56] alerts +0.09 [-0.21  0.39]
+  gru_cap3 - physics_cap3                  recall +0.51 [-0.05  1.11] alerts -0.34 [-0.57 -0.1 ]
+  gru_cap4 - physics_cap4                  recall +1.36 [0.72 1.99] alerts -1.63 [-1.95 -1.32]
+  gru_cap5 - physics_cap5                  recall +0.23 [-0.42  0.9 ] alerts -1.76 [-2.12 -1.41]
+  combined_cap2 - gru_cap2                 recall +1.12 [0.33 1.92] alerts -0.26 [-0.56  0.03]
+  combined_cap2 - physics_cap2             recall -0.23 [-0.7   0.23] alerts -0.17 [-0.33 -0.01]
+  combined_cap3 - gru_cap3                 recall +0.00 [0. 0.] alerts +0.00 [0. 0.]
+  combined_cap3 - physics_cap3             recall +0.51 [-0.05  1.11] alerts -0.34 [-0.57 -0.1 ]
+  combined_cap4 - gru_cap4                 recall -0.33 [-1.12  0.47] alerts +1.21 [0.86 1.55]
+  combined_cap4 - physics_cap4             recall +1.03 [0.24 1.85] alerts -0.42 [-0.74 -0.09]
+  combined_cap5 - gru_cap5                 recall -0.19 [-0.97  0.6 ] alerts +1.22 [0.87 1.56]
+  combined_cap5 - physics_cap5             recall +0.05 [-0.66  0.79] alerts -0.53 [-0.85 -0.23]
+  gru_cap4_lead10 - physics_cap4_lead10    recall +1.31 [0.67 1.96] alerts -1.63 [-1.95 -1.32]
+  gru_cap4 - gru_tuned                     recall +1.68 [0.87 2.56] alerts -0.60 [-0.95 -0.26]
+  physics_cap4 - physics_tuned             recall +0.65 [-0.28  1.61] alerts +0.82 [0.39 1.25]
+  scaled_gru - physics_scaled              recall -0.84 [-1.58 -0.14] alerts +0.16 [-0.18  0.48]
+  gru_tuned - physics_tuned                recall +0.33 [-0.42  1.09] alerts -0.21 [-0.51  0.09]
+  matched-rate diagnostic gru: 2: 2064, 2.5: 2077, 3: 2086, 4: 2086, 5: 2086
+  matched-rate diagnostic physics: 2: 2026, 2.5: 2061, 3: 2061, 4: 2061, 5: 2061
+  matched-rate diagnostic combined: 2: 2071, 2.5: 2076, 3: 2076, 4: 2077, 5: 2077
