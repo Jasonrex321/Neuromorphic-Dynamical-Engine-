@@ -9,3 +9,18 @@ screen generation 3: best this batch 0.9288, best so far 0.9358, 240 screened [3
 screen generation 4: best this batch 0.9276, best so far 0.9358, 300 screened [385s]
 screen generation 5: best this batch 0.9336, best so far 0.9358, 360 screened [392s]
 screen generation 6: best this batch 0.9347, best so far 0.9358, 420 screened [380s]
+stage screen
+  baseline physics64_est10: 0.9152
+  baseline physics16_est17: 0.9192
+  baseline physics256_est25: 0.9154
+screen generation 0: best this batch 0.9237, best so far 0.9358, 455 screened [0s]
+screen generation 1: best this batch 0.9358, best so far 0.9358, 455 screened [0s]
+screen generation 2: best this batch 0.9305, best so far 0.9358, 455 screened [0s]
+screen generation 3: best this batch 0.9288, best so far 0.9358, 455 screened [0s]
+screen generation 4: best this batch 0.9276, best so far 0.9358, 455 screened [0s]
+screen generation 5: best this batch 0.9336, best so far 0.9358, 455 screened [0s]
+screen generation 6: best this batch 0.9347, best so far 0.9358, 455 screened [0s]
+screen generation 7: best this batch 0.9317, best so far 0.9358, 480 screened [185s]
+screen generation 8: best this batch 0.9323, best so far 0.9358, 540 screened [391s]
+screen generation 9: best this batch 0.9341, best so far 0.9358, 600 screened [413s]
+screen generation 10: best this batch 0.9368, best so far 0.9368, 660 screened [392s]
