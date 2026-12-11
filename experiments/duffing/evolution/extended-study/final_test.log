@@ -83,3 +83,43 @@ nominal/out
   matched-rate diagnostic gru: 2: 2064, 2.5: 2077, 3: 2086, 4: 2086, 5: 2086
   matched-rate diagnostic physics: 2: 2026, 2.5: 2061, 3: 2061, 4: 2061, 5: 2061
   matched-rate diagnostic combined: 2: 2071, 2.5: 2076, 3: 2076, 4: 2077, 5: 2077
+high_noise/in
+  gru_cap2               5018/5887 recall 85.24% uncredited/100 7.41 lead 13.0 early 0.806 under cap 1/9
+  gru_cap3               5157/5887 recall 87.60% uncredited/100 6.23 lead 10.0 early 0.806 under cap 1/9
+  gru_cap4               5157/5887 recall 87.60% uncredited/100 6.23 lead 10.0 early 0.806 under cap 1/9
+  gru_cap5               5157/5887 recall 87.60% uncredited/100 6.23 lead 10.0 early 0.806 under cap 1/9
+  gru_cap4_lead10        5157/5887 recall 87.60% uncredited/100 6.23 lead 10.0 early 0.806 under cap 1/9
+  physics_cap2           5108/5887 recall 86.77% uncredited/100 5.07 lead 9.0 early 0.765 under cap 5/9
+  physics_cap3           5140/5887 recall 87.31% uncredited/100 6.06 lead 10.0 early 0.807 under cap 1/9
+  physics_cap4           5181/5887 recall 88.01% uncredited/100 6.95 lead 10.0 early 0.831 under cap 1/9
+  physics_cap5           5210/5887 recall 88.50% uncredited/100 6.50 lead 9.0 early 0.824 under cap 1/9
+  physics_cap4_lead10    5181/5887 recall 88.01% uncredited/100 6.95 lead 10.0 early 0.831 under cap 1/9
+  combined_cap2          5109/5887 recall 86.78% uncredited/100 5.20 lead 9.0 early 0.763 under cap 5/9
+  combined_cap3          5157/5887 recall 87.60% uncredited/100 6.23 lead 10.0 early 0.806 under cap 1/9
+  combined_cap4          5221/5887 recall 88.69% uncredited/100 5.89 lead 8.0 early 0.725 under cap 1/9
+  combined_cap5          5227/5887 recall 88.79% uncredited/100 5.90 lead 8.0 early 0.725 under cap 1/9
+  combined_cap4_lead10   5153/5887 recall 87.53% uncredited/100 6.35 lead 10.0 early 0.813 under cap 1/9
+  scaled_gru             5026/5887 recall 85.37% uncredited/100 5.29 lead 10.0 early 0.798 under cap 5/9
+  physics_scaled         5049/5887 recall 85.77% uncredited/100 4.91 lead 9.0 early 0.768 under cap 5/9
+  gru_tuned              5088/5887 recall 86.43% uncredited/100 7.31 lead 12.0 early 0.830 under cap 1/9
+  physics_tuned          5001/5887 recall 84.95% uncredited/100 10.03 lead 14.0 early 0.816 under cap 0/9
+  gru_cap2 - physics_cap2                  recall -1.53 [-2.24 -0.82] alerts +2.35 [2.11 2.6 ]
+  gru_cap3 - physics_cap3                  recall +0.29 [-0.14  0.72] alerts +0.16 [0.01 0.32]
+  gru_cap4 - physics_cap4                  recall -0.41 [-0.9   0.08] alerts -0.72 [-0.9  -0.55]
+  gru_cap5 - physics_cap5                  recall -0.90 [-1.47 -0.35] alerts -0.27 [-0.49 -0.07]
+  combined_cap2 - gru_cap2                 recall +1.55 [0.84 2.24] alerts -2.21 [-2.46 -1.97]
+  combined_cap2 - physics_cap2             recall +0.02 [-0.34  0.37] alerts +0.13 [0.02 0.25]
+  combined_cap3 - gru_cap3                 recall +0.00 [0. 0.] alerts +0.00 [0. 0.]
+  combined_cap3 - physics_cap3             recall +0.29 [-0.14  0.72] alerts +0.16 [0.01 0.32]
+  combined_cap4 - gru_cap4                 recall +1.09 [0.48 1.68] alerts -0.33 [-0.53 -0.14]
+  combined_cap4 - physics_cap4             recall +0.68 [0.1  1.24] alerts -1.06 [-1.25 -0.87]
+  combined_cap5 - gru_cap5                 recall +1.19 [0.59 1.78] alerts -0.33 [-0.52 -0.13]
+  combined_cap5 - physics_cap5             recall +0.29 [-0.27  0.83] alerts -0.60 [-0.79 -0.4 ]
+  gru_cap4_lead10 - physics_cap4_lead10    recall -0.41 [-0.9   0.08] alerts -0.72 [-0.9  -0.55]
+  gru_cap4 - gru_tuned                     recall +1.17 [0.49 1.86] alerts -1.08 [-1.35 -0.82]
+  physics_cap4 - physics_tuned             recall +3.06 [2.3  3.84] alerts -3.08 [-3.39 -2.77]
+  scaled_gru - physics_scaled              recall -0.39 [-0.91  0.12] alerts +0.38 [0.2  0.56]
+  gru_tuned - physics_tuned                recall +1.48 [0.84 2.12] alerts -2.72 [-2.99 -2.46]
+  matched-rate diagnostic gru: 2: 4421, 2.5: 4608, 3: 4608, 4: 4920, 5: 5023
+  matched-rate diagnostic physics: 2: 4437, 2.5: 4602, 3: 4602, 4: 4875, 5: 4987
+  matched-rate diagnostic combined: 2: 4414, 2.5: 4606, 3: 4762, 4: 4908, 5: 5122
