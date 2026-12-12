@@ -1,0 +1,48 @@
+{
+ "knobs": {
+  "sd": 0.1079,
+  "prior_scale": 0.6565,
+  "qx": 0.0007235,
+  "qv": 0.000902,
+  "inflation": 2.22,
+  "window": 16,
+  "scheme": "sobol",
+  "power": 5,
+  "damping_sd": 0.000756,
+  "drive_sd": 0.0,
+  "lo": 4,
+  "hi": 11,
+  "tilt": 0.1438,
+  "near": 0.297,
+  "near_scale": 0.01263
+ },
+ "split": "fit_nominal",
+ "trajectories": 384,
+ "model": {
+  "coef": [
+   -2.2115129923371915,
+   0.6666833535856402,
+   2.1812617086640884,
+   -0.48276587261820075,
+   -0.49522311845471884
+  ],
+  "center": [
+   -3.2988437032548403,
+   0.3563037335145772,
+   -2.6465907654223053,
+   -2.6986839051558085
+  ],
+  "scale": [
+   2.7101011631465726,
+   0.46849407082026573,
+   0.5390365876347047,
+   0.5923932556495519
+  ],
+  "features": [
+   "log-odds of the forecast score",
+   "central forecast entry or distance term",
+   "log posterior position sd",
+   "log posterior velocity sd"
+  ]
+ }
+}
