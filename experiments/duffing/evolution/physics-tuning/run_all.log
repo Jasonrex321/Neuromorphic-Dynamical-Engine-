@@ -74,3 +74,7 @@ stage rerank
   rerank 0.9254 default
 chosen sd=0.1079 prior_scale=0.6565 qx=0.0007235 qv=0.000902 inflation=2.22 power=5 damping_sd=0.000756 hi=11 tilt=0.1438 near=0.297 near_scale=0.01263
 stage hybrid
+  extended-study rule gru_cap4 on development data: 0.9275
+  extended-study rule physics_cap4 on development data: 0.9298
+  extended-study rule combined_cap4 on development data: 0.9298
+stage alerts
