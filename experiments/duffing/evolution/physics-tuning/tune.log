@@ -40,3 +40,19 @@ screen generation 23: best this batch 0.9376, best so far 0.9387, 1440 screened 
 screen generation 24: best this batch 0.9366, best so far 0.9387, 1500 screened [408s]
 screen generation 25: best this batch 0.9373, best so far 0.9387, 1560 screened [408s]
 stage promote
+  promote 0.9378 (+-0.0015) sd=0.1142 prior_scale=1.487 qx=0.0004196 qv=0.005893 inflation=2.099 window=15 damping_sd=0.09854 drive_sd=0.02463 hi=11 near=0.2635 near_scale=0.01341
+  promote 0.9384 (+-0.0017) sd=0.1079 prior_scale=0.6565 qx=0.0007235 qv=0.000902 inflation=2.22 power=5 damping_sd=0.000756 hi=11 tilt=0.1438 near=0.297 near_scale=0.01263
+  promote 0.9383 (+-0.0011) sd=0.1185 prior_scale=0.3819 qx=0.0003641 qv=0.002497 inflation=2.099 window=15 damping_sd=0.09854 drive_sd=0.09763 hi=11 near=0.2635 near_scale=0.1005
+  promote 0.9352 (+-0.0026) sd=0.0604 prior_scale=0.2279 qx=0.002474 inflation=2.423 window=15 damping_sd=0.1228 drive_sd=0.09017 lo=3 hi=10 tilt=0.4517 near=0.2955 near_scale=0.02502
+  promote 0.9356 (+-0.0022) sd=0.0981 prior_scale=0.4416 qx=0.001873 inflation=1.454 window=15 power=5 damping_sd=0.08814 drive_sd=0.08563 lo=3 hi=10 tilt=0.5788 near=0.1835 near_scale=0.03909
+  promote 0.9355 (+-0.0019) sd=0.1042 prior_scale=1.342 qx=0.00038 qv=0.002445 inflation=1.81 window=15 drive_sd=0.03682 hi=11 tilt=-0.1259 near=0.2662 near_scale=0.04927
+  promote 0.9351 (+-0.0019) sd=0.05732 prior_scale=0.216 qx=0.003076 qv=0.001039 inflation=1.774 scheme=random power=7 damping_sd=0.04152 drive_sd=0.1084 hi=10 tilt=-0.02143 near=0.3094 near_scale=0.1326
+  promote 0.9384 (+-0.0008) sd=0.1258 prior_scale=1.041 qv=0.005077 inflation=1.882 window=15 damping_sd=0.0903 drive_sd=0.00495 hi=11 tilt=-0.3466
+  promote 0.9346 (+-0.0041) sd=0.1418 prior_scale=1.829 qv=0.001884 inflation=1.864 window=15 power=7 damping_sd=0.1091 drive_sd=0.02702 hi=11 tilt=-0.3159 near=0.03597 near_scale=0.0608
+  promote 0.9336 (+-0.0025) sd=0.1385 prior_scale=1.27 qx=0.0004094 qv=0.01237 inflation=1.431 power=5 damping_sd=0.1581 hi=10 tilt=-0.5137 near=0.06713 near_scale=0.01918
+  promote 0.9359 (+-0.0013) sd=0.0604 prior_scale=0.107 qx=0.0004136 inflation=2.423 window=15 damping_sd=0.09864 drive_sd=0.01962 lo=3 hi=10 tilt=0.4517 near=0.2579 near_scale=0.01258
+  promote 0.9355 (+-0.0037) sd=0.3704 prior_scale=1.904 qx=0.0007916 qv=0.001884 inflation=0.6251 damping_sd=0.1091 drive_sd=0.02702 hi=11 tilt=-0.2379 near=0.02658 near_scale=0.05006
+  promote 0.9148 (+-0.0003) default
+  promote 0.9168 (+-0.0021) sd=0.175 power=4
+  promote 0.9149 (+-0.0004) sd=0.25 power=8
+stage rerank
