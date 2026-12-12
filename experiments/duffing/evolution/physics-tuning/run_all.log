@@ -41,3 +41,9 @@ screen generation 17: best this batch 0.9331, best so far 0.9380, 1080 screened 
 screen generation 18: best this batch 0.9374, best so far 0.9380, 1140 screened [337s]
 screen generation 19: best this batch 0.9355, best so far 0.9380, 1200 screened [397s]
 screen generation 20: best this batch 0.9387, best so far 0.9387, 1260 screened [344s]
+screen generation 21: best this batch 0.9381, best so far 0.9387, 1320 screened [322s]
+screen generation 22: best this batch 0.9387, best so far 0.9387, 1380 screened [339s]
+screen generation 23: best this batch 0.9376, best so far 0.9387, 1440 screened [421s]
+screen generation 24: best this batch 0.9366, best so far 0.9387, 1500 screened [408s]
+screen generation 25: best this batch 0.9373, best so far 0.9387, 1560 screened [408s]
+stage promote
