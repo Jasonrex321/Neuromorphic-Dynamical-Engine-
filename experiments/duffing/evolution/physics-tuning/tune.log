@@ -75,3 +75,7 @@ stage alerts
   alerts physics_cap2: 9859 rules, chosen 0.9296 (nudged q25 0.8983; wins 5/50 resamples) select 1408/1453 alerts 1.82 lead 9.0 [572s]
   alerts physics_cap3: 9863 rules, chosen 0.9356 (nudged q25 0.9235; wins 0/50 resamples) select 1425/1453 alerts 2.65 lead 7.0 [577s]
   alerts physics_cap4: 9769 rules, chosen 0.9450 (nudged q25 0.9288; wins 0/50 resamples) select 1443/1453 alerts 3.43 lead 6.0 [639s]
+  alerts combined_cap2: 11595 rules, chosen 0.9269 (nudged q25 0.8993; wins 1/50 resamples) select 1402/1453 alerts 1.43 lead 9.0 [684s]
+  alerts combined_cap3: 11595 rules, chosen 0.9393 (nudged q25 0.9258; wins 8/50 resamples) select 1436/1453 alerts 2.69 lead 7.0 [684s]
+  alerts combined_cap5: 11585 rules, chosen 0.9466 (nudged q25 0.9315; wins 0/50 resamples) select 1434/1453 alerts 3.34 lead 7.0 [706s]
+  alerts combined_cap4: 11589 rules, chosen 0.9464 (nudged q25 0.9302; wins 11/50 resamples) select 1434/1453 alerts 3.34 lead 7.0 [776s]
