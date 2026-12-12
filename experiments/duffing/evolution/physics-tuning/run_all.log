@@ -86,3 +86,10 @@ stage alerts
   alerts combined_cap3: 11595 rules, chosen 0.9393 (nudged q25 0.9258; wins 8/50 resamples) select 1436/1453 alerts 2.69 lead 7.0 [684s]
   alerts combined_cap5: 11585 rules, chosen 0.9466 (nudged q25 0.9315; wins 0/50 resamples) select 1434/1453 alerts 3.34 lead 7.0 [706s]
   alerts combined_cap4: 11589 rules, chosen 0.9464 (nudged q25 0.9302; wins 11/50 resamples) select 1434/1453 alerts 3.34 lead 7.0 [776s]
+  alerts hybrid_cap2: 9865 rules, chosen 0.9034 (nudged q25 0.8900; wins 1/50 resamples) select 1375/1453 alerts 1.78 lead 9.0 [572s]
+  alerts hybrid_cap3: 9789 rules, chosen 0.9196 (nudged q25 0.9079; wins 31/50 resamples) select 1404/1453 alerts 2.43 lead 9.0 [569s]
+  alerts hybrid_cap5: 9541 rules, chosen 0.9215 (nudged q25 0.9099; wins 0/50 resamples) select 1410/1453 alerts 2.41 lead 10.0 [559s]
+  alerts hybrid_cap4: 9712 rules, chosen 0.9214 (nudged q25 0.9088; wins 0/50 resamples) select 1410/1453 alerts 2.41 lead 10.0 [655s]
+frozen sd=0.1079 prior_scale=0.6565 qx=0.0007235 qv=0.000902 inflation=2.22 power=5 damping_sd=0.000756 hi=11 tilt=0.1438 near=0.297 near_scale=0.01263
+=== 2026-12-12T01:10:17Z frozen; protocol.json sha256 c762ea8f3a44b32fea6cf38ea66a02ee6d0cd27ab86c4b137dad2b7bc602bf3d
+Stopping here. Read protocol.json, then run: python -B final_test.py --confirm c762ea8f3a44b32fea6cf38ea66a02ee6d0cd27ab86c4b137dad2b7bc602bf3d

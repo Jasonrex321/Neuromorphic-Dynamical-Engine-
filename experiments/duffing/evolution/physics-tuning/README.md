@@ -7,7 +7,9 @@ three forecast sizes. This study gives Direct Physics a search with a comparable
 development data. It then freezes a new test with new trajectory seeds. The GRU and its rules are carried over
 from the extended study unchanged.
 
-Status: development run in progress. The final test has not been run.
+Status: frozen on 2026-12-12 at 01:10 UTC (`protocol.json`, SHA-256
+`c762ea8f3a44b32fea6cf38ea66a02ee6d0cd27ab86c4b137dad2b7bc602bf3d`). The final test has not been run; it waits
+for a person to read the protocol.
 
 ## What is searched
 
