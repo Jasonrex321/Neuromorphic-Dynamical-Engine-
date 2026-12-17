@@ -1,6 +1,6 @@
 # nlin.CD paper draft: Duffing switch warnings
 
-This folder holds the paper draft built from the fairness test in `experiments/duffing/evolution/fairness-test`.
+This folder holds the paper draft built from the fairness test in `experiments/duffing/evolution/fairness-test`. Sections III.F and III.G also report the extended study in `experiments/duffing/evolution/extended-study` (branch `claude/vibrant-pasteur-sw7u9p`, commit 0dfbaaf; merge it before submission so the Data availability path exists on `main`).
 
 | File | Contents |
 | --- | --- |
@@ -34,3 +34,8 @@ For arXiv, upload `main.tex`, the generated `main.bbl` and the `figures/` folder
 - Mathematica NDSolve (two test initial states per setting, 300 + 300 periods) agreed with the Python regime results.
 - Symbolic checks in Mathematica: energy bound, divergence, symmetry, equilibrium eigenvalues, and dimensions of the scaling.
 - Bibliographic fields of all 12 references were checked against Crossref records.
+
+## Checks added on 17 December 2026
+
+- `extended-study/verify.py` (run with a PyTorch stub, since it only replays saved scores): 40 study files match their checksums, the protocol and source hashes match, all 152 rule and condition cells replay with identical per-trajectory counts.
+- A separate stratified bootstrap (10,000 resamples within setting) of the saved per-trajectory counts reproduced the primary intervals of the extended study to within 0.01, and gave the second-test-set and regime-group numbers in Table V.
