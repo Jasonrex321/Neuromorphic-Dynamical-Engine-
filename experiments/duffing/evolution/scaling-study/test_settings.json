@@ -1,0 +1,613 @@
+{
+ "note": "Frozen before any network of the scaling study was trained. Chosen from dynamics only (regimes.py).",
+ "cells": {
+  "interior_in_well": {
+   "pool_size": 41,
+   "settings": [
+    {
+     "config": [
+      0.203596,
+      0.277562,
+      1.283338
+     ],
+     "a": [
+      0.1199,
+      -0.4488,
+      0.6945
+     ],
+     "regime": "in_well",
+     "lam_median": -0.10165930383980132,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.5416666666666667,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.10183832341505472,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.2291666666666667
+     }
+    },
+    {
+     "config": [
+      0.1797,
+      0.263987,
+      1.29118
+     ],
+     "a": [
+      -0.6767,
+      -0.7203,
+      0.7598
+     ],
+     "regime": "in_well",
+     "lam_median": -0.08980183819572833,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.2083333333333333,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.08977792500137137,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.5416666666666667
+     }
+    },
+    {
+     "config": [
+      0.22319,
+      0.271824,
+      1.239863
+     ],
+     "a": [
+      0.773,
+      -0.5635,
+      0.3322
+     ],
+     "regime": "in_well",
+     "lam_median": 0.005037163878748783,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.6666666666666667,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": 0.0048395792707307764,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.0208333333333333
+     }
+    },
+    {
+     "config": [
+      0.221775,
+      0.289881,
+      1.293749
+     ],
+     "a": [
+      0.7258,
+      -0.2024,
+      0.7812
+     ],
+     "regime": "in_well",
+     "lam_median": -0.11100542436599159,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.5416666666666667,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.11079770341875952,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.4791666666666667
+     }
+    },
+    {
+     "config": [
+      0.18494,
+      0.285733,
+      1.293746
+     ],
+     "a": [
+      -0.502,
+      -0.2853,
+      0.7812
+     ],
+     "regime": "in_well",
+     "lam_median": -0.09248331159843119,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.8333333333333333,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.09247075992996356,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.9166666666666667
+     }
+    },
+    {
+     "config": [
+      0.193409,
+      0.265881,
+      1.295646
+     ],
+     "a": [
+      -0.2197,
+      -0.6824,
+      0.7971
+     ],
+     "regime": "in_well",
+     "lam_median": -0.01226146392012745,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 0.9166666666666666,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.012269907359745522,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.0208333333333333
+     }
+    }
+   ]
+  },
+  "interior_chaotic": {
+   "pool_size": 543,
+   "settings": [
+    {
+     "config": [
+      0.200237,
+      0.301805,
+      1.205993
+     ],
+     "a": [
+      0.0079,
+      0.0361,
+      0.0499
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.10058537092126754,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.3910416666666666,
+     "record_switches_per_trajectory": 2.375,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.09660039597577214,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.3885416666666666,
+      "record_switches_per_trajectory": 2.5833333333333335
+     }
+    },
+    {
+     "config": [
+      0.222277,
+      0.282752,
+      1.104184
+     ],
+     "a": [
+      0.7426,
+      -0.345,
+      -0.7985
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.13393614334616127,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.3154166666666667,
+     "record_switches_per_trajectory": 2.4583333333333335,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.13389952523431173,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.32125,
+      "record_switches_per_trajectory": 2.3333333333333335
+     }
+    },
+    {
+     "config": [
+      0.197639,
+      0.329639,
+      1.104928
+     ],
+     "a": [
+      -0.0787,
+      0.5928,
+      -0.7923
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.1589601297392983,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.46354166666666663,
+     "record_switches_per_trajectory": 3.3333333333333335,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.1593256342071316,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.46625,
+      "record_switches_per_trajectory": 3.3958333333333335
+     }
+    },
+    {
+     "config": [
+      0.196352,
+      0.260069,
+      1.130018
+     ],
+     "a": [
+      -0.1216,
+      -0.7986,
+      -0.5832
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.10588830378223023,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.3302083333333334,
+     "record_switches_per_trajectory": 2.375,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.10536426453255013,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.3334375,
+      "record_switches_per_trajectory": 2.5
+     }
+    },
+    {
+     "config": [
+      0.223988,
+      0.324901,
+      1.142554
+     ],
+     "a": [
+      0.7996,
+      0.498,
+      -0.4787
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.09855909639211882,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.426875,
+     "record_switches_per_trajectory": 2.9166666666666665,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.10615138996012563,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.42333333333333334,
+      "record_switches_per_trajectory": 2.9791666666666665
+     }
+    },
+    {
+     "config": [
+      0.223887,
+      0.320141,
+      1.289537
+     ],
+     "a": [
+      0.7962,
+      0.4028,
+      0.7461
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.1036634049698038,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.33666666666666667,
+     "record_switches_per_trajectory": 2.25,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.10345412198963419,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.34041666666666665,
+      "record_switches_per_trajectory": 2.5
+     }
+    }
+   ]
+  },
+  "exterior_in_well": {
+   "pool_size": 138,
+   "settings": [
+    {
+     "config": [
+      0.213718,
+      0.392352,
+      1.423086
+     ],
+     "a": [
+      0.4573,
+      1.847,
+      1.8591
+     ],
+     "regime": "in_well",
+     "lam_median": -0.06284799658213917,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 2.0833333333333335,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.06284852503701965,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.4791666666666667
+     }
+    },
+    {
+     "config": [
+      0.25165,
+      0.248658,
+      1.019233
+     ],
+     "a": [
+      1.7217,
+      -1.0268,
+      -1.5064
+     ],
+     "regime": "in_well",
+     "lam_median": -0.07928340060864525,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.1666666666666667,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.07931998250643277,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.4583333333333333
+     }
+    },
+    {
+     "config": [
+      0.152138,
+      0.206535,
+      0.978288
+     ],
+     "a": [
+      -1.5954,
+      -1.8693,
+      -1.8476
+     ],
+     "regime": "in_well",
+     "lam_median": -0.07612909467388476,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.3333333333333333,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.07598163288727237,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.4583333333333333
+     }
+    },
+    {
+     "config": [
+      0.143038,
+      0.343468,
+      1.412511
+     ],
+     "a": [
+      -1.8987,
+      0.8694,
+      1.7709
+     ],
+     "regime": "in_well",
+     "lam_median": -0.07174285034025801,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 2.375,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.07144774679955443,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.7916666666666667
+     }
+    },
+    {
+     "config": [
+      0.254112,
+      0.293885,
+      1.253874
+     ],
+     "a": [
+      1.8037,
+      -0.1223,
+      0.4489
+     ],
+     "regime": "in_well",
+     "lam_median": -0.03086038412395011,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 0.875,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.03087663126349429,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 1.0208333333333333
+     }
+    },
+    {
+     "config": [
+      0.193452,
+      0.30732,
+      1.41098
+     ],
+     "a": [
+      -0.2183,
+      0.1464,
+      1.7582
+     ],
+     "regime": "in_well",
+     "lam_median": -0.09665209375051557,
+     "frac_chaotic": 0.0,
+     "late_rate_per_period": 0.0,
+     "record_switches_per_trajectory": 1.125,
+     "recheck": {
+      "regime": "in_well",
+      "lam_median": -0.0964622144374084,
+      "frac_chaotic": 0.0,
+      "late_rate_per_period": 0.0,
+      "record_switches_per_trajectory": 0.875
+     }
+    }
+   ]
+  },
+  "exterior_chaotic": {
+   "pool_size": 326,
+   "settings": [
+    {
+     "config": [
+      0.186171,
+      0.308549,
+      1.017125
+     ],
+     "a": [
+      -0.461,
+      0.171,
+      -1.524
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.16410599218523056,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.565625,
+     "record_switches_per_trajectory": 4.041666666666667,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.1659212694785226,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.57,
+      "record_switches_per_trajectory": 4.104166666666667
+     }
+    },
+    {
+     "config": [
+      0.150147,
+      0.365688,
+      1.410792
+     ],
+     "a": [
+      -1.6618,
+      1.3138,
+      1.7566
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.07570779183559309,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.32875,
+     "record_switches_per_trajectory": 2.2083333333333335,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.08220208184656305,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.33739583333333334,
+      "record_switches_per_trajectory": 2.2291666666666665
+     }
+    },
+    {
+     "config": [
+      0.252938,
+      0.390866,
+      1.358614
+     ],
+     "a": [
+      1.7646,
+      1.8173,
+      1.3218
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.13750350540950768,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.30541666666666667,
+     "record_switches_per_trajectory": 2.1666666666666665,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.13565132150505244,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.3052083333333333,
+      "record_switches_per_trajectory": 1.7291666666666667
+     }
+    },
+    {
+     "config": [
+      0.25685,
+      0.358902,
+      1.008486
+     ],
+     "a": [
+      1.895,
+      1.178,
+      -1.596
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.16514576060477032,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.5275,
+     "record_switches_per_trajectory": 4.041666666666667,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.16333318454388449,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.5404166666666667,
+      "record_switches_per_trajectory": 3.75
+     }
+    },
+    {
+     "config": [
+      0.255708,
+      0.236704,
+      1.104246
+     ],
+     "a": [
+      1.8569,
+      -1.2659,
+      -0.798
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.12762855140720616,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.15020833333333333,
+     "record_switches_per_trajectory": 0.9583333333333334,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.1306022788436693,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.15270833333333333,
+      "record_switches_per_trajectory": 1.25
+     }
+    },
+    {
+     "config": [
+      0.185879,
+      0.205134,
+      1.121867
+     ],
+     "a": [
+      -0.4707,
+      -1.8973,
+      -0.6511
+     ],
+     "regime": "chaotic",
+     "lam_median": 0.10097234351685616,
+     "frac_chaotic": 1.0,
+     "late_rate_per_period": 0.16979166666666667,
+     "record_switches_per_trajectory": 1.4583333333333333,
+     "recheck": {
+      "regime": "chaotic",
+      "lam_median": 0.10542559920183414,
+      "frac_chaotic": 1.0,
+      "late_rate_per_period": 0.16875,
+      "record_switches_per_trajectory": 1.3958333333333333
+     }
+    }
+   ]
+  }
+ },
+ "candidates": {
+  "total": 3072,
+  "sobol_seeds": [
+   960001,
+   960003
+  ],
+  "ic_seeds": [
+   960002,
+   960004
+  ]
+ },
+ "regimes_sha256": "01cc952736d1ba1bb461ca95b2c56027650020fec3494cf2bab23958b0ea56c6"
+}

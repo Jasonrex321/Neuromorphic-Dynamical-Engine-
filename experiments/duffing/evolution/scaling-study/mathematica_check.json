@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-17",
+ "tool": "Wolfram Language NDSolveValue, ExplicitRungeKutta, AccuracyGoal and PrecisionGoal 12",
+ "method": "state and tangent equations integrated one drive period at a time; tangent renormalized each period; 400 transient and 200 measured periods; switches counted at 16 samples per period with the +-0.4 core labels over the measured periods",
+ "initial_states_x_v_phase": [
+  [
+   1.2,
+   0.3,
+   0.7
+  ],
+  [
+   -0.6,
+   -0.8,
+   2.9
+  ],
+  [
+   0.1,
+   0.5,
+   5.0
+  ]
+ ],
+ "settings": [
+  {
+   "cell": "interior_in_well",
+   "config": [
+    0.203596,
+    0.277562,
+    1.283338
+   ],
+   "lyapunov": [
+    -0.1020558396094652,
+    -0.10345645908859212,
+    -0.10173580354655955
+   ],
+   "late_switches": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cell": "interior_chaotic",
+   "config": [
+    0.200237,
+    0.301805,
+    1.205993
+   ],
+   "lyapunov": [
+    0.1094482066630717,
+    0.08702928836049362,
+    0.11597824575292173
+   ],
+   "late_switches": [
+    76,
+    76,
+    78
+   ]
+  },
+  {
+   "cell": "exterior_in_well",
+   "config": [
+    0.213718,
+    0.392352,
+    1.423086
+   ],
+   "lyapunov": [
+    -0.06284820117970727,
+    -0.06284820117994244,
+    -0.06284820118124398
+   ],
+   "late_switches": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "cell": "exterior_chaotic",
+   "config": [
+    0.186171,
+    0.308549,
+    1.017125
+   ],
+   "lyapunov": [
+    0.1527061185744993,
+    0.16591561021254125,
+    0.1604499627950673
+   ],
+   "late_switches": [
+    117,
+    111,
+    112
+   ]
+  }
+ ],
+ "code": "run[{g_,a_,w_},{x0_,v0_,ph_}]:=Module[{T=2Pi/w,s={x0,v0,1.,0.},t0=0.,lab,sw=0,logs=0.,sol,nrm,xs,trans=400,meas=200},\nlab=Which[x0>=0.4,1,x0<=-0.4,-1,True,0];\nDo[sol=NDSolveValue[{x'[t]==v[t],v'[t]==x[t]-x[t]^3-g v[t]+a Cos[w t+ph],dx'[t]==dv[t],dv'[t]==(1-3x[t]^2)dx[t]-g dv[t],x[t0]==s[[1]],v[t0]==s[[2]],dx[t0]==s[[3]],dv[t0]==s[[4]]},{x,v,dx,dv},{t,t0,t0+T},Method->\"ExplicitRungeKutta\",AccuracyGoal->12,PrecisionGoal->12];\nxs=Table[sol[[1]][t0+j T/16],{j,1,16}];\nDo[With[{new=Which[xx>=0.4,1,xx<=-0.4,-1,True,lab]},If[new!=lab&&lab!=0&&k>trans,sw++];lab=new],{xx,xs}];\ns=Through[sol[t0+T]];nrm=Norm[s[[3;;4]]];s[[3;;4]]=s[[3;;4]]/nrm;If[k>trans,logs+=Log[nrm]];t0+=T,{k,1,trans+meas}];\n{logs/(meas T),sw}]"
+}
